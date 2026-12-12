@@ -37,10 +37,10 @@ The intended installation will require your own original PC game files (Steam GO
 **24 minutes of real open-world gameplay on PS Vita — still cooking! 🐇**
 
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=zq_s2DnM7wE"><img src="https://i.ytimg.com/vi/zq_s2DnM7wE/hqdefault.jpg" width="850" alt="Promotional thumbnail for the p366 open-world gameplay video"></a>
+  <a href="https://www.youtube.com/watch?v=zq_s2DnM7wE"><img src="https://i.ytimg.com/vi/zq_s2DnM7wE/hqdefault.jpg" width="850" alt="Real photograph of Oblivion Ultimate Vita Edition build p446 on a physical PS Vita OLED"></a>
   <p><strong><a href="https://www.youtube.com/watch?v=zq_s2DnM7wE">▶ Watch the new 24-minute gameplay video with live commentary</a></strong></p>
   <p><em>p366 · December 11, 2026 · Physical PS Vita · Native ARMv7 · Pre-alpha</em></p>
-  <p><sub>The thumbnail is AI-generated promotional artwork, not an actual gameplay screenshot. The video itself was recorded directly from physical PS Vita hardware.</sub></p>
+  <p><sub>The updated thumbnail is a genuine photograph of build p446 running on my physical PS Vita OLED, not AI-generated artwork. The video itself shows the earlier p366 build recorded directly on physical PS Vita hardware.</sub></p>
 </div>
 
 This time I finally had a proper phone stand and could play with both hands while explaining the port, its features and the development process. Rather than another scripted benchmark, this is ordinary gameplay.
