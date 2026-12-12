@@ -16,7 +16,23 @@
 
 ---
 
-## Latest development update — December 11, 2026
+## Latest update — December 13, 2026
+
+**A public unstable proof-of-concept VPK is in preparation! 🐇**
+
+I'm working towards making an early experimental Vita build available here on GitHub as soon as the release checks are complete. Rather than waiting for a polished alpha, I'd like everyone with compatible hardware and their own legally obtained copy of the original PC game to have a chance to explore Cyrodiil, experiment and enjoy the ridiculous glitches that come with an early port.
+
+This will be a free, unofficial, unstable pre-alpha — not a finished game. Expect crashes, graphical glitches, inconsistent performance, incomplete features and possible save issues. Back up your saves before experimenting.
+
+Feel free to share funny discoveries, screenshots, videos and optional bug reports. This is a hobby project, not a support service or a promise to fix every reported issue. There is no guaranteed support, update schedule or release date.
+
+The intended installation will require your own original PC game files (Steam GOTY or GOTY Deluxe, with optional DLC). Original game assets will not be included. The VPK and installation instructions are still being prepared, subject to final technical and redistribution checks.
+
+[Keep an eye on GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases). Nothing is available to download yet.
+
+**Have fun, experiment, and enjoy the chaos!**
+
+## Previous development update — December 11, 2026
 
 **24 minutes of real open-world gameplay on PS Vita — still cooking! 🐇**
 
@@ -399,11 +415,11 @@ Independent optimization work includes vertex/index processing, memory copies, G
 | Engine performance and loading | Dedicated render thread and buffer-copy gains demonstrated; geometry, GPU state, multicore, NEON, AI and loading optimization ongoing |
 | Full original game | Long-term goal |
 
-The first public milestone is intended to be an early playable alpha covering the original opening, character creation, Imperial Prison and the tutorial through the sewer exit into Cyrodiil. This is a target, not a release commitment.
+Following the planned unstable proof-of-concept preview, the first playable alpha milestone is intended to cover the original opening, character creation, Imperial Prison and the tutorial through the sewer exit into Cyrodiil. This is a target, not a release commitment.
 
 ## Downloads and installation
 
-There is no public playable release yet. Installation instructions and supported game-data requirements will be provided when an alpha is ready.
+There is no public playable release yet. An unstable proof-of-concept VPK is in preparation; installation instructions and supported game-data requirements will accompany the release once the necessary checks are complete.
 
 ## Credits
 
