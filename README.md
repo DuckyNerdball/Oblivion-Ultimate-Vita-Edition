@@ -37,7 +37,7 @@ The intended installation will require your own original PC game files (Steam GO
 **24 minutes of real open-world gameplay on PS Vita — still cooking! 🐇**
 
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=zq_s2DnM7wE"><img src="https://i.ytimg.com/vi/zq_s2DnM7wE/hqdefault.jpg" width="850" alt="Real photograph of Oblivion Ultimate Vita Edition build p446 on a physical PS Vita OLED"></a>
+  <a href="https://www.youtube.com/watch?v=zq_s2DnM7wE"><img src="https://i.ytimg.com/vi/zq_s2DnM7wE/hqdefault.jpg?v=20261213" width="850" alt="Real photograph of Oblivion Ultimate Vita Edition build p446 on a physical PS Vita OLED"></a>
   <p><strong><a href="https://www.youtube.com/watch?v=zq_s2DnM7wE">▶ Watch the new 24-minute gameplay video with live commentary</a></strong></p>
   <p><em>p366 · December 11, 2026 · Physical PS Vita · Native ARMv7 · Pre-alpha</em></p>
   <p><sub>The updated thumbnail is a genuine photograph of build p446 running on my physical PS Vita OLED, not AI-generated artwork. The video itself shows the earlier p366 build recorded directly on physical PS Vita hardware.</sub></p>
@@ -199,8 +199,8 @@ I have additionally explored Imperial City in an earlier p215 hardware session, 
 ### Previous gameplay video — p205
 
 <div align="center">
-  <a href="https://youtu.be/1tHxiUh2XLw"><img src="https://i.ytimg.com/vi/1tHxiUh2XLw/hqdefault.jpg" width="850" alt="AI-generated promotional thumbnail for p205 gameplay"></a>
-  <p><sub>The thumbnail is AI-generated promotional artwork, not a gameplay screenshot. The video itself is real native gameplay filmed directly on my physical PS Vita OLED.</sub></p>
+  <a href="https://youtu.be/1tHxiUh2XLw"><img src="https://i.ytimg.com/vi/1tHxiUh2XLw/hqdefault.jpg?v=20261213" width="850" alt="Real photograph of build p446 on physical PS Vita OLED"></a>
+  <p><sub>The updated thumbnail is a genuine photograph of build p446 on my physical PS Vita OLED. The video shows earlier p205 native gameplay recorded on physical hardware.</sub></p>
   <p><strong><a href="https://youtu.be/1tHxiUh2XLw">▶ Watch the 16-minute p205 gameplay video</a></strong></p>
   <p><em>p205 · December 8, 2026 · Live commentary · Pre-alpha</em></p>
 </div>
@@ -210,8 +210,8 @@ I saw around 15–20 FPS in some interiors and up to 24 FPS outside. Heavy scrip
 ### Previous gameplay video — p141
 
 <div align="center">
-  <a href="https://youtu.be/2H7E8WosEIA"><img src="https://i.ytimg.com/vi/2H7E8WosEIA/hqdefault.jpg" width="640" alt="AI-generated promotional artwork for the physical PS Vita gameplay video"></a>
-  <p><sub>AI-generated promotional thumbnail — not an actual gameplay screenshot. The video itself shows authentic gameplay recorded directly on physical PS Vita OLED hardware.</sub></p>
+  <a href="https://youtu.be/2H7E8WosEIA"><img src="https://i.ytimg.com/vi/2H7E8WosEIA/hqdefault.jpg?v=20261213" width="640" alt="Real photograph of build p446 on physical PS Vita OLED"></a>
+  <p><sub>The updated thumbnail is a genuine photograph of build p446 on my physical PS Vita OLED. The video shows earlier p141 gameplay recorded directly on physical hardware.</sub></p>
   <p><strong><a href="https://youtu.be/2H7E8WosEIA">▶ Watch the four-minute physical PS Vita gameplay demonstration on YouTube</a></strong></p>
   <p><em>p141 · PS Vita OLED · December 6, 2026 · Experimental pre-alpha</em></p>
 </div>
