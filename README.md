@@ -513,3 +513,12 @@ This Vita adaptation stands on the shoulders of existing community work. All cre
 
 Thank you to everyone whose work made this experiment possible. If an attribution is missing or inaccurate, please let me know through GitHub Issues. ❤️🐇
 
+This is an unofficial fan project, not an official Bethesda or PlayStation release. Original game assets and trademarks belong to their respective rights holders.
+
+---
+
+<div align="center">
+
+*The road to Cyrodiil begins in a prison cell.*
+
+</div>
