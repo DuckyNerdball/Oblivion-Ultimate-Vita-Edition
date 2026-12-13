@@ -34,6 +34,8 @@ Optional shader preparation completed all 114 programs on real hardware; after r
 
 **OLED validation — December 13, 2026:** I also performed a clean installation on my physical PS Vita OLED using the Windows preparation tool, my original Steam GOTY Deluxe files and the released p513 VPK. Installation and gameplay worked successfully, as on the Slim. The complete tutorial milestone above refers to the Slim session; no separate OLED performance benchmark or full tutorial completion is claimed.
 
+**Recommended first-launch procedure (tested on both Slim and OLED):** Press Square in the main menu, wait for shader preparation to finish, fully close and relaunch the game, then select New Game or Continue. Both New Game and loading existing saves worked after restarting. Playing immediately after shader preparation without restarting has not been separately tested. See the [installation guide](INSTALLATION.md).
+
 - [Installation and compatibility guide](INSTALLATION.md)
 - [Latest video](https://youtu.be/78SwY0XnNrE)
 
