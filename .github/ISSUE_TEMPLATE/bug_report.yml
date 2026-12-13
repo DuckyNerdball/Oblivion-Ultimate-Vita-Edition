@@ -1,0 +1,72 @@
+name: Bug report or glitch
+description: Report a crash, graphical glitch, gameplay bug, performance or installation issue.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying Oblivion – Ultimate Vita Edition! 🐇
+        This is an experimental hobby project. Reports are welcome, but fixes or replies are not guaranteed.
+        Please check existing issues and the [installation guide](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/blob/main/INSTALLATION.md) first.
+  - type: dropdown
+    id: category
+    attributes:
+      label: What kind of issue?
+      options:
+        - Graphical glitch
+        - Crash or freeze
+        - Performance or loading
+        - Gameplay or quest
+        - Audio
+        - Installation
+        - Save or load
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: hardware
+    attributes:
+      label: Hardware
+      options:
+        - PS Vita OLED (1000)
+        - PS Vita Slim (2000)
+        - PlayStation TV
+        - Vita3K (emulator)
+        - Other or unknown
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Port version or build
+      placeholder: "e.g. v0.0.1 / p513"
+    validations:
+      required: true
+  - type: input
+    id: edition
+    attributes:
+      label: Original PC game edition and language
+      placeholder: "e.g. English Steam GOTY Deluxe, BuildID 1510065"
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue, location or quest, and what you expected to happen.
+      placeholder: "Even funny glitches are welcome lol."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce (if known)
+      description: Can you reproduce the issue? What were you doing before it happened?
+  - type: textarea
+    id: settings
+    attributes:
+      label: Additional setup details (optional)
+      description: CPU/GPU clocks, rendering settings, shader preparation, clean install or upgrade, DLCs and relevant plugins.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, videos or logs (optional)
+      description: Drag and drop screenshots or attach relevant port.log, RHI.log, stall.log, cg-fail files or crash dumps. Review logs and dumps for private information before posting. Do not upload original game files, account credentials or other sensitive information.
