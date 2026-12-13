@@ -54,6 +54,17 @@ Graphical glitches, crashes, slowdowns, audio problems, installation issues and 
 - [Report a bug or glitch](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
 - [Browse existing reports](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues)
 
+**Never used GitHub before? Here's how to report a bug:**
+
+1. Sign in to GitHub (a free GitHub account is required to post).
+2. Open the **[Issues tab](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues)** at the top of this repository and check whether someone has already reported the same problem.
+3. Click the green **New issue** button and choose **Bug report or glitch**, or [open the report form directly](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml).
+4. Enter a short title, select your issue category and Vita model, enter your build number and describe what happened.
+5. Optionally drag screenshots or logs into the attachment text box, or paste a video link.
+6. Click **Create** (or **Submit new issue**, depending on the interface). Your report will appear publicly under Issues.
+
+If an existing report describes your problem, add your own hardware details and observations in a comment instead of opening a duplicate.
+
 Please include your Vita model, port build, original PC game edition and what happened. Screenshots, videos and relevant logs are particularly useful. Review logs and crash dumps for private information before sharing, and do not upload original game files.
 
 This is still my personal hobby project. Reports are appreciated, but replies, fixes and future updates are not guaranteed. Thanks for trying it! ❤️🐇
