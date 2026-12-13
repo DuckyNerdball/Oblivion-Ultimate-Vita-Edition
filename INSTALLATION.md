@@ -8,13 +8,13 @@ This guide describes the packaged candidate. Check [Releases](https://github.com
 
 | Edition / platform | Status |
 | --- | --- |
-| English Steam GOTY Deluxe | Physically tested on Vita Slim with p513 |
+| English Steam GOTY Deluxe | Physically tested on Vita Slim and OLED with p513 |
 | English Steam GOTY | Intended compatibility; not independently validated on p513 hardware |
 | Base game without add-ons | Intended compatibility |
 | GOG, retail DVD, other languages | Untested |
 | Remastered, PSP prototype, Windows DLL / OBSE mods | Unsupported |
 | PS Vita Slim | p513 physically tested |
-| PS Vita OLED | Earlier builds physically tested; p513 not separately validated |
+| PS Vita OLED | p513 physically tested — clean installation using the Windows preparation tool |
 | PlayStation TV | Untested |
 
 You need a homebrew-enabled Vita (HENkaku/taiHEN), VitaShell, your own legally obtained original PC game files, approximately 6 GB of storage plus room for saves and caches, and the shader compiler extracted from your own console at `ur0:data/libshacccg.suprx`. Windows is needed for the optional preparation tool. Hardware testing used elevated clocks (ARM 444 MHz / GPU 222 MHz); standard-clock performance may differ.
@@ -23,7 +23,7 @@ You need a homebrew-enabled Vita (HENkaku/taiHEN), VitaShell, your own legally o
 
 1. Back up existing saves, achievements and configuration.
 2. Install the original PC game through Steam. Its typical location is `C:\Program Files (x86)\Steam\steamapps\common\Oblivion`, but libraries can be elsewhere.
-3. Obtain the VPK and Windows preparation tool from the project when available. Keep `Prepare Oblivion for PS Vita.cmd` and `prepare.ps1` together. Run the CMD file and follow its instructions. It prepares your local files; it does not supply the game.
+3. Download the VPK and Windows preparation tool from the [v0.0.1 release](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). Keep `Prepare Oblivion for PS Vita.cmd` and `prepare.ps1` together. Run the CMD file and follow its instructions. It prepares your local files; it does not supply the game.
 4. In VitaShell, connect by USB or FTP and copy the prepared data folder to the root of ux0. Avoid extra nested folders:
 
 ```text
@@ -48,6 +48,8 @@ The game applies Vita-specific performance defaults on first use. In the main me
 Choose New Game and play normally. Save frequently in multiple slots.
 
 ## What has been tested
+
+A separate clean installation on PS Vita OLED using the released Windows preparation tool, original Steam GOTY Deluxe files and p513 VPK was also successfully tested by the developer on December 13, 2026. This confirms the clean installation and gameplay setup on both Vita models; the full OLED tutorial and long-session stability have not been separately established.
 
 A clean p513 Slim session completed character creation, the original tutorial, magic and combat, Emperor encounters, class selection, sewer exit, custom achievements and fast travel without a crash. All ten official add-ons were detected and activated: Shivering Isles, Knights of the Nine, Horse Armor, The Orrery, Wizard's Tower, Vile Lair, Mehrunes' Razor, Spell Tomes, Thieves Den and Fighter's Stronghold. Their full questlines and the entire game are not validated.
 
