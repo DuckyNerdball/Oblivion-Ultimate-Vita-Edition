@@ -10,7 +10,7 @@
 ![Status](https://img.shields.io/badge/Status-Pre--Alpha-b58b49?style=for-the-badge)
 ![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p513-39734d?style=for-the-badge)
 
-[Gameplay video](#gameplay-demonstration) · [About](#about) · [Development status](#development-status) · [Screenshots](#screenshots) · [Devlog](#development-log) · [Roadmap](#roadmap) · [Credits](#credits)
+[Gameplay video](#gameplay-demonstration) · [About](#about) · [Development status](#development-status) · [Screenshots](#screenshots) · [Devlog](#development-log) · [Roadmap](#roadmap) · [Credits](#credits) · [Report a bug](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
 
 </div>
 
@@ -44,6 +44,19 @@ Expect inconsistent FPS, slow loading, occasional missing dialogue audio, graphi
 This is my personal hobby project alongside nursing school. Feedback is welcome, but there is no promise of support, fixes, future updates or a schedule. The next planned technical experiment is STEP286: a separate Direct GXM rendering backend, preserving vitaGL as a reference.
 
 **Have fun, enjoy the chaos, and save often. Seriously, save often!**
+
+### 🐛 Found a bug or something weird?
+
+[![Report a bug or glitch](https://img.shields.io/badge/Report_a_bug_or_glitch-GitHub_Issues-b58b49?style=for-the-badge)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
+
+Graphical glitches, crashes, slowdowns, audio problems, installation issues and gameplay bugs are all welcome — even the funny ones lol.
+
+- [Report a bug or glitch](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
+- [Browse existing reports](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues)
+
+Please include your Vita model, port build, original PC game edition and what happened. Screenshots, videos and relevant logs are particularly useful. Review logs and crash dumps for private information before sharing, and do not upload original game files.
+
+This is still my personal hobby project. Reports are appreciated, but replies, fixes and future updates are not guaranteed. Thanks for trying it! ❤️🐇
 
 ### v0.0.1 — Physical PS Vita hardware gallery
 
