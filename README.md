@@ -41,38 +41,6 @@ This is my personal hobby project alongside nursing school. Feedback is welcome,
 
 **Have fun, enjoy the chaos, and save often. Seriously, save often!**
 
-### v0.0.1 — Physical PS Vita hardware gallery
-
-Real photographs supplied by the developer for the p513 milestone. These are not emulator captures or AI-generated promotional artwork.
-
-<div align="center">
-  <img src="oblivion%20on%20the%20slim.png" width="850" alt="Oblivion on PS Vita Slim">
-  <p><em>Oblivion on PS Vita Slim</em></p>
-</div>
-
-<table>
-  <tr>
-    <td width="50%"><img src="my%202%20ps%20vitas.png" width="100%" alt="Both physical PS Vita consoles"><br><em>Both physical PS Vita consoles</em></td>
-    <td width="50%"><img src="oblivion%20splash%20screen.png" width="100%" alt="Startup splash screen"><br><em>Startup splash screen</em></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="oblivion%20main%20menui.png" width="100%" alt="Main menu"><br><em>Main menu</em></td>
-    <td width="50%"><img src="oblivion%20loading%20screen.png" width="100%" alt="Loading screen"><br><em>Loading screen</em></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="oblivion%20slim%20intro.png" width="100%" alt="Original intro"><br><em>Original intro</em></td>
-    <td width="50%"><img src="oblivion%20goblin%20fight.png" width="100%" alt="Goblin combat"><br><em>Goblin combat</em></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="oblivion%20lock%20pick.png" width="100%" alt="Lockpicking"><br><em>Lockpicking</em></td>
-    <td width="50%"><img src="oblivion%20slim%20menu%20inventory.png" width="100%" alt="Inventory menu"><br><em>Inventory menu</em></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="entering%20cyrodill.png" width="100%" alt="Entering Cyrodiil"><br><em>Entering Cyrodiil</em></td>
-    <td width="50%"><img src="outside%20the%20bridge.png" width="100%" alt="Outdoor exploration"><br><em>Outdoor exploration</em></td>
-  </tr>
-</table>
-
 ## Previous development update — December 11, 2026
 
 **24 minutes of real open-world gameplay on PS Vita — still cooking! 🐇**
