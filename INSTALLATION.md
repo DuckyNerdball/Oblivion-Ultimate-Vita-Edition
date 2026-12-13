@@ -1,0 +1,72 @@
+# Oblivion – Ultimate Vita Edition: installation and compatibility
+
+**v0.0.1 Unstable Pre-Alpha — p513**
+
+This guide describes the packaged candidate. Check [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. This is the original 2006 PC game, not Remastered or the cancelled PSP prototype.
+
+## Requirements and compatibility
+
+| Edition / platform | Status |
+| --- | --- |
+| English Steam GOTY Deluxe | Physically tested on Vita Slim with p513 |
+| English Steam GOTY | Intended compatibility; not independently validated on p513 hardware |
+| Base game without add-ons | Intended compatibility |
+| GOG, retail DVD, other languages | Untested |
+| Remastered, PSP prototype, Windows DLL / OBSE mods | Unsupported |
+| PS Vita Slim | p513 physically tested |
+| PS Vita OLED | Earlier builds physically tested; p513 not separately validated |
+| PlayStation TV | Untested |
+
+You need a homebrew-enabled Vita (HENkaku/taiHEN), VitaShell, your own legally obtained original PC game files, approximately 6 GB of storage plus room for saves and caches, and the shader compiler extracted from your own console at `ur0:data/libshacccg.suprx`. Windows is needed for the optional preparation tool. Hardware testing used elevated clocks (ARM 444 MHz / GPU 222 MHz); standard-clock performance may differ.
+
+## Prepare and install
+
+1. Back up existing saves, achievements and configuration.
+2. Install the original PC game through Steam. Its typical location is `C:\Program Files (x86)\Steam\steamapps\common\Oblivion`, but libraries can be elsewhere.
+3. Obtain the VPK and Windows preparation tool from the project when available. Keep `Prepare Oblivion for PS Vita.cmd` and `prepare.ps1` together. Run the CMD file and follow its instructions. It prepares your local files; it does not supply the game.
+4. In VitaShell, connect by USB or FTP and copy the prepared data folder to the root of ux0. Avoid extra nested folders:
+
+```text
+ux0:data/oblivion/
+  Data/
+    Oblivion.esm
+    ... original archives and optional DLC ...
+  env.txt
+  Oblivion_default.ini
+  pc-setup-manifest.json
+```
+
+5. Check that the shader compiler exists at the path above. If missing, use an appropriate extraction utility on your own console.
+6. Install `Oblivion-Ultimate-Vita.vpk` in VitaShell and launch the new application bubble. Verify build p513 in the main menu.
+
+Manual setup is also possible by copying the complete original Data directory and the original Oblivion_default.ini to the locations above. The port generates its runtime configuration. The preparation tool is recommended for the tested setup.
+
+## First launch
+
+The game applies Vita-specific performance defaults on first use. In the main menu, press Square to optionally prepare 114 shader programs. The menu remains interactive. Some programs, especially near the end, can take longer. When the menu reports 114 prepared programs and the stop prompt disappears, preparation is complete. Pressing Square again during preparation stops it; cached results persist between launches. On the tested Slim, a subsequent preparation reached 114 almost immediately. Additional shaders can still compile during gameplay.
+
+Choose New Game and play normally. Save frequently in multiple slots.
+
+## What has been tested
+
+A clean p513 Slim session completed character creation, the original tutorial, magic and combat, Emperor encounters, class selection, sewer exit, custom achievements and fast travel without a crash. All ten official add-ons were detected and activated: Shivering Isles, Knights of the Nine, Horse Armor, The Orrery, Wizard's Tower, Vile Lair, Mehrunes' Razor, Spell Tomes, Thieves Den and Fighter's Stronghold. Their full questlines and the entire game are not validated.
+
+[Watch the latest physical Vita video](https://youtu.be/78SwY0XnNrE).
+
+## Performance and known issues
+
+Expect inconsistent frame rates, slow loading, occasional missing dialogue, graphical simplifications or errors, crashes and possible save problems. NPC-heavy scenes may be particularly slow. Adaptive resolution and reduced graphics settings are enabled by default. Stable 30 FPS is a target, not a guarantee. Custom achievements are not native PSN trophies; not all challenge triggers are implemented or validated.
+
+## Saves, updates and troubleshooting
+
+Saves and runtime settings are under `ux0:data/oblivion/My Games/Oblivion/`; achievements are stored separately in the Oblivion data directory. Back up both before updates or clean installs. Install compatible updates over the existing application only after reading release notes. Do not delete the data directory or shader cache routinely. Future save compatibility is not guaranteed.
+
+For a clean install, rename the old Oblivion data folder as a backup and transfer newly prepared files. If the application does not start, check the exact paths, free space and shader compiler. Allow time for loading and shader compilation. If gameplay crashes, restart and try a recent save. If persistent graphics problems occur, keep a backup before rebuilding the shader cache.
+
+Optional reports can include Vita model, build, game edition, location, steps to reproduce, port.log, RHI.log, stall.log, cg-fail files and crash dumps. Review logs for personal information before sharing. A report does not guarantee a response or fix.
+
+## Project terms
+
+Free, unofficial, experimental hobby project; no promised support, fixes, updates or schedule. Not affiliated with Bethesda, Microsoft or Sony. Users must supply their own lawfully obtained game files. Applicable third-party copyright and licence requirements remain in effect. Software is provided without warranties to the extent permitted by law; mandatory rights are not excluded.
+
+Have fun, enjoy the chaos, and save often. Seriously, save often! 🐇
