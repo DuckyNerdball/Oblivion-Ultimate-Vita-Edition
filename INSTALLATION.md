@@ -19,6 +19,28 @@ This guide describes the packaged candidate. Check [Releases](https://github.com
 
 You need a homebrew-enabled Vita (HENkaku/taiHEN), VitaShell, your own legally obtained original PC game files, approximately 6 GB of storage plus room for saves and caches, and the shader compiler extracted from your own console at `ur0:data/libshacccg.suprx`. Windows is needed for the optional preparation tool. Hardware testing used elevated clocks (ARM 444 MHz / GPU 222 MHz); standard-clock performance may differ.
 
+### Verified PC reference installation (p513)
+
+The original PC installation used for the successful p513 tests on physical PS Vita Slim and OLED was:
+
+| Parameter | Tested reference |
+| --- | --- |
+| Distribution / edition | Steam — Game of the Year Edition (2009), with GOTY Deluxe content |
+| Steam AppID | `22330` |
+| Steam BuildID | `1510065` |
+| Steam branch | Default Public Version (last updated May 9, 2018, as displayed by Steam) |
+| Original executable | `Oblivion.exe` |
+| File version | `1.2.0.416` |
+| Product version | `1.2.0416` |
+| Executable size | 7,898,624 bytes |
+| Executable language | English (United States) |
+| Game language | English (`iLanguage=0`) |
+| Official add-ons | All ten installed |
+
+To compare your PC installation, open the game's Properties in Steam and check **Updates** for the Build ID and **Game Versions & Betas** for the selected branch. Under **Installed Files**, select **Browse**, then right-click `Oblivion.exe` in Windows Explorer and open **Properties > Details** to check its file version and language. The **General** tab shows its exact size in bytes.
+
+These identifiers document the tested reference, not a requirement to obtain that exact Steam build or all ten add-ons. Other original PC editions may work, as described in the compatibility table above, but have not all been independently validated. The Windows executable is identified for reference only; the Vita application runs natively and does not execute the Windows executable. Oblivion Remastered is unsupported.
+
 ## Prepare and install
 
 1. Back up existing saves, achievements and configuration.
