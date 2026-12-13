@@ -41,11 +41,21 @@ ux0:data/oblivion/
 
 Manual setup is also possible by copying the complete original Data directory and the original Oblivion_default.ini to the locations above. The port generates its runtime configuration. The preparation tool is recommended for the tested setup.
 
-## First launch
+## First launch — recommended tested procedure
 
-The game applies Vita-specific performance defaults on first use. In the main menu, press Square to optionally prepare 114 shader programs. The menu remains interactive. Some programs, especially near the end, can take longer. When the menu reports 114 prepared programs and the stop prompt disappears, preparation is complete. Pressing Square again during preparation stops it; cached results persist between launches. On the tested Slim, a subsequent preparation reached 114 almost immediately. Additional shaders can still compile during gameplay.
+The game applies Vita-specific performance defaults on first use. The following procedure was successfully tested on physical PS Vita Slim and OLED with p513:
 
-Choose New Game and play normally. Save frequently in multiple slots.
+1. Launch the game and wait for the main menu.
+2. Press Square to prepare the 114 shader programs. The menu remains interactive, and some programs, especially near the end, may take longer.
+3. Wait until the menu reports 114 prepared programs and the stop prompt disappears.
+4. Fully close the game application, then launch it again. The prepared shaders are cached and persist across launches.
+5. Choose New Game, or Continue to resume an existing save.
+
+Starting a new game and continuing from saves after this restart have been tested successfully on both Vita models. Starting or continuing immediately after shader preparation in the same application session has not been separately tested. The restart is therefore recommended for p513; it is not established as a technical requirement.
+
+Shader preparation is optional. Pressing Square again during preparation stops it; cached results persist between launches. On the tested Slim, a subsequent preparation reached 114 almost immediately. Additional shaders can still compile during gameplay.
+
+Save frequently in multiple slots.
 
 ## What has been tested
 
