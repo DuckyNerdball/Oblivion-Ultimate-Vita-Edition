@@ -8,7 +8,7 @@
 ![Platform](https://img.shields.io/badge/Platform-PS_Vita-244b80?style=for-the-badge)
 ![Architecture](https://img.shields.io/badge/Architecture-ARMv7-7d633d?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Pre--Alpha-b58b49?style=for-the-badge)
-![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p366-39734d?style=for-the-badge)
+![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p513-39734d?style=for-the-badge)
 
 [Gameplay video](#gameplay-demonstration) · [About](#about) · [Development status](#development-status) · [Screenshots](#screenshots) · [Devlog](#development-log) · [Roadmap](#roadmap) · [Credits](#credits)
 
@@ -18,19 +18,28 @@
 
 ## Latest update — December 13, 2026
 
-**A public unstable proof-of-concept VPK is in preparation! 🐇**
+**p513 — the first unstable pre-alpha candidate has completed the original tutorial on physical PS Vita Slim! 🐇**
 
-I'm working towards making an early experimental Vita build available here on GitHub as soon as the release checks are complete. Rather than waiting for a polished alpha, I'd like everyone with compatible hardware and their own legally obtained copy of the original PC game to have a chance to explore Cyrodiil, experiment and enjoy the ridiculous glitches that come with an early port.
+<div align="center">
+  <a href="https://youtu.be/78SwY0XnNrE"><img src="https://i.ytimg.com/vi/78SwY0XnNrE/hqdefault.jpg" width="850" alt="Latest p513 physical PS Vita video"></a>
+  <p><strong><a href="https://youtu.be/78SwY0XnNrE">▶ Watch the new 38-minute video</a></strong></p>
+  <p><em>p513 · December 13, 2026 · Physical PS Vita · Native ARMv7</em></p>
+</div>
 
-This will be a free, unofficial, unstable pre-alpha — not a finished game. Expect crashes, graphical glitches, inconsistent performance, incomplete features and possible save issues. Back up your saves before experimenting.
+After roughly two weeks of development, I completed the original tutorial on a clean PS Vita Slim installation without a crash, including the Orc character creation, electric staff encounter, Emperor's scripted fights, class selection, sewer exit and fast travel in Cyrodiil. All ten official add-ons were activated. Dawn Patrol and Free at Last achievements unlocked.
 
-Feel free to share funny discoveries, screenshots, videos and optional bug reports. This is a hobby project, not a support service or a promise to fix every reported issue. There is no guaranteed support, update schedule or release date.
+Optional shader preparation completed all 114 programs on real hardware; after restarting, the cached programs were available almost immediately. Character models and the Emperor's hair rendered correctly. The separate Vita3K regression suite completed 33/33 segments without failed loads or engine allocation failures. Emulator results are not physical FPS measurements.
 
-The intended installation will require your own original PC game files (Steam GOTY or GOTY Deluxe, with optional DLC). Original game assets will not be included. The VPK and installation instructions are still being prepared, subject to final technical and redistribution checks.
+**v0.0.1 — Unstable Pre-Alpha (p513):** the candidate is packaged. Public download availability is subject to final distribution checks; see [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases).
 
-[Keep an eye on GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases). Nothing is available to download yet.
+- [Installation and compatibility guide](INSTALLATION.md)
+- [Latest video](https://youtu.be/78SwY0XnNrE)
 
-**Have fun, experiment, and enjoy the chaos!**
+Expect inconsistent FPS, slow loading, occasional missing dialogue audio, graphical defects and possible crashes or save issues. The entire game and DLC questlines have not been validated. Save often, in multiple slots.
+
+This is my personal hobby project alongside nursing school. Feedback is welcome, but there is no promise of support, fixes, future updates or a schedule. The next planned technical experiment is STEP286: a separate Direct GXM rendering backend, preserving vitaGL as a reference.
+
+**Have fun, enjoy the chaos, and save often. Seriously, save often!**
 
 ## Previous development update — December 11, 2026
 
@@ -60,7 +69,7 @@ Dedicated rendering and dynamic buffer snapshots have now been tested together o
 
 These measurements used 50% internal scene scale, ARM 444 MHz and GPU 222 MHz. They are scene-specific, not whole-game or native-resolution performance. Session 51 subsequently crashed during a cell transition.
 
-**p366 — latest hardware-tested milestone**
+**p366 — historical hardware-tested milestone**
 
 | Physical hardware test | Result |
 | --- | --- |
@@ -194,7 +203,7 @@ I have additionally explored Imperial City in an earlier p215 hardware session, 
 
 ## Gameplay demonstration
 
-**Latest video: [p366 — 24 minutes of open-world gameplay with live commentary](https://www.youtube.com/watch?v=zq_s2DnM7wE).** See the December 11 update above for the full context and known issues.
+**Latest video: [p513 — 38-minute physical Vita demonstration](https://youtu.be/78SwY0XnNrE).** See the December 13 update above. The p366 video remains available in the December 11 update.
 
 ### Previous gameplay video — p205
 
@@ -230,7 +239,7 @@ This is my first game porting project, which I work on alongside nursing school.
 
 ## Development status
 
-**Latest hardware-tested build: p366 — repeated door transitions, deliberate shader-stall regression and nearly 24 minutes of ordinary gameplay. STEP284 development through p371 is underway; newer changes await physical hardware validation.**
+**Latest hardware-tested build: p513 — clean-install shader preparation, complete original tutorial, sewer exit and fast travel on physical PS Vita Slim without a crash in the reported session. Performance and long-session stability remain experimental.**
 
 **Pre-alpha — not yet a complete playable game.**
 
@@ -281,7 +290,7 @@ Several implemented systems are still partial. Emulator results and physical har
 
 ## Screenshots
 
-*The physical Vita photos below document earlier milestones. For the latest footage, watch the [p366 24-minute gameplay video](https://www.youtube.com/watch?v=zq_s2DnM7wE).*
+*The photos below document earlier milestones. For the latest footage, watch the [p513 video](https://youtu.be/78SwY0XnNrE).*
 
 ### Physical PS Vita — p205 · December 8, 2026
 
@@ -371,6 +380,8 @@ The exaggerated FaceGen preview demonstrates slider deformation at an extreme se
 
 ## Development log
 
+- **13 December 2026 — p513 / STEP285-R:** [38-minute video](https://youtu.be/78SwY0XnNrE), clean Slim tutorial completed, shader cache persistence demonstrated, pre-alpha candidate packaged.
+
 - **11 December 2026 — p366 / STEP284:** [24-minute real gameplay video](https://www.youtube.com/watch?v=zq_s2DnM7wE), repeated-door memory stress and shader-stall regressions; new work on sustained memory safety, FaceGen, rendering quality and engine optimization.
 
 - **10 December 2026 — p338:** physical hardware benchmark, dedicated render-thread gains in selected scenes, and ongoing engine optimization. See the latest development update above.
@@ -419,7 +430,7 @@ Following the planned unstable proof-of-concept preview, the first playable alph
 
 ## Downloads and installation
 
-There is no public playable release yet. An unstable proof-of-concept VPK is in preparation; installation instructions and supported game-data requirements will accompany the release once the necessary checks are complete.
+The p513 unstable pre-alpha candidate has been packaged. Check [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. Read the [installation and compatibility guide](INSTALLATION.md) before installing. The English Steam GOTY Deluxe edition is physically tested; English Steam GOTY is intended to work. Other editions and languages remain untested. Original game files are required.
 
 ## Credits
 
