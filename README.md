@@ -47,32 +47,32 @@ Original photographs from the developer, showing the p513 milestone on physical 
 
 <table>
   <tr>
-    <td width="50%"><img src="vita%20menu%20screen%20with%20cover.png" width="100%" alt="Oblivion on physical PS Vita"><br><em>Oblivion on physical PS Vita</em></td>
-    <td width="50%"><img src="my%202%20ps%20vita.png" width="100%" alt="Both PS Vita consoles"><br><em>Both PS Vita consoles</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/vita%20menu%20screen%20with%20cover.png" width="100%" alt="Oblivion on physical PS Vita"><br><em>Oblivion on physical PS Vita</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/my%202%20ps%20vita.png" width="100%" alt="Both PS Vita consoles"><br><em>Both PS Vita consoles</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="vita%20ultimate%20menu.png" width="100%" alt="Ultimate Vita Edition main menu"><br><em>Ultimate Vita Edition main menu</em></td>
-    <td width="50%"><img src="the%20screen%20livearea.png" width="100%" alt="LiveArea"><br><em>LiveArea</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/vita%20ultimate%20menu.png" width="100%" alt="Ultimate Vita Edition main menu"><br><em>Ultimate Vita Edition main menu</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/the%20screen%20livearea.png" width="100%" alt="LiveArea"><br><em>LiveArea</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="live%20area%20bagground.png" width="100%" alt="LiveArea background"><br><em>LiveArea background</em></td>
-    <td width="50%"><img src="live%20area%20bagground%20-%20Copy.png" width="100%" alt="LiveArea — additional photograph"><br><em>LiveArea — additional photograph</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/live%20area%20bagground.png" width="100%" alt="LiveArea background"><br><em>LiveArea background</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/live%20area%20bagground%20-%20Copy.png" width="100%" alt="LiveArea — additional photograph"><br><em>LiveArea — additional photograph</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="menu%20loading%20screen.png" width="100%" alt="Loading screen"><br><em>Loading screen</em></td>
-    <td width="50%"><img src="goblin%20fight.png" width="100%" alt="Goblin combat"><br><em>Goblin combat</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/menu%20loading%20screen.png" width="100%" alt="Loading screen"><br><em>Loading screen</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/goblin%20fight.png" width="100%" alt="Goblin combat"><br><em>Goblin combat</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="goblin%20fight%20-%20Copy.png" width="100%" alt="Goblin combat — additional photograph"><br><em>Goblin combat — additional photograph</em></td>
-    <td width="50%"><img src="lockpick%20system.png" width="100%" alt="Lockpicking"><br><em>Lockpicking</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/goblin%20fight%20-%20Copy.png" width="100%" alt="Goblin combat — additional photograph"><br><em>Goblin combat — additional photograph</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/lockpick%20system.png" width="100%" alt="Lockpicking"><br><em>Lockpicking</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="lockpick%20system%20-%20Copy.png" width="100%" alt="Lockpicking — additional photograph"><br><em>Lockpicking — additional photograph</em></td>
-    <td width="50%"><img src="orc%20inventory.png" width="100%" alt="Orc inventory"><br><em>Orc inventory</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/lockpick%20system%20-%20Copy.png" width="100%" alt="Lockpicking — additional photograph"><br><em>Lockpicking — additional photograph</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/orc%20inventory.png" width="100%" alt="Orc inventory"><br><em>Orc inventory</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="entering%20cyrodill.png" width="100%" alt="Entering Cyrodiil"><br><em>Entering Cyrodiil</em></td>
-    <td width="50%"><img src="entering%20cyrodill%20brigde.png" width="100%" alt="Cyrodiil bridge"><br><em>Cyrodiil bridge</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/entering%20cyrodill.png" width="100%" alt="Entering Cyrodiil"><br><em>Entering Cyrodiil</em></td>
+    <td width="50%"><img src="docs/images/v0.0.1/entering%20cyrodill%20brigde.png" width="100%" alt="Cyrodiil bridge"><br><em>Cyrodiil bridge</em></td>
   </tr>
 </table>
 
