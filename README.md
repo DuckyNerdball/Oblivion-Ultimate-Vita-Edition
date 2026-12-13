@@ -18,7 +18,7 @@
 
 ## Latest update — December 13, 2026
 
-**p513 — the first unstable pre-alpha candidate has completed the original tutorial on physical PS Vita Slim! 🐇**
+**p513 — v0.0.1 is OUT NOW! Clean installations successfully tested on physical PS Vita Slim and OLED. 🐇**
 
 <div align="center">
   <a href="https://youtu.be/78SwY0XnNrE"><img src="https://i.ytimg.com/vi/78SwY0XnNrE/hqdefault.jpg" width="850" alt="Latest p513 physical PS Vita video"></a>
@@ -30,7 +30,9 @@ After roughly two weeks of development, I completed the original tutorial on a c
 
 Optional shader preparation completed all 114 programs on real hardware; after restarting, the cached programs were available almost immediately. Character models and the Emperor's hair rendered correctly. The separate Vita3K regression suite completed 33/33 segments without failed loads or engine allocation failures. Emulator results are not physical FPS measurements.
 
-**v0.0.1 — Unstable Pre-Alpha (p513):** the candidate is packaged. Public download availability is subject to final distribution checks; see [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases).
+**v0.0.1 — Unstable Pre-Alpha (p513):** [Public release and downloads](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1).
+
+**OLED validation — December 13, 2026:** I also performed a clean installation on my physical PS Vita OLED using the Windows preparation tool, my original Steam GOTY Deluxe files and the released p513 VPK. Installation and gameplay worked successfully, as on the Slim. The complete tutorial milestone above refers to the Slim session; no separate OLED performance benchmark or full tutorial completion is claimed.
 
 - [Installation and compatibility guide](INSTALLATION.md)
 - [Latest video](https://youtu.be/78SwY0XnNrE)
@@ -274,7 +276,7 @@ This is my first game porting project, which I work on alongside nursing school.
 
 ## Development status
 
-**Latest hardware-tested build: p513 — clean-install shader preparation, complete original tutorial, sewer exit and fast travel on physical PS Vita Slim without a crash in the reported session. Performance and long-session stability remain experimental.**
+**Latest hardware-tested build: p513 — successful clean installations on physical PS Vita Slim and OLED. Complete original tutorial, sewer exit and fast travel without a crash in the reported Slim session. Performance and long-session stability remain experimental.**
 
 **Pre-alpha — not yet a complete playable game.**
 
@@ -415,7 +417,7 @@ The exaggerated FaceGen preview demonstrates slider deformation at an extreme se
 
 ## Development log
 
-- **13 December 2026 — p513 / STEP285-R:** [38-minute video](https://youtu.be/78SwY0XnNrE), clean Slim tutorial completed, shader cache persistence demonstrated, pre-alpha candidate packaged.
+- **13 December 2026 — p513 / STEP285-R:** [38-minute video](https://youtu.be/78SwY0XnNrE), clean Slim tutorial completed, shader cache persistence demonstrated, public pre-alpha released and clean OLED installation successfully tested.
 
 - **11 December 2026 — p366 / STEP284:** [24-minute real gameplay video](https://www.youtube.com/watch?v=zq_s2DnM7wE), repeated-door memory stress and shader-stall regressions; new work on sustained memory safety, FaceGen, rendering quality and engine optimization.
 
@@ -465,7 +467,7 @@ Following the planned unstable proof-of-concept preview, the first playable alph
 
 ## Downloads and installation
 
-The p513 unstable pre-alpha candidate has been packaged. Check [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. Read the [installation and compatibility guide](INSTALLATION.md) before installing. The English Steam GOTY Deluxe edition is physically tested; English Steam GOTY is intended to work. Other editions and languages remain untested. Original game files are required.
+The p513 unstable pre-alpha is publicly available from [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). Read the [installation and compatibility guide](INSTALLATION.md) before installing. The English Steam GOTY Deluxe edition is physically tested on both PS Vita Slim and OLED; English Steam GOTY is intended to work. Other editions and languages remain untested. Original game files are required.
 
 ## Credits
 
