@@ -497,22 +497,19 @@ The p513 unstable pre-alpha is publicly available from [GitHub Releases](https:/
 
 ## Credits
 
-- Bethesda Game Studios — the original *The Elder Scrolls IV: Oblivion*.
-- [new-coke / Viblivion](https://github.com/new-coke/viblivion) — Nintendo Switch port and reconstructed-engine research.
-- [SurDno / tes4decomp-public](https://github.com/SurDno/tes4decomp-public) — reconstructed Oblivion engine source.
-- [Oblivion Android](https://github.com/HHKK0127/Oblivion_Android) — engine development reference.
-- [NVForever](https://github.com/elpepi21/NVForever) and the Fallout: New Vegas Vita development community — platform research and inspiration.
-- [VitaSDK](https://vitasdk.org/), [vitaGL](https://github.com/Rinnegatamante/vitaGL) and [Jolt Physics](https://github.com/jrouwe/JoltPhysics) — development tools and libraries.
-- The PS Vita homebrew community.
+This Vita adaptation stands on the shoulders of existing community work. All credit for the upstream Oblivion decompilation belongs to TES4Decomp and its contributors.
 
-Development is assisted by Claude and OpenAI Codex/ChatGPT. Existing source attribution and notices are retained as applicable.
+- **Bethesda Game Studios** — the original *The Elder Scrolls IV: Oblivion*.
+- **[SurDno / TES4Decomp](https://github.com/SurDno/tes4decomp-public)** and contributors — original engine reconstruction and decompilation.
+- **[new-coke / Viblivion](https://github.com/new-coke/viblivion)** and contributors — modern native engine port and major foundation for the Vita adaptation.
+- **[VitaSDK](https://vitasdk.org/), [Rinnegatamante / vitaGL](https://github.com/Rinnegatamante/vitaGL), and [Vita3K](https://github.com/Vita3K/Vita3K)** and contributors — toolchain, rendering, debugging and testing infrastructure.
+- **[Jorrit Rouwe / Jolt Physics](https://github.com/jrouwe/JoltPhysics)** — physics library used in the earlier prototype.
+- **[Oblivion Android](https://github.com/HHKK0127/Oblivion_Android), [NVForever](https://github.com/elpepi21/NVForever), and [j-w-i / OpenSK-Vita](https://github.com/j-w-i/OpenSK-Vita)** — technical references and inspiration, including Vita-native rendering research.
+- **[Patrick Rasmussen](https://github.com/patrickrasmussen1996)** — Vita adaptation, project coordination, integration, hardware testing and release management.
+- **Anthropic Claude / Claude Code and OpenAI ChatGPT / Codex** — AI-assisted development.
+- **The PS Vita homebrew and Oblivion communities** — research, feedback, testing and bug reports.
 
-This is an unofficial fan project, not an official Bethesda or PlayStation release. Original game assets and trademarks belong to their respective rights holders.
+**[Full credits and acknowledgements](CREDITS.md)** · **[Third-party notices and preliminary licensing review](THIRD_PARTY_NOTICES.md)**
 
----
+Thank you to everyone whose work made this experiment possible. If an attribution is missing or inaccurate, please let me know through GitHub Issues. ❤️🐇
 
-<div align="center">
-
-*The road to Cyrodiil begins in a prison cell.*
-
-</div>
