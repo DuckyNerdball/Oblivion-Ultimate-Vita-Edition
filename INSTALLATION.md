@@ -97,7 +97,13 @@ Saves and runtime settings are under `ux0:data/oblivion/My Games/Oblivion/`; ach
 
 For a clean install, rename the old Oblivion data folder as a backup and transfer newly prepared files. If the application does not start, check the exact paths, free space and shader compiler. Allow time for loading and shader compilation. If gameplay crashes, restart and try a recent save. If persistent graphics problems occur, keep a backup before rebuilding the shader cache.
 
-Optional reports can include Vita model, build, game edition, location, steps to reproduce, port.log, RHI.log, stall.log, cg-fail files and crash dumps. Review logs for personal information before sharing. A report does not guarantee a response or fix.
+### Report a bug or glitch
+
+If you find a graphical glitch, crash, performance problem, gameplay bug, audio issue or installation problem, feel free to [submit a bug report](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml). You can also [browse existing reports](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues) before opening a new one.
+
+Include your Vita model, port build, game edition and language, location and steps to reproduce if known. Screenshots, videos, port.log, RHI.log, stall.log, cg-fail files and crash dumps are optional. Review logs and dumps for private information before sharing. Do not upload original game files or credentials.
+
+Reports are welcome, but a response, fix or future update is not guaranteed.
 
 ## Project terms
 
