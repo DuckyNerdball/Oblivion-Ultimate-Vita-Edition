@@ -8,7 +8,7 @@
 ![Platform](https://img.shields.io/badge/Platform-PS_Vita-244b80?style=for-the-badge)
 ![Architecture](https://img.shields.io/badge/Architecture-ARMv7-7d633d?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Pre--Alpha-b58b49?style=for-the-badge)
-![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p530-39734d?style=for-the-badge)
+![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p546-39734d?style=for-the-badge)
 [![Public release](https://img.shields.io/badge/Public_release-v0.0.1-244b80?style=for-the-badge)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
 
 [![Download latest public release](https://img.shields.io/badge/DOWNLOAD-LATEST_PUBLIC_RELEASE-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
@@ -25,7 +25,17 @@
 
 ---
 
-## Development update — December 14, 2026
+## Development update — December 14, 2026 (evening)
+
+**STEP286 — from running Oblivion to making real gameplay smoother. 🐇**
+
+p546 completed a 53-segment physical OLED benchmark without failed save loads. Ordinary gameplay at Rindir's Staffs exposed much heavier rendering and NPC costs, especially during guard combat. The latest internal work through p569 targets redundant lighting passes, repeated character geometry copies, NPC update spikes, crime-alarm processing, file access and unnecessary water simulation.
+
+Five-language support (English, German, French, Spanish and Italian) is in development alongside an expanded Achievement Journal: 660 definitions, 481 with implemented triggers, many still awaiting individual validation. Optional native Vita trophies remain experimental.
+
+**[Read the new development log — what changed, why it matters and what still needs testing](docs/devlogs/2026-12-14-step286-engine-progress.md).** New p555–p569 improvements are not yet performance-validated on physical Vita. No new release or release date is announced; the public download remains v0.0.1 (p513).
+
+## Earlier development update — December 14, 2026
 
 **STEP286 — native GXM running on physical PS Vita OLED! 🐇**
 
@@ -319,7 +329,7 @@ This is my first game porting project, which I work on alongside nursing school.
 
 ## Development status
 
-**Latest experimental hardware-tested build: p530 (OLED benchmark validation; [results](BENCHMARK_RESULTS.md)). Public hardware-tested build: p513 — successful clean installations on physical PS Vita Slim and OLED. Complete original tutorial, sewer exit and fast travel without a crash in the reported Slim session. Performance and long-session stability remain experimental.**
+**Latest experimental hardware-tested build: p546 (OLED benchmark and manual gameplay; [development update](docs/devlogs/2026-12-14-step286-engine-progress.md)). Public hardware-tested build: p513 — successful clean installations on physical PS Vita Slim and OLED. Complete original tutorial, sewer exit and fast travel without a crash in the reported Slim session. Performance and long-session stability remain experimental.**
 
 **Pre-alpha — not yet a complete playable game.**
 
@@ -460,6 +470,8 @@ The exaggerated FaceGen preview demonstrates slider deformation at an extreme se
 
 ## Development log
 
+- **14 December 2026 — p546–p569 / STEP286 (evening):** [engine optimization, real gameplay profiling, loading, five-language development and achievements](docs/devlogs/2026-12-14-step286-engine-progress.md). Physical p546 measurements are distinguished from newer experimental changes.
+
 - **14 December 2026 — p530 / STEP286:** [physical OLED benchmark results](BENCHMARK_RESULTS.md), native GXM validated and preliminary performance comparisons with p513.
 
 - **13 December 2026 — p513 / STEP285-R:** [38-minute video](https://youtu.be/78SwY0XnNrE), clean Slim tutorial completed, shader cache persistence demonstrated, public pre-alpha released and clean OLED installation successfully tested.
@@ -499,20 +511,21 @@ Independent optimization work includes vertex/index processing, memory copies, G
 | First exterior gameplay in Cyrodiil | Demonstrated (p205) |
 | Improved analog movement and menu controls | Emulator-tested analog changes; hardware validation and menu fixes pending |
 | Official DLC support | All ten add-ons loaded in Vita3K; quest notifications observed on hardware; full gameplay validation pending |
-| Ultimate Vita Edition achievements | 361 definitions, journal and rewards implemented in part; 259 exclusive triggers pending, others need validation |
+| Ultimate Vita Edition achievements | Development catalogue: 660 definitions, 481 implemented triggers, 179 pending; individual validation ongoing (not yet released) |
 | Achievement Journal and rewards | Pause-menu access confirmed on hardware; progress, tracking, claiming and persistence refinement ongoing |
-| Native Vita trophies | Feasibility investigation; separate from internal achievements |
+| Native Vita trophies | Experimental 110-definition pack; optional plugin integration, physical validation and multiple-set feasibility pending |
 | Professional LiveArea and startup presentation | Icon confirmed on hardware; background, splash and music unfinished |
 | Open-world gameplay and fast travel | Demonstrated on p366; sustained memory safety and broader world streaming remain under development |
 | Visual quality | Higher-resolution face textures, adaptive resolution, upscaling and shader fallback in development; hardware validation pending |
 | Engine performance and loading | Dedicated render thread and buffer-copy gains demonstrated; geometry, GPU state, multicore, NEON, AI and loading optimization ongoing |
+| Five-language support | English, German, French, Spanish and Italian development fixtures; emulator regression and physical validation pending; not yet released |
 | Full original game | Long-term goal |
 
 Following the planned unstable proof-of-concept preview, the first playable alpha milestone is intended to cover the original opening, character creation, Imperial Prison and the tutorial through the sewer exit into Cyrodiil. This is a target, not a release commitment.
 
 ## Downloads and installation
 
-The p513 unstable pre-alpha is publicly available from [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). Read the [installation and compatibility guide](INSTALLATION.md) before installing. The English Steam GOTY Deluxe edition is physically tested on both PS Vita Slim and OLED; English Steam GOTY is intended to work. Other editions and languages remain untested. Original game files are required.
+The p513 unstable pre-alpha is publicly available from [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). Read the [installation and compatibility guide](INSTALLATION.md) before installing. The English Steam GOTY Deluxe edition is physically tested on both PS Vita Slim and OLED; English Steam GOTY is intended to work. Other editions and languages are not validated for the public p513 release. Five-language support is undergoing separate development testing. Original game files are required.
 
 ## Credits
 
