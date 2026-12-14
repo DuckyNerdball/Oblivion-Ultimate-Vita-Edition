@@ -8,7 +8,16 @@
 ![Platform](https://img.shields.io/badge/Platform-PS_Vita-244b80?style=for-the-badge)
 ![Architecture](https://img.shields.io/badge/Architecture-ARMv7-7d633d?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Pre--Alpha-b58b49?style=for-the-badge)
-![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p513-39734d?style=for-the-badge)
+![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p530-39734d?style=for-the-badge)
+[![Public release](https://img.shields.io/badge/Public_release-v0.0.1-244b80?style=for-the-badge)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
+
+[![Download latest public release](https://img.shields.io/badge/DOWNLOAD-LATEST_PUBLIC_RELEASE-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
+
+**v0.0.1 — Unstable Pre-Alpha (p513) · Available now!**
+
+*Original PC game files required. Read the [installation guide](INSTALLATION.md) before downloading.*
+
+[All releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases)
 
 [Gameplay video](#gameplay-demonstration) · [About](#about) · [Development status](#development-status) · [Screenshots](#screenshots) · [Devlog](#development-log) · [Benchmarks](BENCHMARK_RESULTS.md) · [Roadmap](#roadmap) · [Credits](#credits) · [Report a bug](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
 
