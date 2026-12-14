@@ -43,6 +43,8 @@ These identifiers document the tested reference, not a requirement to obtain tha
 
 ## Prepare and install
 
+### Method A — Automatic Windows preparation (recommended, physically tested)
+
 1. Back up existing saves, achievements and configuration.
 2. Install the original PC game through Steam. Its typical location is `C:\Program Files (x86)\Steam\steamapps\common\Oblivion`, but libraries can be elsewhere.
 3. Download the VPK and Windows preparation tool from the [v0.0.1 release](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). Keep `Prepare Oblivion for PS Vita.cmd` and `prepare.ps1` together. Run the CMD file and follow its instructions. It prepares your local files; it does not supply the game.
@@ -61,7 +63,34 @@ ux0:data/oblivion/
 5. Check that the shader compiler exists at the path above. If missing, use an appropriate extraction utility on your own console.
 6. Install `Oblivion-Ultimate-Vita.vpk` in VitaShell and launch the new application bubble. Verify build p513 in the main menu.
 
-Manual setup is also possible by copying the complete original Data directory and the original Oblivion_default.ini to the locations above. The port generates its runtime configuration. The preparation tool is recommended for the tested setup.
+### Method B — Experimental manual installation (without the Windows preparation tool)
+
+> **Experimental / untested on physical hardware with p513.** The recommended and physically tested method is the Windows preparation tool above. This alternative is a proposed manual procedure, not a confirmed working installation or a promise of compatibility.
+
+The port reads original PC game data natively on the Vita; it does not run the Windows executable. In principle, manually placing the same original data in the expected directories should work. This may be useful if you already have access to your own lawfully obtained original Oblivion PC files on Linux, macOS, Android or another device capable of transferring files to your Vita. It does not provide a way to obtain the game files without owning the game.
+
+1. Back up any existing Oblivion saves, achievements, settings and shader cache. For a clean experiment, rename the existing `ux0:data/oblivion/` folder as a backup rather than deleting it.
+2. Locate the original installed PC game's `Data` directory and the `Oblivion_default.ini` file next to the original PC executable. The English Steam GOTY Deluxe installation described above is the best reference for this experiment.
+3. Using VitaShell (USB or FTP, depending on your device), create `ux0:data/oblivion/` and copy the **entire original Data directory** into it, preserving its contents and subdirectories. Keep the original BSA archives intact; individual archive extraction is not part of this proposed method.
+4. Copy the original `Oblivion_default.ini` into `ux0:data/oblivion/`, alongside the Data directory, not inside it.
+
+```text
+ux0:data/oblivion/
+  Data/
+    Oblivion.esm
+    ... original BSA archives, other data and any owned DLC ...
+  Oblivion_default.ini
+```
+
+5. Check that the shader compiler extracted from your own Vita is present at `ur0:data/libshacccg.suprx`. Install the official p513 VPK from the project's release page using VitaShell.
+6. Follow the **First launch — recommended tested procedure** below: prepare the shaders using Square, wait for preparation to finish, fully close the application, relaunch it and try New Game.
+7. If it works, test saving and loading before investing significant time in a playthrough. If it fails, verify the paths and files, keep your logs and use the recommended Windows preparation method when available.
+
+**Important limitations:** The port is expected to generate its runtime configuration, but this manual procedure has not been verified to reproduce all of the Windows tool's output. In particular, the tool also supplies `env.txt` and `pc-setup-manifest.json`; whether omitting these files changes startup, configuration or performance on p513 has not been independently tested. Do not assume the minimal layout above is equivalent to the prepared installation. Do not replace missing files with unofficial downloads or invent configuration values. No additional game-data archive is supplied by this project.
+
+If you try this method, a [bug report or compatibility report](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml) describing your Vita model, original game edition and language, whether the menu and shader preparation worked, and whether New Game and save/load worked would be welcome. Please identify it as an experimental manual installation. Do not upload original game files.
+
+The Windows preparation tool remains the recommended installation method until manual installation is tested on physical hardware.
 
 ## First launch — recommended tested procedure
 
