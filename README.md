@@ -10,13 +10,21 @@
 ![Status](https://img.shields.io/badge/Status-Pre--Alpha-b58b49?style=for-the-badge)
 ![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p513-39734d?style=for-the-badge)
 
-[Gameplay video](#gameplay-demonstration) · [About](#about) · [Development status](#development-status) · [Screenshots](#screenshots) · [Devlog](#development-log) · [Roadmap](#roadmap) · [Credits](#credits) · [Report a bug](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
+[Gameplay video](#gameplay-demonstration) · [About](#about) · [Development status](#development-status) · [Screenshots](#screenshots) · [Devlog](#development-log) · [Benchmarks](BENCHMARK_RESULTS.md) · [Roadmap](#roadmap) · [Credits](#credits) · [Report a bug](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
 
 </div>
 
 ---
 
-## Latest update — December 13, 2026
+## Development update — December 14, 2026
+
+**STEP286 — native GXM running on physical PS Vita OLED! 🐇**
+
+Today's experimental p530 and public p513 hardware tests completed 107/107 benchmark segments across three sessions, with no failed save loads reported. Selected p530 A/B tests show up to 39.6% higher FPS with the combined STEP286 optimizations enabled (Rindir's Staffs, 50% internal render scale). This is not a whole-game improvement or a gain from GXM alone. The separate p513-to-p530 ceiling comparison also shows promising scene-specific gains; Glenroy is excluded from speedup claims because its workloads differ substantially.
+
+**[Read the physical hardware benchmark report](BENCHMARK_RESULTS.md)** for FPS, frame times, settings, limitations and the next optimization priorities. p530 remains private and experimental; the public download is still v0.0.1 (p513). No new release or release date is announced.
+
+## Latest public release — December 13, 2026
 
 **p513 — v0.0.1 is OUT NOW! Clean installations successfully tested on physical PS Vita Slim and OLED. 🐇**
 
@@ -302,7 +310,7 @@ This is my first game porting project, which I work on alongside nursing school.
 
 ## Development status
 
-**Latest hardware-tested build: p513 — successful clean installations on physical PS Vita Slim and OLED. Complete original tutorial, sewer exit and fast travel without a crash in the reported Slim session. Performance and long-session stability remain experimental.**
+**Latest experimental hardware-tested build: p530 (OLED benchmark validation; [results](BENCHMARK_RESULTS.md)). Public hardware-tested build: p513 — successful clean installations on physical PS Vita Slim and OLED. Complete original tutorial, sewer exit and fast travel without a crash in the reported Slim session. Performance and long-session stability remain experimental.**
 
 **Pre-alpha — not yet a complete playable game.**
 
@@ -442,6 +450,8 @@ Development captures from **Vita3K (PC emulator)**, collected December 5, 2026. 
 The exaggerated FaceGen preview demonstrates slider deformation at an extreme setting. These are work-in-progress captures, not final visuals. v068 is shown in these historical emulator captures; v067 was the earlier prototype hardware milestone.
 
 ## Development log
+
+- **14 December 2026 — p530 / STEP286:** [physical OLED benchmark results](BENCHMARK_RESULTS.md), native GXM validated and preliminary performance comparisons with p513.
 
 - **13 December 2026 — p513 / STEP285-R:** [38-minute video](https://youtu.be/78SwY0XnNrE), clean Slim tutorial completed, shader cache persistence demonstrated, public pre-alpha released and clean OLED installation successfully tested.
 
