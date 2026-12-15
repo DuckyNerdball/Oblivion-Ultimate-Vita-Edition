@@ -1,7 +1,7 @@
 # LGPL libraries: source code and relinking, v0.0.2
 
 The program `eboot.bin` in `Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk` is one statically linked file. These parts of it are
-under the GNU Lesser General Public License. Their licence texts are in THIRD-PARTY-NOTICES.md.
+under the GNU Lesser General Public License. Their licence texts are in [THIRD-PARTY-NOTICES.md](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/THIRD-PARTY-NOTICES.md).
 
 | Library | Licence | Changed for this project | Source in this release |
 |---|---|---|---|
@@ -13,7 +13,7 @@ under the GNU Lesser General Public License. Their licence texts are in THIRD-PA
 vitaShaRK, SceShaccCgExt and pthread-embedded are used as the VitaSDK installs them. The two archives are the upstream
 sources as downloaded on 2026-12-14; the SDK libraries were installed after the last change in those archives.
 
-Download these individual files from the v0.0.2 release assets once published. They are listed by filename rather than the local packaging directory. The exact SDK library source revisions for vitaShaRK and SceShaccCgExt still require confirmation.
+Download these individual files from the [v0.0.2 release assets](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2). They are listed by filename rather than the local packaging directory. The exact SDK library source revisions for vitaShaRK and SceShaccCgExt still require confirmation.
 
 ## What was changed in vitaGL
 Summary of `vitaGL-2bdbe89-changes-for-oblivion-vita.patch` (13 files, 526 lines added, 65 removed; the functions added to
