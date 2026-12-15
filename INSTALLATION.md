@@ -2,7 +2,7 @@
 
 **v0.0.2 Unstable Pre-Alpha — p589**
 
-This guide describes the packaged candidate. Until v0.0.2 is published, use the v0.0.1 release and its corresponding guide. Check [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. This is the original 2006 PC game, not Remastered or the cancelled PSP prototype.
+This guide describes v0.0.2 (p589). Check [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. This is the original 2006 PC game, not Remastered or the cancelled PSP prototype.
 
 ## Requirements and compatibility
 
