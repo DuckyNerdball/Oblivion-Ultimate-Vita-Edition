@@ -1,25 +1,27 @@
 # Oblivion – Ultimate Vita Edition: installation and compatibility
 
-**v0.0.1 Unstable Pre-Alpha — p513**
+**v0.0.2 Unstable Pre-Alpha — p589**
 
-This guide describes the packaged candidate. Check [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. This is the original 2006 PC game, not Remastered or the cancelled PSP prototype.
+This guide describes the packaged candidate. Until v0.0.2 is published, use the v0.0.1 release and its corresponding guide. Check [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. This is the original 2006 PC game, not Remastered or the cancelled PSP prototype.
 
 ## Requirements and compatibility
 
 | Edition / platform | Status |
 | --- | --- |
-| English Steam GOTY Deluxe | Physically tested on Vita Slim and OLED with p513 |
-| English Steam GOTY | Intended compatibility; not independently validated on p513 hardware |
+| English Steam GOTY Deluxe | Physically tested on Vita Slim and OLED with p513 and p589 |
+| English Steam GOTY | Intended compatibility; not independently validated on hardware |
 | Base game without add-ons | Intended compatibility |
-| GOG, retail DVD, other languages | Untested |
+| GOG, retail DVD | Untested |
+| French and Italian editions | Physically tested successfully with p589; Italian needed one shader preparation retry |
+| German and Spanish editions | Tested in the Vita3K emulator only |
 | Remastered, PSP prototype, Windows DLL / OBSE mods | Unsupported |
-| PS Vita Slim | p513 physically tested |
-| PS Vita OLED | p513 physically tested — clean installation using the Windows preparation tool |
+| PS Vita Slim | p513 and p589 physically tested; p589 with a clean installation using Windows preparation tool V3 |
+| PS Vita OLED | p513 physically tested — clean installation using the Windows preparation tool; p589 with a clean installation using Windows preparation tool V3 |
 | PlayStation TV | Untested |
 
 You need a homebrew-enabled Vita (HENkaku/taiHEN), VitaShell, your own legally obtained original PC game files, approximately 6 GB of storage plus room for saves and caches, and the shader compiler extracted from your own console at `ur0:data/libshacccg.suprx`. Windows is needed for the optional preparation tool. Hardware testing used elevated clocks (ARM 444 MHz / GPU 222 MHz); standard-clock performance may differ.
 
-### Verified PC reference installation (p513)
+### Verified PC reference installation (p513; p589 used the same edition)
 
 The original PC installation used for the successful p513 tests on physical PS Vita Slim and OLED was:
 
@@ -53,7 +55,7 @@ A huge thank you to [**ALEX IS A DEAD MAN** (@ALEX-IS-DEAD-MAN)](https://www.you
 
 1. Back up existing saves, achievements and configuration.
 2. Install the original PC game through Steam. Its typical location is `C:\Program Files (x86)\Steam\steamapps\common\Oblivion`, but libraries can be elsewhere.
-3. Download the VPK and Windows preparation tool from the [v0.0.1 release](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). Keep `Prepare Oblivion for PS Vita.cmd` and `prepare.ps1` together. Run the CMD file and follow its instructions. It prepares your local files; it does not supply the game.
+3. Download the VPK and Windows preparation tool V3 from the [v0.0.2 release](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2). Keep `Prepare Oblivion for PS Vita.cmd` and `prepare.ps1` together. Run the CMD file and follow its instructions. It prepares your local files; it does not supply the game.
 4. In VitaShell, connect by USB or FTP and copy the prepared data folder to the root of ux0. Avoid extra nested folders:
 
 ```text
@@ -67,11 +69,13 @@ ux0:data/oblivion/
 ```
 
 5. Check that the shader compiler exists at the path above. If missing, use an appropriate extraction utility on your own console.
-6. Install `Oblivion-Ultimate-Vita.vpk` in VitaShell and launch the new application bubble. Verify build p513 in the main menu.
+6. Install `Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk` in VitaShell and launch the new application bubble. Verify build p589 in the main menu (version 05.89 in the LiveArea information screen).
+
+Updating from v0.0.1? You do not need to run the Windows tool again: install the new VPK over the old one. Read [UPGRADE-AND-ROLLBACK.md](UPGRADE-AND-ROLLBACK.md) first.
 
 ### Method B — Experimental manual installation (without the Windows preparation tool)
 
-> **Experimental / untested on physical hardware with p513.** The recommended and physically tested method is the Windows preparation tool above. This alternative is a proposed manual procedure, not a confirmed working installation or a promise of compatibility.
+> **Experimental / untested on physical hardware with p513 or p589.** The recommended and physically tested method is the Windows preparation tool above. This alternative is a proposed manual procedure, not a confirmed working installation or a promise of compatibility.
 
 The port reads original PC game data natively on the Vita; it does not run the Windows executable. In principle, manually placing the same original data in the expected directories should work. This may be useful if you already have access to your own lawfully obtained original Oblivion PC files on Linux, macOS, Android or another device capable of transferring files to your Vita. It does not provide a way to obtain the game files without owning the game.
 
@@ -88,11 +92,11 @@ ux0:data/oblivion/
   Oblivion_default.ini
 ```
 
-5. Check that the shader compiler extracted from your own Vita is present at `ur0:data/libshacccg.suprx`. Install the official p513 VPK from the project's release page using VitaShell.
+5. Check that the shader compiler extracted from your own Vita is present at `ur0:data/libshacccg.suprx`. Install the official v0.0.2 VPK from the project's release page using VitaShell.
 6. Follow the **First launch — recommended tested procedure** below: prepare the shaders using Square, wait for preparation to finish, fully close the application, relaunch it and try New Game.
 7. If it works, test saving and loading before investing significant time in a playthrough. If it fails, verify the paths and files, keep your logs and use the recommended Windows preparation method when available.
 
-**Important limitations:** The port is expected to generate its runtime configuration, but this manual procedure has not been verified to reproduce all of the Windows tool's output. In particular, the tool also supplies `env.txt` and `pc-setup-manifest.json`; whether omitting these files changes startup, configuration or performance on p513 has not been independently tested. Do not assume the minimal layout above is equivalent to the prepared installation. Do not replace missing files with unofficial downloads or invent configuration values. No additional game-data archive is supplied by this project.
+**Important limitations:** The port is expected to generate its runtime configuration, but this manual procedure has not been verified to reproduce all of the Windows tool's output. In particular, the tool also supplies `env.txt` and `pc-setup-manifest.json`; whether omitting these files changes startup, configuration or performance on p513 or p589 has not been independently tested. Do not assume the minimal layout above is equivalent to the prepared installation. Do not replace missing files with unofficial downloads or invent configuration values. No additional game-data archive is supplied by this project.
 
 If you try this method, a [bug report or compatibility report](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml) describing your Vita model, original game edition and language, whether the menu and shader preparation worked, and whether New Game and save/load worked would be welcome. Please identify it as an experimental manual installation. Do not upload original game files.
 
@@ -100,7 +104,7 @@ The Windows preparation tool remains the recommended installation method until m
 
 ## First launch — recommended tested procedure
 
-The game applies Vita-specific performance defaults on first use. The following procedure was successfully tested on physical PS Vita Slim and OLED with p513:
+The game applies Vita-specific performance defaults on first use. The following procedure was successfully tested on physical PS Vita Slim and OLED with p513 and p589:
 
 1. Launch the game and wait for the main menu.
 2. Press Square to prepare the 114 shader programs. The menu remains interactive, and some programs, especially near the end, may take longer.
@@ -108,15 +112,17 @@ The game applies Vita-specific performance defaults on first use. The following 
 4. Fully close the game application, then launch it again. The prepared shaders are cached and persist across launches.
 5. Choose New Game, or Continue to resume an existing save.
 
-Starting a new game and continuing from saves after this restart have been tested successfully on both Vita models. Starting or continuing immediately after shader preparation in the same application session has not been separately tested. The restart is therefore recommended for p513; it is not established as a technical requirement.
+Starting a new game and continuing from saves after this restart have been tested successfully on both Vita models. Starting or continuing immediately after shader preparation in the same application session has not been separately tested. The restart is therefore recommended; it is not established as a technical requirement.
 
-Shader preparation is optional. Pressing Square again during preparation stops it; cached results persist between launches. On the tested Slim, a subsequent preparation reached 114 almost immediately. Additional shaders can still compile during gameplay.
+Shader preparation is optional. Pressing Square again during preparation stops it; cached results persist between launches. On the tested Slim, a subsequent preparation reached 114 almost immediately. On the tested Italian installation, preparation needed one retry: if it stops before 114, press Square again; it continues where it stopped. Additional shaders can still compile during gameplay.
 
 Save frequently in multiple slots.
 
 ## What has been tested
 
-A separate clean installation on PS Vita OLED using the released Windows preparation tool, original Steam GOTY Deluxe files and p513 VPK was also successfully tested by the developer on December 13, 2026. This confirms the clean installation and gameplay setup on both Vita models; the full OLED tutorial and long-session stability have not been separately established.
+**v0.0.2 (p589), December 15, 2026.** On PS Vita Slim and OLED: clean installation with Windows preparation tool V3, shader preparation (114 of 114), and a scripted test tour through a dungeon, two city houses, the Imperial City Market, a theft, guards, an escape and a fight outside. The OLED completed the tour. On the Slim the automated tour stopped drawing when the guards arrived after the theft; the same theft, arrest dialogue, resisting arrest, fight against three guards and yielding then worked when played by hand. Going from v0.0.2 back to v0.0.1 and up to v0.0.2 again worked on the Slim with the same save. French and Italian installations were also tested successfully; the Italian one needed one shader preparation retry. Keeping achievements and settings during the update was tested in the emulator only.
+
+**v0.0.1 (p513).** A separate clean installation on PS Vita OLED using the released Windows preparation tool, original Steam GOTY Deluxe files and p513 VPK was also successfully tested by the developer on December 13, 2026. This confirms the clean installation and gameplay setup on both Vita models; the full OLED tutorial and long-session stability have not been separately established.
 
 A clean p513 Slim session completed character creation, the original tutorial, magic and combat, Emperor encounters, class selection, sewer exit, custom achievements and fast travel without a crash. All ten official add-ons were detected and activated: Shivering Isles, Knights of the Nine, Horse Armor, The Orrery, Wizard's Tower, Vile Lair, Mehrunes' Razor, Spell Tomes, Thieves Den and Fighter's Stronghold. Their full questlines and the entire game are not validated.
 
@@ -125,6 +131,21 @@ A clean p513 Slim session completed character creation, the original tutorial, m
 ## Performance and known issues
 
 Expect inconsistent frame rates, slow loading, occasional missing dialogue, graphical simplifications or errors, crashes and possible save problems. NPC-heavy scenes may be particularly slow. Adaptive resolution and reduced graphics settings are enabled by default. Stable 30 FPS is a target, not a guarantee. Custom achievements are not native PSN trophies; not all challenge triggers are implemented or validated.
+
+## Settings
+You do not need to edit any file. On its first start the game writes graphics settings made for the Vita: 30 FPS limit,
+automatic 3D resolution down to 50 % with sharp menus, and HDR, water reflections, grass, distant land, shadows and
+antialiasing off. Change them in the game under Options, Video; your choices are kept.
+
+A quality level can be chosen in the Achievements screen's options. It applies from the next start.
+
+For experts: `ux0:data/oblivion/env.txt` replaces the recommended settings in the package.
+
+| Line | Meaning |
+|---|---|
+| `VITA_PROFILE=performance` | Recommended. A level chosen in the game comes first |
+| `VITA_PROFILE=balanced` | Higher resolution and some grass, slower |
+| `VITA_MEM_EXTERIOR_PURGE_MB=100` and `VITA_LARGE_POOL_MB=32` | Recommended memory settings: keep both |
 
 ## Saves, updates and troubleshooting
 
