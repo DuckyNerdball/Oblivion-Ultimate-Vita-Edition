@@ -1,5 +1,7 @@
 # Release notes
 
+**Language / Sprache / Langue / Lingua / Idioma:** [English](RELEASE-NOTES.md) · [Deutsch](docs/languages/DE-RELEASE.md) · [Français](docs/languages/FR-RELEASE.md) · [Italiano](docs/languages/IT-RELEASE.md) · [Español](docs/languages/ES-RELEASE.md)
+
 ## v0.0.2 Pre-Alpha (experimental, unstable)
 
 Build **p589**. Package: `Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk`. Windows preparation tool: version 3.

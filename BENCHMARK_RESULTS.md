@@ -1,5 +1,7 @@
 # Physical PS Vita benchmark results
 
+**Language / Sprache / Langue / Lingua / Idioma:** [English](BENCHMARK_RESULTS.md) · [Deutsch](docs/languages/DE-TECHNICAL.md) · [Français](docs/languages/FR-TECHNICAL.md) · [Italiano](docs/languages/IT-TECHNICAL.md) · [Español](docs/languages/ES-TECHNICAL.md)
+
 ## December 14, 2026 — STEP286: native GXM hardware milestone
 
 **Experimental development update, not a new release.** The public version remains [v0.0.1 (p513)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). p530 is a private development build with a native GXM draw backend, vitaGL fallback and additional engine optimizations. These measurements are from a real PS Vita OLED, not Vita3K.

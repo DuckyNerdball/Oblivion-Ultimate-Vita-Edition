@@ -1,6 +1,6 @@
 # Oblivion – Ultimate Vita Edition: installation and compatibility
 
-**Localized quick-start guides / FAQ:** [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
+**Language / Sprache / Langue / Lingua / Idioma:** [English](INSTALLATION.md) · [Deutsch](docs/languages/DE-INSTALLATION.md) · [Français](docs/languages/FR-INSTALLATION.md) · [Italiano](docs/languages/IT-INSTALLATION.md) · [Español](docs/languages/ES-INSTALLATION.md)
 
 **v0.0.2 Unstable Pre-Alpha — p589**
 

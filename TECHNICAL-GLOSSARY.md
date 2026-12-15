@@ -1,5 +1,7 @@
 # Technical glossary — what it means for players
 
+**Language / Sprache / Langue / Lingua / Idioma:** [English](TECHNICAL-GLOSSARY.md) · [Deutsch](docs/languages/DE-TECHNICAL.md) · [Français](docs/languages/FR-TECHNICAL.md) · [Italiano](docs/languages/IT-TECHNICAL.md) · [Español](docs/languages/ES-TECHNICAL.md)
+
 [Home](README.md) · [Physical benchmarks](BENCHMARK_RESULTS.md) · [Development archive](DEVELOPMENT-HISTORY.md)
 
 These explanations describe technologies and engineering directions, not a claim that every optimization is already released.

@@ -9,11 +9,15 @@
 
 **v0.0.2 · p589 · Pre-Alpha · 15.12.2026**
 
-[Descargar la versión v0.0.2](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
+[Descargar la versión v0.0.2](ES-RELEASE.md)
+
+[Inicio](ES.md) · [Instalación](ES-INSTALLATION.md) · [FAQ](ES-FAQ.md) · [Problemas conocidos](ES-KNOWN-ISSUES.md) · [Actualización / reversión](ES-UPGRADE.md) · [Notas de versión y descargas](ES-RELEASE.md) · [Técnica y rendimiento](ES-TECHNICAL.md) · [Créditos e historial](ES-CREDITS.md)
 
 [English](../../README.md) · [Deutsch](DE.md) · [Français](FR.md) · [Italiano](IT.md) · [Español](ES.md)
 
 </div>
+
+Documentación v0.0.2 (p589). La interfaz de GitHub, los vídeos externos y los informes históricos originales pueden seguir en inglés.
 
 > [!IMPORTANT]
 > Proyecto de aficionados gratuito y no oficial, en prealfa inestable. Debes aportar tus propios archivos del juego original de PC de 2006, obtenidos legalmente. Puede haber cierres inesperados, cargas largas y rendimiento variable. Guarda con frecuencia en varias ranuras.
@@ -32,7 +36,7 @@ El tutorial original se completó en una Slim física con p513. Se han demostrad
 
 ## Instalación – guía rápida
 
-Esta guía localizada resume los pasos esenciales. La [guía completa en inglés](../../INSTALLATION.md) contiene los detalles adicionales y la tabla de compatibilidad de referencia.
+Esta guía localizada resume los pasos esenciales. La [guía detallada](ES-INSTALLATION.md) contiene detalles de instalación y compatibilidad.
 
 **Requisitos:** Vita compatible con homebrew (HENkaku/taiHEN), VitaShell, tus archivos PC originales, aproximadamente 6 GB de almacenamiento más espacio para partidas y cachés, y el compilador de shaders extraído de tu propia consola en `ur0:data/libshacccg.suprx`. Windows es necesario para la herramienta recomendada.
 
@@ -50,7 +54,7 @@ Referencia probada: Steam GOTY Deluxe, versión original 1.2.0.416 (AppID 22330,
 5. Comprueba el compilador de shaders en la ruta indicada. Instala el VPK con VitaShell y abre el juego. El menú debe indicar p589 (LiveArea 05.89).
 6. En el menú principal pulsa Cuadrado para preparar los 114 shaders, espera a que termine, cierra completamente la aplicación y vuelve a abrirla. Selecciona Nueva partida o Continuar. El reinicio es recomendado, no se ha establecido como obligatorio. La preparación es opcional.
 
-Al actualizar desde v0.0.1 normalmente no hace falta volver a preparar los datos. Haz una copia de seguridad e instala el nuevo VPK sobre el anterior. [Actualización y reversión (inglés)](../../UPGRADE-AND-ROLLBACK.md).
+Al actualizar desde v0.0.1 normalmente no hace falta volver a preparar los datos. Haz una copia de seguridad e instala el nuevo VPK sobre el anterior. [Actualización y reversión](ES-UPGRADE.md).
 
 ### Cambiar de idioma
 
@@ -58,7 +62,7 @@ Un solo VPK para inglés, francés, alemán, italiano y español. Inglés, franc
 
 ### ¿Sin Windows?
 
-El [método manual experimental](../../INSTALLATION.md#method-b--experimental-manual-installation-without-the-windows-preparation-tool) no se ha verificado en hardware con p513/p589. Requiere tus archivos originales y puede no generar toda la configuración de la herramienta Windows. El método Windows sigue siendo el recomendado.
+El [método manual experimental](ES-INSTALLATION.md) no se ha verificado en hardware con p513/p589. Requiere tus archivos originales y puede no generar toda la configuración de la herramienta Windows. El método Windows sigue siendo el recomendado.
 
 [Tutorial independiente de ALEX IS A DEAD MAN](https://youtu.be/Qo_b254JDtw) · [38 minutos de gameplay en una Vita real (p513)](https://youtu.be/78SwY0XnNrE)
 
@@ -79,12 +83,12 @@ El [método manual experimental](../../INSTALLATION.md#method-b--experimental-ma
 
 Los ajustes gráficos se pueden cambiar en el juego. De forma predeterminada: resolución adaptativa hasta el 50%, límite de 30 FPS y efectos reducidos. Los FPS del emulador no son mediciones de una Vita física.
 
-[Problemas conocidos completos (inglés)](../../KNOWN-ISSUES.md) · [FAQ (inglés)](../../FAQ.md) · [Pruebas de rendimiento](../../BENCHMARK_RESULTS.md)
+[Todos los problemas conocidos](ES-KNOWN-ISSUES.md) · [FAQ](ES-FAQ.md) · [Pruebas de rendimiento](ES-TECHNICAL.md)
 
 ## Comentarios y créditos
 
 [Informar de un error](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml). Incluye modelo Vita, versión, edición PC, idioma y pasos para reproducirlo. Revisa los logs por información privada y no subas archivos originales del juego. No se garantizan respuestas ni correcciones.
 
-¡Gracias a los desarrolladores de los proyectos originales, a ALEX IS A DEAD MAN y a la comunidad! [Créditos completos](../../CREDITS.md) · [Historial de desarrollo y fotos](../../DEVELOPMENT-HISTORY.md).
+¡Gracias a los desarrolladores de los proyectos originales, a ALEX IS A DEAD MAN y a la comunidad! [Créditos e historial](ES-CREDITS.md) · [Historial de desarrollo y fotos](ES-CREDITS.md).
 
 Proyecto no oficial, sin afiliación con Bethesda ni PlayStation. ¡Diviértete y guarda a menudo! ❤️🐇

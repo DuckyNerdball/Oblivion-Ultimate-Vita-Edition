@@ -1,8 +1,8 @@
 # Frequently asked questions
 
-[Home](README.md) · [Installation](INSTALLATION.md) · [Known issues](KNOWN-ISSUES.md) · [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases)
+**Language / Sprache / Langue / Lingua / Idioma:** [English](FAQ.md) · [Deutsch](docs/languages/DE-FAQ.md) · [Français](docs/languages/FR-FAQ.md) · [Italiano](docs/languages/IT-FAQ.md) · [Español](docs/languages/ES-FAQ.md)
 
-[English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
+[Home](README.md) · [Installation](INSTALLATION.md) · [Known issues](KNOWN-ISSUES.md) · [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases)
 
 ## Playing the game
 

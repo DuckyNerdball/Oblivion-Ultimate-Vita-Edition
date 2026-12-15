@@ -1,5 +1,7 @@
 # Updating from v0.0.1 (p513) and going back
 
+**Language / Sprache / Langue / Lingua / Idioma:** [English](UPGRADE-AND-ROLLBACK.md) · [Deutsch](docs/languages/DE-UPGRADE.md) · [Français](docs/languages/FR-UPGRADE.md) · [Italiano](docs/languages/IT-UPGRADE.md) · [Español](docs/languages/ES-UPGRADE.md)
+
 ## Before you start
 Copy these two folders to your PC. Nothing below deletes them, but a copy costs nothing:
 - `ux0:data/oblivion/My Games/Oblivion/` (saves and settings)

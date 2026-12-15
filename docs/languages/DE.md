@@ -9,11 +9,15 @@
 
 **v0.0.2 · p589 · Pre-Alpha · 15.12.2026**
 
-[Version v0.0.2 herunterladen](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
+[Version v0.0.2 herunterladen](DE-RELEASE.md)
+
+[Startseite](DE.md) · [Installation](DE-INSTALLATION.md) · [FAQ](DE-FAQ.md) · [Bekannte Probleme](DE-KNOWN-ISSUES.md) · [Update / Rollback](DE-UPGRADE.md) · [Versionshinweise & Downloads](DE-RELEASE.md) · [Technik & Leistung](DE-TECHNICAL.md) · [Credits & Historie](DE-CREDITS.md)
 
 [English](../../README.md) · [Deutsch](DE.md) · [Français](FR.md) · [Italiano](IT.md) · [Español](ES.md)
 
 </div>
+
+Dokumentation für v0.0.2 (p589). GitHub selbst, externe Videos und die historischen Originalberichte können Englisch bleiben.
 
 > [!IMPORTANT]
 > Kostenloses, inoffizielles Fanprojekt in einer instabilen Pre-Alpha. Du benötigst deine eigenen rechtmäßig erworbenen PC-Spieldateien des Originals von 2006. Abstürze, lange Ladezeiten und schwankende Leistung sind möglich. Speichere häufig in mehreren Spielständen.
@@ -32,7 +36,7 @@ Das ursprüngliche Tutorial wurde auf einer echten Slim mit p513 abgeschlossen. 
 
 ## Installation – Kurzleitfaden
 
-Diese lokalisierte Anleitung fasst die wichtigsten Schritte zusammen. Die [vollständige englische Anleitung](../../INSTALLATION.md) enthält weitere Details und die maßgebliche Kompatibilitätsübersicht.
+Diese lokalisierte Anleitung fasst die wichtigsten Schritte zusammen. Die [ausführliche Anleitung](DE-INSTALLATION.md) enthält weitere Details zur Installation und Kompatibilität.
 
 **Voraussetzungen:** Homebrew-fähige Vita (HENkaku/taiHEN), VitaShell, eigene Original-PC-Dateien, etwa 6 GB Speicher plus Platz für Spielstände und Cache sowie der von deiner eigenen Konsole extrahierte Shader-Compiler unter `ur0:data/libshacccg.suprx`. Windows wird für das empfohlene Vorbereitungstool benötigt.
 
@@ -50,7 +54,7 @@ Getestete Referenz: Steam GOTY Deluxe, Originalversion 1.2.0.416 (AppID 22330, B
 5. Prüfe den Shader-Compiler am oben genannten Pfad. Installiere die VPK in VitaShell und starte das Spiel. Im Hauptmenü sollte p589 stehen (LiveArea 05.89).
 6. Drücke im Hauptmenü Quadrat, warte auf 114 vorbereitete Shader, schließe die Anwendung vollständig und starte erneut. Wähle dann Neues Spiel oder Fortsetzen. Der Neustart ist empfohlen, nicht als zwingend erwiesen. Shader-Vorbereitung ist optional.
 
-Bei einem Update von v0.0.1 ist normalerweise keine erneute Datenvorbereitung nötig. Sichere deine Daten und installiere die neue VPK über die alte. [Upgrade/Rollback (Englisch)](../../UPGRADE-AND-ROLLBACK.md).
+Bei einem Update von v0.0.1 ist normalerweise keine erneute Datenvorbereitung nötig. Sichere deine Daten und installiere die neue VPK über die alte. [Update / Rollback](DE-UPGRADE.md).
 
 ### Sprache wechseln
 
@@ -58,7 +62,7 @@ Eine VPK für Englisch, Deutsch, Französisch, Italienisch und Spanisch. Englisc
 
 ### Ohne Windows?
 
-Die [experimentelle manuelle Methode](../../INSTALLATION.md#method-b--experimental-manual-installation-without-the-windows-preparation-tool) ist auf echter Hardware mit p513/p589 nicht verifiziert. Sie setzt eigene Originaldateien voraus und erzeugt möglicherweise nicht alle Konfigurationsdateien des Windows-Tools. Die Windows-Methode bleibt empfohlen.
+Die [experimentelle manuelle Methode](DE-INSTALLATION.md) ist auf echter Hardware mit p513/p589 nicht verifiziert. Sie setzt eigene Originaldateien voraus und erzeugt möglicherweise nicht alle Konfigurationsdateien des Windows-Tools. Die Windows-Methode bleibt empfohlen.
 
 [Unabhängiges Installationsvideo von ALEX IS A DEAD MAN](https://youtu.be/Qo_b254JDtw) · [38 Minuten Gameplay auf echter Vita (p513)](https://youtu.be/78SwY0XnNrE)
 
@@ -77,14 +81,14 @@ Die [experimentelle manuelle Methode](../../INSTALLATION.md#method-b--experiment
 | Wo sind Spielstände? | Unter `ux0:data/oblivion/My Games/Oblivion/`; Erfolge liegen separat im Datenordner. |
 | Muss ich alle DLCs besitzen? | Nein; das Basisspiel ist vorgesehen, aber die getestete Referenz enthält alle zehn. |
 
-Grafikeinstellungen können im Spiel geändert werden. Standardmäßig sind adaptive Auflösung bis 50 %, 30-FPS-Limit und reduzierte Effekte aktiv. Technische Details stehen in der englischen Anleitung. Emulator-FPS sind keine Messungen auf echter Vita.
+Grafikeinstellungen können im Spiel geändert werden. Standardmäßig sind adaptive Auflösung bis 50 %, 30-FPS-Limit und reduzierte Effekte aktiv. Technische Details findest du unter Technik & Leistung. Emulator-FPS sind keine Messungen auf echter Vita.
 
-[Alle bekannten Probleme (Englisch)](../../KNOWN-ISSUES.md) · [FAQ (Englisch)](../../FAQ.md) · [Benchmarks](../../BENCHMARK_RESULTS.md)
+[Alle bekannten Probleme](DE-KNOWN-ISSUES.md) · [FAQ](DE-FAQ.md) · [Benchmarks](DE-TECHNICAL.md)
 
 ## Feedback und Credits
 
 [Fehler melden](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml). Nenne Vita-Modell, Build, PC-Edition, Sprache und Schritte zur Reproduktion. Prüfe Logs auf private Daten; lade keine Originalspieldateien hoch. Antworten oder Fehlerbehebungen sind nicht garantiert.
 
-Vielen Dank an alle Upstream-Entwickler, ALEX IS A DEAD MAN und die Community! [Vollständige Credits](../../CREDITS.md) · [Entwicklungshistorie und Fotos](../../DEVELOPMENT-HISTORY.md).
+Vielen Dank an alle Upstream-Entwickler, ALEX IS A DEAD MAN und die Community! [Credits-Übersicht](DE-CREDITS.md) · [Entwicklungshistorie und Fotos](DE-CREDITS.md).
 
 Inoffiziell, nicht mit Bethesda oder PlayStation verbunden. Viel Spaß und speichere häufig! ❤️🐇

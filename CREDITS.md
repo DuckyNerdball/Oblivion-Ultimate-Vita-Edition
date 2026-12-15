@@ -1,5 +1,7 @@
 # Credits and acknowledgements
 
+**Language / Sprache / Langue / Lingua / Idioma:** [English](CREDITS.md) · [Deutsch](docs/languages/DE-CREDITS.md) · [Français](docs/languages/FR-CREDITS.md) · [Italiano](docs/languages/IT-CREDITS.md) · [Español](docs/languages/ES-CREDITS.md)
+
 Oblivion – Ultimate Vita Edition is an independent, experimental PlayStation Vita adaptation of the original 2006 game. It builds on years of work by other developers. The Vita port is not a from-scratch reconstruction of Oblivion, and the original engine reconstruction is not my work.
 
 ## Original game and engine reconstruction
