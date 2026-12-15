@@ -17,7 +17,7 @@ All on 2026-12-15 with this exact package (the build number and its check, "iden
 | By hand: theft, arrest dialogue, resisting arrest, fight against three guards, yielding | passed | not tested |
 | From v0.0.2 back to v0.0.1 and up to v0.0.2 again, same save still works | passed | not tested |
 
-**The Slim's scripted tour stopped** right after the scripted theft in the Market shop, when the guards arrive. The game kept
+**The Slim's scripted tour stopped** right after the scripted theft in the Market shop, during the guard-wait segment. The game kept
 working on the main thread but drew no new picture for more than five minutes; no memory allocation failure or outstanding shader compilation was reported. The
 OLED went through the same script to the end, and the same situation played by hand on the Slim (theft, arrest, resisting,
 three guards, yielding) did not freeze. The cause is not found yet. If the game stops drawing in a fight with guards, close it
@@ -25,6 +25,27 @@ and load your last save, and please send `port.log` and `stall.log`.
 
 French and Italian installations were also tested successfully on a real Vita. The Italian one needed one retry of
 "Prepare shaders" (see KNOWN-ISSUES.md).
+
+### Extended physical hardware validation — December 15, 2026
+
+All observations below concern p589, unless explicitly noted.
+
+| Test | Result |
+|---|---|
+| English, clean install on OLED and Slim | Tool V3 preparation, first launch and New Game tested on both |
+| Shader cache on both models | 114 prepared programs; after closing and reopening the application, repeat preparation was nearly immediate |
+| French, clean install on Slim | Tool V3 automatic language detection, localized menus, New Game and French Emperor dialogue observed |
+| Italian, clean install on Slim | Tool V3 automatic language detection, shader preparation initially failed, completed on retry; subsequent launch reused the cache and gameplay was reached |
+| Parallel benchmark | Same p589 build and benchmark configuration on OLED and Slim; 31 registered segments completed on OLED, Slim stopped during guard-wait segment |
+| Manual gameplay on Slim | Theft, NPC reaction, arrest dialogue, resistance, combat against three guards and surrender completed; no sustained freeze observed in this session |
+| Save compatibility | Same save loaded following installation of public p513 over p589 and then p589 over p513 |
+| Official add-ons | Engine logs report all ten official add-ons loaded in the English test installation; full questlines not tested |
+
+The Slim benchmark registered a bounty of 2 gold before the sustained stall. The OLED scripted theft did not generate a bounty, and its scripted arrest and combat were not validated despite completion of the tour. The precise cause of the Slim stall remains unresolved. The manual test does not establish that the issue is exclusive to the automated harness.
+
+During manual gameplay with reduced render distance and a raised frame cap, the developer observed substantial FPS improvements when looking away from visible characters, including during guard combat. Performance fell when NPCs entered view, and remained around 17 FPS in one observed post-surrender scene. This suggests a significant visibility-dependent character-rendering cost, but does not isolate skinning, shading, geometry submission or animation as the sole cause. These are exploratory observations, not controlled A/B performance measurements.
+
+Hardware testing used elevated clocks (ARM 444 MHz, GPU 222 MHz). The automated performance tests used diagnostic render scales and settings; their results do not guarantee sustained 30 FPS or equivalent performance at standard clocks. Whole-game completion, long-session stability, every achievement trigger and all DLC questlines remain unverified.
 
 ### Tested only in the emulator (Vita3K)
 - Updating over v0.0.1 keeps settings, achievement progress and the shader cache (settings file identical, 11 of 11
@@ -44,7 +65,7 @@ rate depends on the place, the number of people and the resolution.
 | Rindir's Staffs upstairs, 100 % (OLED) | p546, native graphics path off / on | 80.3 ms | 72.6 ms |
 | Market, 50 % (OLED) | p580, water waves every frame / only when visible | 29.2 ms (1 % low 20 FPS) | 28.1 ms (1 % low 29 FPS) |
 | Market, 50 % (OLED) | p580, script formulas as text / in one step | 29.2 ms (1 % low 20 FPS) | 28.1 ms (1 % low 31 FPS) |
-| Glenroy's house, 50 % | **v0.0.2**, merged highlights off / automatic | Slim 68.7 ms, OLED 57.8 ms | Slim 63.9 ms, OLED 54.4 ms |
+| Glenroy test scene, 50 % | **v0.0.2**, merged highlights off / automatic | Slim 68.7 ms, OLED 57.8 ms | Slim 63.9 ms, OLED 54.4 ms |
 | Rindir test fixture, 50 % | **v0.0.2**, merged highlights off / automatic | Slim 64.1 ms, OLED 51.2 ms | Slim 58.1 ms, OLED 48.6 ms |
 
 - Native graphics path (GXM) for most draws; the old path remains as a fallback.
@@ -63,7 +84,7 @@ rate depends on the place, the number of people and the resolution.
 - Memory checks found no damage in the test sessions; no failed allocations in the hardware sessions.
 
 ### Achievements and languages
-- 481 achievements with a working trigger (of 660 planned), texts in English, German, French, Spanish and Italian; existing progress is kept.
+- 481 achievements with a working trigger (of 660 planned), texts in English, German, French, Spanish and Italian; migration of existing progress was verified in Vita3K, not independently on physical hardware.
 - Optional native trophies stay **off** unless switched on; nothing is written to the system's trophy list by default.
 - Localized editions: add-on voices, wider menus and buttons for longer words. On a real Vita English, French and Italian
   were tested successfully (Italian needed one retry of "Prepare shaders"); German and Spanish are tested in the emulator only.
@@ -72,7 +93,7 @@ rate depends on the place, the number of people and the resolution.
 - The community installation video by ALEX IS A DEAD MAN is now in the credits (main menu and CREDITS.md).
 
 ### Not changed
-- Saves keep the original format. The shader cache of v0.0.1 stays valid (see UPGRADE-AND-ROLLBACK.md).
+- Saves keep the original format. Existing compatible shader-cache entries can be reused; additional programs may still need compilation (see UPGRADE-AND-ROLLBACK.md).
 
 Build number: shown as the version (05.89) in the LiveArea's information screen and in `build.txt`.
 SHA256 of the package: `2cbfcbcd0408124884c62bece4c354ba5d2f77531e5b99aa09b6bbdffcd88ba8`.
