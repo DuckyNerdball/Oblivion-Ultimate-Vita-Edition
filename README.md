@@ -9,11 +9,11 @@
 ![Architecture](https://img.shields.io/badge/Architecture-ARMv7-7d633d?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Pre--Alpha-b58b49?style=for-the-badge)
 ![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p589-39734d?style=for-the-badge)
-[![Public release](https://img.shields.io/badge/Public_release-v0.0.1-244b80?style=for-the-badge)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
+[![Public release](https://img.shields.io/badge/Public_release-v0.0.2-244b80?style=for-the-badge)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
 
-[![Download latest public release](https://img.shields.io/badge/DOWNLOAD-LATEST_PUBLIC_RELEASE-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
+[![Download latest public release](https://img.shields.io/badge/DOWNLOAD-LATEST_PUBLIC_RELEASE-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
 
-**v0.0.1 — Unstable Pre-Alpha (p513) · Available now!**
+**v0.0.2 — Unstable Pre-Alpha (p589) · Available now!**
 
 *Original PC game files required. Read the [installation guide](INSTALLATION.md) before downloading.*
 
@@ -25,9 +25,9 @@
 
 ---
 
-## Development update — December 15, 2026
+## Latest public release — December 15, 2026
 
-**v0.0.2 Pre-Alpha (p589) — release candidate prepared. 🐇**
+**v0.0.2 Pre-Alpha (p589) — OUT NOW! 🐇**
 
 The new candidate brings adaptive merged lighting highlights, native GXM improvements, buffered plugin reads, memory safeguards, Windows Preparation Tool V3 and five-language support. The Achievement Journal has 660 definitions, 481 with implemented triggers; native system trophies remain experimental and off by default.
 
@@ -35,7 +35,7 @@ Physical OLED and Slim clean installs passed, including persistent shader prepar
 
 At 50% render scale, adaptive merged highlights reduced measured frame times by 2.6–6.0 ms in selected diagnostic scenes. These are scene-specific observations, not a whole-game speedup or a visual-equivalence certification. Crowded scenes and visible characters remain major performance challenges.
 
-Read the [release notes](RELEASE-NOTES.md), [known issues](KNOWN-ISSUES.md), [upgrade and rollback guide](UPGRADE-AND-ROLLBACK.md) and [LGPL source and relinking guide](LGPL-SOURCES-AND-RELINKING.md). The public download remains v0.0.1 until the new release is published.
+Read the [release notes](RELEASE-NOTES.md), [known issues](KNOWN-ISSUES.md), [upgrade and rollback guide](UPGRADE-AND-ROLLBACK.md) and [LGPL source and relinking guide](LGPL-SOURCES-AND-RELINKING.md). [Download v0.0.2](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2). The previous v0.0.1 remains available for rollback.
 
 ## Development update — December 14, 2026 (evening)
 
@@ -45,7 +45,7 @@ p546 completed a 53-segment physical OLED benchmark without failed save loads. O
 
 Five-language support (English, German, French, Spanish and Italian) is in development alongside an expanded Achievement Journal: 660 definitions, 481 with implemented triggers, many still awaiting individual validation. Optional native Vita trophies remain experimental.
 
-**[Read the new development log — what changed, why it matters and what still needs testing](docs/devlogs/2026-12-14-step286-engine-progress.md).** New p555–p569 improvements are not yet performance-validated on physical Vita. No new release or release date is announced; the public download remains v0.0.1 (p513).
+**[Read the new development log — what changed, why it matters and what still needs testing](docs/devlogs/2026-12-14-step286-engine-progress.md).** At the time of this historical update, p555–p569 improvements had not yet been performance-validated on physical Vita and v0.0.1 was the public release.
 
 ## Earlier development update — December 14, 2026
 
@@ -53,9 +53,9 @@ Five-language support (English, German, French, Spanish and Italian) is in devel
 
 Today's experimental p530 and public p513 hardware tests completed 107/107 benchmark segments across three sessions, with no failed save loads reported. Selected p530 A/B tests show up to 39.6% higher FPS with the combined STEP286 optimizations enabled (Rindir's Staffs, 50% internal render scale). This is not a whole-game improvement or a gain from GXM alone. The separate p513-to-p530 ceiling comparison also shows promising scene-specific gains; Glenroy is excluded from speedup claims because its workloads differ substantially.
 
-**[Read the physical hardware benchmark report](BENCHMARK_RESULTS.md)** for FPS, frame times, settings, limitations and the next optimization priorities. p530 remains private and experimental; the public download is still v0.0.1 (p513). No new release or release date is announced.
+**[Read the physical hardware benchmark report](BENCHMARK_RESULTS.md)** for FPS, frame times, settings, limitations and the next optimization priorities. p530 was a private experimental build; v0.0.1 was the public release at the time.
 
-## Latest public release — December 13, 2026
+## Previous public release — December 13, 2026
 
 **p513 — v0.0.1 is OUT NOW! Clean installations successfully tested on physical PS Vita Slim and OLED. 🐇**
 
@@ -341,7 +341,7 @@ This is my first game porting project, which I work on alongside nursing school.
 
 ## Development status
 
-**Latest experimental hardware-tested build: p546 (OLED benchmark and manual gameplay; [development update](docs/devlogs/2026-12-14-step286-engine-progress.md)). Public hardware-tested build: p513 — successful clean installations on physical PS Vita Slim and OLED. Complete original tutorial, sewer exit and fast travel without a crash in the reported Slim session. Performance and long-session stability remain experimental.**
+**Current public hardware-tested build: p589 (v0.0.2). English clean installations on OLED and Slim, French and Italian installations on physical Vita, German and Spanish in Vita3K. Manual guard combat and save compatibility tested; see the release notes for limitations.**
 
 **Pre-alpha — not yet a complete playable game.**
 
@@ -537,7 +537,7 @@ Following the planned unstable proof-of-concept preview, the first playable alph
 
 ## Downloads and installation
 
-The p513 unstable pre-alpha is publicly available from [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). Read the [installation and compatibility guide](INSTALLATION.md) before installing. The English Steam GOTY Deluxe edition is physically tested on both PS Vita Slim and OLED; English Steam GOTY is intended to work. Other editions and languages are not validated for the public p513 release. Five-language support is undergoing separate development testing. Original game files are required.
+The p589 unstable pre-alpha is publicly available from [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2). Read the [installation and compatibility guide](INSTALLATION.md) before installing. English Steam GOTY Deluxe was tested on both Vita models; French and Italian installations were tested on physical Vita, German and Spanish in Vita3K. Original game files are required. [Previous release v0.0.1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) remains available.
 
 ### Community installation video
 
