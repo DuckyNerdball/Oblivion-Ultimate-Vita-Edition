@@ -547,6 +547,7 @@ This Vita adaptation stands on the shoulders of existing community work. All cre
 - **[Oblivion Android](https://github.com/HHKK0127/Oblivion_Android), [NVForever](https://github.com/elpepi21/NVForever), and [j-w-i / OpenSK-Vita](https://github.com/j-w-i/OpenSK-Vita)** — technical references and inspiration, including Vita-native rendering research.
 - **[Patrick Rasmussen](https://github.com/patrickrasmussen1996)** — Vita adaptation, project coordination, integration, hardware testing and release management.
 - **Anthropic Claude / Claude Code and OpenAI ChatGPT / Codex** — AI-assisted development.
+- **[ALEX IS A DEAD MAN](https://www.youtube.com/@ALEX-IS-DEAD-MAN) ([Filebusiness](https://github.com/Filebusiness))** — early community tester, original [Windows Preparation Tool bug reporter](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1), confirmation of the V2 fix, and creator of the [community installation tutorial](https://youtu.be/Qo_b254JDtw).
 - **The PS Vita homebrew and Oblivion communities** — research, feedback, testing and bug reports.
 
 **[Full credits and acknowledgements](CREDITS.md)** · **[Third-party notices and preliminary licensing review](THIRD_PARTY_NOTICES.md)**
