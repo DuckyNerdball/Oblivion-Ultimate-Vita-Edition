@@ -27,6 +27,14 @@
 
 ## Latest public release — December 15, 2026
 
+### Play in your preferred language
+
+The same v0.0.2 VPK supports **English, French, German, Italian and Spanish**. Select your preferred language in the original game's Steam Properties, let Steam finish downloading the language files, then run Windows Preparation Tool V3. It detects the installed language automatically.
+
+English, French and Italian have been tested on physical Vita hardware; German and Spanish have been tested in Vita3K. Italian shader preparation required one retry. Voice availability depends on the original PC game files.
+
+**[Step-by-step multilingual installation guide](INSTALLATION.md#installing-oblivion-in-your-preferred-language)** — includes instructions for changing the language of an existing installation without deleting your backups.
+
 **v0.0.2 Pre-Alpha (p589) — OUT NOW! 🐇**
 
 The new candidate brings adaptive merged lighting highlights, native GXM improvements, buffered plugin reads, memory safeguards, Windows Preparation Tool V3 and five-language support. The Achievement Journal has 660 definitions, 481 with implemented triggers; native system trophies remain experimental and off by default.
