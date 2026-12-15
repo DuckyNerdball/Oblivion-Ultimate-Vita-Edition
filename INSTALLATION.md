@@ -73,6 +73,28 @@ ux0:data/oblivion/
 
 Updating from v0.0.1? You do not need to run the Windows tool again: install the new VPK over the old one. Read [UPGRADE-AND-ROLLBACK.md](UPGRADE-AND-ROLLBACK.md) first.
 
+### Installing Oblivion in your preferred language
+
+**One VPK supports all five languages.** You do not need a different Vita executable, a separate language patch or an additional game download from this project. Windows Preparation Tool V3 detects the language of your original installed PC game files.
+
+1. In your Steam Library on PC, right-click the original The Elder Scrolls IV: Oblivion and select **Properties**.
+2. In **General**, find the **Language** setting (the location may vary with the Steam client version). Select English, French, German, Italian or Spanish.
+3. Allow Steam to finish downloading and updating the original game files. Do not mix archives from different language installations.
+4. Download [Windows Preparation Tool V3](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Windows-Preparation-Tool-V3.zip), extract it and run `Prepare Oblivion for PS Vita.cmd` with `prepare.ps1` alongside it. Confirm the detected language before proceeding; use the tool's language selection if necessary.
+5. If switching an existing Vita installation to another language, back up your saves, achievements, settings and shader cache. Rename the old `ux0:data/oblivion/` folder as a backup and transfer the newly prepared folder as described in Method A. Do not simply mix the new archives into the old Data folder.
+6. Install the same [v0.0.2 VPK](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk) if it is not already installed. Launch the game and check the menu language.
+7. For a fresh installation, press Square to prepare shaders, wait until all 114 programs are ready, close and relaunch the game, then try New Game. Enable dialogue and general subtitles in Options if desired.
+
+| Language | Validation |
+| --- | --- |
+| English | Physical PS Vita OLED and Slim |
+| Français (French) | Physical PS Vita Slim; French menus and Emperor dialogue observed |
+| Deutsch (German) | Vita3K emulator only |
+| Italiano (Italian) | Physical PS Vita Slim; shader preparation required one retry |
+| Español (Spanish) | Vita3K emulator only |
+
+Menus, dialogue text and achievement localization depend on the selected language. Voice availability depends on the original PC edition and its archives; not every add-on necessarily has localized audio. The port does not download translations or voice files. Cross-language save migration has not been independently validated, so keep your original backup.
+
 ### Method B — Experimental manual installation (without the Windows preparation tool)
 
 > **Experimental / untested on physical hardware with p513 or p589.** The recommended and physically tested method is the Windows preparation tool above. This alternative is a proposed manual procedure, not a confirmed working installation or a promise of compatibility.
