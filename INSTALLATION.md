@@ -47,7 +47,7 @@ These identifiers document the tested reference, not a requirement to obtain tha
 
 [Watch the community installation tutorial on YouTube](https://youtu.be/Qo_b254JDtw).
 
-A huge thank you to [**ALEX IS A DEAD MAN** (@ALEX-IS-DEAD-MAN)](https://www.youtube.com/@ALEX-IS-DEAD-MAN) for taking the time to make such a detailed, professional installation guide for our PS Vita community! Full video credit goes to Alex, the creator of this independent community tutorial. For current requirements and downloads, please follow this official written guide and the project's GitHub releases.
+A huge thank you to [**ALEX IS A DEAD MAN** (@ALEX-IS-DEAD-MAN)](https://www.youtube.com/@ALEX-IS-DEAD-MAN) for taking the time to make such a detailed, professional installation guide for our PS Vita community! Full video credit goes to Alex, the creator of this independent community tutorial. Alex also mentions in his video that he originally reported the Windows preparation tool issue ([GitHub issue #1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1)), which helped us identify a missing-drive handling problem. Thank you for the early feedback as well! For current requirements and downloads, please follow this official written guide and the project's GitHub releases.
 
 ### Method A — Automatic Windows preparation (recommended, physically tested)
 
