@@ -131,7 +131,7 @@ The Elder Scrolls IV: Oblivion is a trademark and copyright of Bethesda Softwork
 
 This is a living acknowledgement list, not a complete source or dependency audit. Links to upstream contributor histories are included to recognize contributors beyond the named maintainers. Listing a project as a reference does not imply that it supplied code to the released binary, endorsed this project or granted redistribution permission.
 
-Attribution does not replace compliance with copyright, licensing, notice or source-distribution obligations. The local source tree, exact dependency versions and release contents still require a detailed licensing review. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the current review status.
+Attribution does not replace compliance with copyright, licensing, notice or source-distribution obligations. The local source tree, exact dependency versions and release contents still require a detailed licensing review. See [THIRD-PARTY-NOTICES.md](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/THIRD-PARTY-NOTICES.md) for the current review status.
 
 If an attribution is missing or inaccurate, please [open an issue](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new) with the relevant project, contributor or source reference.
 
