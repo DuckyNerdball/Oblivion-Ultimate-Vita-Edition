@@ -1,5 +1,7 @@
 # Oblivion – Ultimate Vita Edition: installation and compatibility
 
+**Localized quick-start guides / FAQ:** [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
+
 **v0.0.2 Unstable Pre-Alpha — p589**
 
 This guide describes v0.0.2 (p589). Check [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. This is the original 2006 PC game, not Remastered or the cancelled PSP prototype.

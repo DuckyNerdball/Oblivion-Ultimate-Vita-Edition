@@ -1,0 +1,90 @@
+<div align="center">
+
+# THE ELDER SCROLLS IV: OBLIVION
+### ULTIMATE VITA EDITION
+
+*Cyrodiil sur votre PlayStation Vita.*
+
+<img src="../images/v0.0.1/vita%20menu%20screen%20with%20cover.png" width="720" alt="Photo originale de la PS Vita physique avec p513">
+
+**v0.0.2 · p589 · Pre-Alpha · 15.12.2026**
+
+[Télécharger la version v0.0.2](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
+
+[English](../../README.md) · [Deutsch](DE.md) · [Français](FR.md) · [Italiano](IT.md) · [Español](ES.md)
+
+</div>
+
+> [!IMPORTANT]
+> Projet de fans gratuit et non officiel, en pré-alpha instable. Vous devez fournir vos propres fichiers PC du jeu original de 2006, acquis légalement. Des plantages, des chargements longs et des performances variables sont possibles. Sauvegardez souvent dans plusieurs emplacements.
+
+## À propos
+
+Oblivion fonctionne nativement sur PS Vita (ARMv7), sans streaming, Remote Play ni émulation de l’exécutable Windows. Remastered et le prototype PSP annulé ne sont pas pris en charge. C’est le premier projet de portage de Patrick, développé parallèlement à ses études en soins infirmiers, sans promesse de support ni calendrier. 🐇
+
+## Nouveautés
+
+La v0.0.2 améliore le rendu, la gestion de la mémoire et la lecture de fichiers. L’outil Windows V3 détecte automatiquement cinq langues. Le journal de succès comporte 660 définitions, dont 481 avec des déclencheurs implémentés, encore à valider individuellement. Les trophées natifs Vita sont expérimentaux et désactivés par défaut.
+
+Le tutoriel original a été terminé sur une Slim physique avec p513. Exploration, combats, dialogues, voyage rapide et chargement des dix extensions officielles ont été démontrés. Le jeu complet et toutes les quêtes des DLC restent à valider.
+
+<table><tr><td width="50%"><img src="../images/v0.0.1/entering%20cyrodill.png" width="100%" alt="Cyrodiil sur une vraie Vita (p513)"><br>Cyrodiil sur une vraie Vita (p513)</td><td width="50%"><img src="../images/v0.0.1/goblin%20fight.png" width="100%" alt="Combat sur une vraie Vita (p513)"><br>Combat sur une vraie Vita (p513)</td></tr></table>
+
+## Installation – guide rapide
+
+Ce guide localisé résume les étapes essentielles. Le [guide complet en anglais](../../INSTALLATION.md) contient les détails et le tableau de compatibilité de référence.
+
+**Prérequis :** une Vita compatible homebrew (HENkaku/taiHEN), VitaShell, vos fichiers PC originaux, environ 6 Go de stockage plus de la place pour les sauvegardes et caches, et le compilateur de shaders extrait de votre propre console à l’emplacement `ur0:data/libshacccg.suprx`. Windows est nécessaire pour l’outil recommandé.
+
+Référence testée : Steam GOTY Deluxe, version originale 1.2.0.416 (AppID 22330, BuildID 1510065). GOTY et le jeu de base sans DLC sont prévus mais pas validés séparément sur console. GOG, DVD et PlayStation TV n’ont pas été testés. Les mods Windows DLL/OBSE ne sont pas pris en charge.
+
+### Méthode Windows recommandée
+
+- [Application Vita (.VPK)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk)
+- [Outil de préparation Windows V3 (.ZIP)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Windows-Preparation-Tool-V3.zip)
+
+1. Sauvegardez vos parties, paramètres et succès, ainsi que le cache de shaders en cas de changement de langue.
+2. Installez le jeu original sur PC. Choisissez la langue dans les propriétés Steam et attendez la fin du téléchargement.
+3. Décompressez l’outil. Gardez `Prepare Oblivion for PS Vita.cmd` et `prepare.ps1` ensemble, lancez le fichier CMD et suivez les instructions. Confirmez la langue détectée.
+4. Transférez le dossier préparé avec VitaShell (USB ou FTP) vers `ux0:data/oblivion/`. Évitez les dossiers imbriqués supplémentaires : `Data/Oblivion.esm` doit se trouver directement sous ce chemin, avec `env.txt`, `Oblivion_default.ini` et `pc-setup-manifest.json` à côté de Data.
+5. Vérifiez le compilateur de shaders au chemin indiqué. Installez le VPK avec VitaShell et lancez le jeu. Le menu doit afficher p589 (LiveArea 05.89).
+6. Dans le menu principal, appuyez sur Carré pour préparer les 114 shaders, attendez la fin, fermez complètement l’application puis relancez-la. Choisissez Nouvelle partie ou Continuer. Ce redémarrage est recommandé, pas établi comme obligatoire. La préparation est facultative.
+
+Depuis v0.0.1, il n’est normalement pas nécessaire de préparer à nouveau les fichiers. Sauvegardez vos données et installez le VPK par-dessus l’ancien. [Mise à jour et retour arrière (anglais)](../../UPGRADE-AND-ROLLBACK.md).
+
+### Changer de langue
+
+Un seul VPK pour l’anglais, le français, l’allemand, l’italien et l’espagnol. Anglais, français et italien testés sur console ; allemand et espagnol uniquement dans Vita3K. L’installation italienne a nécessité une seconde tentative de préparation des shaders. Les voix dépendent des fichiers PC originaux. Pour changer de langue, renommez l’ancien dossier `ux0:data/oblivion/` en sauvegarde, transférez les nouveaux fichiers et ne mélangez pas les archives de langues différentes. La migration des sauvegardes entre langues n’a pas été validée séparément.
+
+### Sans Windows ?
+
+La [méthode manuelle expérimentale](../../INSTALLATION.md#method-b--experimental-manual-installation-without-the-windows-preparation-tool) n’a pas été vérifiée sur console avec p513/p589. Elle exige vos propres fichiers originaux et peut ne pas générer toute la configuration de l’outil Windows. La méthode Windows reste recommandée.
+
+[Tutoriel indépendant d’ALEX IS A DEAD MAN](https://youtu.be/Qo_b254JDtw) · [38 minutes de gameplay sur console (p513)](https://youtu.be/78SwY0XnNrE)
+
+## FAQ et problèmes connus
+
+| Question | Réponse |
+| --- | --- |
+| 30 FPS ? | Certaines scènes y arrivent, pas toutes. Les foules, les éclairages et les combats peuvent être beaucoup plus lents. 30 FPS stables restent un objectif. |
+| GXM ? | Un accès plus direct à la puce graphique de la Vita. |
+| Résolution adaptative ? | La résolution 3D diminue si nécessaire pour améliorer les performances, puis l’image est agrandie à la taille de l’écran. |
+| Cache de shaders ? | Réutilise les programmes graphiques déjà préparés. |
+| Préparation arrêtée avant 114 ? | Appuyez à nouveau sur Carré ; les résultats précédents sont conservés. |
+| Plantage ou blocage ? | Relancez le jeu et chargez une sauvegarde. Un test automatisé avec des gardes a bloqué sur Slim ; le jeu manuel ne l’avait pas reproduit. Cause non résolue. |
+| Chargements longs ? | Optimisation en cours. Les déplacements successifs peuvent entraîner des problèmes de mémoire. |
+| Graphismes ou son manquants ? | Des shaders peuvent compiler pendant le jeu. Des défauts visuels et audio sont possibles ; les films BIK originaux ne sont pas lus. |
+| Où sont mes sauvegardes ? | Dans `ux0:data/oblivion/My Games/Oblivion/` ; les succès sont stockés séparément. |
+| Tous les DLC sont-ils requis ? | Non ; le jeu de base est prévu, mais la référence testée inclut les dix DLC. |
+
+Les réglages graphiques sont modifiables dans le jeu. Par défaut : résolution adaptative jusqu’à 50 %, limite de 30 FPS et effets réduits. Les FPS de l’émulateur ne sont pas des mesures sur console.
+
+[Problèmes connus complets (anglais)](../../KNOWN-ISSUES.md) · [FAQ (anglais)](../../FAQ.md) · [Mesures](../../BENCHMARK_RESULTS.md)
+
+## Retours et crédits
+
+[Signaler un bug](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml) : indiquez le modèle de Vita, la version, l’édition PC, la langue et les étapes pour reproduire le problème. Vérifiez les informations privées dans les logs ; ne publiez pas les fichiers du jeu original. Aucune réponse ni correction n’est garantie.
+
+Merci aux développeurs en amont, à ALEX IS A DEAD MAN et à la communauté ! [Crédits complets](../../CREDITS.md) · [Historique et photos](../../DEVELOPMENT-HISTORY.md).
+
+Projet non officiel, sans affiliation à Bethesda ou PlayStation. Amusez-vous et sauvegardez souvent ! ❤️🐇

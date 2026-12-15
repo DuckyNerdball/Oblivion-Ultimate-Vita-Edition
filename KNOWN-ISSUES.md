@@ -1,5 +1,7 @@
 # Known issues, v0.0.2 Pre-Alpha
 
+**Localized quick-start guides / FAQ:** [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
+
 | Issue | Detail |
 |---|---|
 | Freeze in a scripted guard fight on the Slim | In the automated test tour on a PS Vita Slim the game stopped drawing right after a theft in the Imperial City Market, during the guard-wait segment (main thread busy; cause unresolved). Not seen on the OLED with the same script, and not when the same theft, arrest, resisting and fight against three guards were played by hand on the Slim. Cause not found. If the picture stops, close the game, load your last save and send `port.log` and `stall.log` |
