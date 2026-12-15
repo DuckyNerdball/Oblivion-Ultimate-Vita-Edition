@@ -25,6 +25,7 @@ Oblivion – Ultimate Vita Edition is an independent, experimental PlayStation V
 
 - **[Patrick Rasmussen](https://github.com/patrickrasmussen1996)** — project initiative, Vita-specific adaptation and development coordination, integration, hardware testing on PS Vita OLED and Slim, packaging, documentation and release management.
 - **Anthropic Claude / Claude Code** and **OpenAI ChatGPT / Codex** — AI-assisted development, debugging, optimization, analysis and documentation. AI assistance does not replace attribution to upstream human developers.
+- **[ALEX IS A DEAD MAN](https://www.youtube.com/@ALEX-IS-DEAD-MAN) ([Filebusiness](https://github.com/Filebusiness))** — early community tester, original [Windows Preparation Tool bug reporter](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1), confirmation of the V2 fix, and creator of the [community installation tutorial](https://youtu.be/Qo_b254JDtw).
 - **PS Vita homebrew and Oblivion communities** — years of platform research, tools, feedback, testing, bug reports and encouragement.
 - **[Community issue reporters](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues)** — thank you for taking the time to test and share reproducible issues.
 
