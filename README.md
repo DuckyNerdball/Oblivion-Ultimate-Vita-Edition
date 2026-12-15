@@ -527,6 +527,14 @@ Following the planned unstable proof-of-concept preview, the first playable alph
 
 The p513 unstable pre-alpha is publicly available from [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1). Read the [installation and compatibility guide](INSTALLATION.md) before installing. The English Steam GOTY Deluxe edition is physically tested on both PS Vita Slim and OLED; English Steam GOTY is intended to work. Other editions and languages are not validated for the public p513 release. Five-language support is undergoing separate development testing. Original game files are required.
 
+### Community installation video
+
+[![Watch the community installation tutorial on YouTube](https://i.ytimg.com/vi/Qo_b254JDtw/hqdefault.jpg)](https://youtu.be/Qo_b254JDtw)
+
+**[Watch the community installation guide on YouTube](https://youtu.be/Qo_b254JDtw)**
+
+A huge thank you to the original video creator for taking the time to make such a detailed, professional installation guide for our PS Vita community! Full video credit goes to the creator of the linked tutorial. For current requirements and downloads, please refer to our [official installation guide](INSTALLATION.md) and GitHub releases.
+
 ## Credits
 
 This Vita adaptation stands on the shoulders of existing community work. All credit for the upstream Oblivion decompilation belongs to TES4Decomp and its contributors.
