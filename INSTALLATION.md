@@ -43,6 +43,12 @@ These identifiers document the tested reference, not a requirement to obtain tha
 
 ## Prepare and install
 
+### Community installation video
+
+[Watch the community installation tutorial on YouTube](https://youtu.be/Qo_b254JDtw).
+
+A huge thank you to the original video creator for taking the time to make such a detailed, professional guide for our PS Vita community! Full video credit goes to the creator of the linked tutorial. For current requirements and downloads, please follow this official written guide and the project's GitHub releases.
+
 ### Method A — Automatic Windows preparation (recommended, physically tested)
 
 1. Back up existing saves, achievements and configuration.
