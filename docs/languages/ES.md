@@ -17,6 +17,12 @@
 
 </div>
 
+## Diario del 15 de diciembre — STEP288
+
+Pruebas reales en Slim, tres ciclos combate/salida con p610, la cárcel como prueba de personajes (30 → unos 13–15 FPS) y la nueva iniciativa de arquitectura modular. Desarrollo interno, no una nueva versión.
+
+[Diario del 15 de diciembre — STEP288](../devlogs/2026-12-15-step288-character-architecture-es.md)
+
 Documentación v0.0.2 (p589). La interfaz de GitHub, los vídeos externos y los informes históricos originales pueden seguir en inglés.
 
 > [!IMPORTANT]

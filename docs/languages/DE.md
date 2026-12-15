@@ -17,6 +17,12 @@
 
 </div>
 
+## Entwicklungsupdate vom 15. Dezember — STEP288
+
+Reale Slim-Tests, drei erfolgreiche Kampf-/Türzyklen mit p610, das Gefängnis als NPC-Performance-Test (30 → etwa 13–15 FPS) und die neue modulare Charakterrenderer-Initiative. Interne Entwicklung, kein neues Release.
+
+[Entwicklungsupdate vom 15. Dezember — STEP288](../devlogs/2026-12-15-step288-character-architecture-de.md)
+
 Dokumentation für v0.0.2 (p589). GitHub selbst, externe Videos und die historischen Originalberichte können Englisch bleiben.
 
 > [!IMPORTANT]
