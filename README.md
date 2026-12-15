@@ -8,7 +8,7 @@
 ![Platform](https://img.shields.io/badge/Platform-PS_Vita-244b80?style=for-the-badge)
 ![Architecture](https://img.shields.io/badge/Architecture-ARMv7-7d633d?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Pre--Alpha-b58b49?style=for-the-badge)
-![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p546-39734d?style=for-the-badge)
+![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p589-39734d?style=for-the-badge)
 [![Public release](https://img.shields.io/badge/Public_release-v0.0.1-244b80?style=for-the-badge)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
 
 [![Download latest public release](https://img.shields.io/badge/DOWNLOAD-LATEST_PUBLIC_RELEASE-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1)
@@ -24,6 +24,18 @@
 </div>
 
 ---
+
+## Development update — December 15, 2026
+
+**v0.0.2 Pre-Alpha (p589) — release candidate prepared. 🐇**
+
+The new candidate brings adaptive merged lighting highlights, native GXM improvements, buffered plugin reads, memory safeguards, Windows Preparation Tool V3 and five-language support. The Achievement Journal has 660 definitions, 481 with implemented triggers; native system trophies remain experimental and off by default.
+
+Physical OLED and Slim clean installs passed, including persistent shader preparation. French and Italian installations were tested on physical hardware (Italian required one shader-preparation retry); German and Spanish were tested in Vita3K only. The OLED scripted tour finished all 31 segments, but did not validate actual arrest/combat. The Slim scripted tour froze after theft; a subsequent manual theft, arrest, fight with three guards and surrender completed without reproducing the freeze. Save compatibility was checked on hardware in both upgrade and rollback directions; settings and achievement migration were checked in the emulator only.
+
+At 50% render scale, adaptive merged highlights reduced measured frame times by 2.6–6.0 ms in selected diagnostic scenes. These are scene-specific observations, not a whole-game speedup or a visual-equivalence certification. Crowded scenes and visible characters remain major performance challenges.
+
+Read the [release notes](RELEASE-NOTES.md), [known issues](KNOWN-ISSUES.md), [upgrade and rollback guide](UPGRADE-AND-ROLLBACK.md) and [LGPL source and relinking guide](LGPL-SOURCES-AND-RELINKING.md). The public download remains v0.0.1 until the new release is published.
 
 ## Development update — December 14, 2026 (evening)
 
