@@ -23,7 +23,7 @@ A p726 Slim startup crash was traced to background I/O threads using synchroniza
 
 The p747 build also adds bounded read retries and detection of incomplete master-file loading. Fault-injection tests in Vita3K demonstrated recovery from a simulated transient failure and a safe stop before save loading if the data remained incomplete. A physical OLED smoke test completed all five segments, loaded the expected 89,558 base-game forms and exited normally. Recovery from an actual card-read fault on hardware is not yet demonstrated.
 
-### Rendering — 41 controlled A/B comparisons
+### Rendering — 41 controlled A/B test segments
 
 The p747 OLED folding/batching suite completed 41 segments and 12,300 measured frames without crashing. The following are selected fixed-camera samples, not whole-game averages. Resolution was fixed within each comparison and the frame cap disabled for measurement.
 
