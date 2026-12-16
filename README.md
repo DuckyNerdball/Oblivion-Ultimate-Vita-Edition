@@ -163,6 +163,18 @@ Selected p530 physical A/B tests showed up to 39.6% higher FPS with combined opt
 
 **What this means for players:** we want to reduce stutter, loading times and crashes while keeping the original game experience intact. The hardest scenes involve many visible characters, complex lighting and transitions between locations.
 
+### Technical stack
+
+![C++](https://img.shields.io/badge/C%2B%2B-Native_engine-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-System_libraries-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![ARMv7 and NEON](https://img.shields.io/badge/ARMv7-NEON-7d633d?style=flat-square&logo=arm&logoColor=white)
+![VitaSDK](https://img.shields.io/badge/Toolchain-VitaSDK-244b80?style=flat-square)
+![Graphics](https://img.shields.io/badge/Graphics-GXM%20%2F%20vitaGL-805ad5?style=flat-square)
+![Python](https://img.shields.io/badge/Python-Builds%20%26%20benchmarks-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-Windows%20preparation-5391FE?style=flat-square&logo=powershell&logoColor=white)
+
+The native engine adaptation is primarily C++, with C system libraries and an ARMv7 target. Development includes NEON optimization, native GXM rendering with vitaGL support, and Python tooling for builds, benchmarks and diagnostics. The Windows preparation tool uses PowerShell. These are the project's development technologies, not language percentages for this release and documentation repository.
+
 <details>
 <summary><strong>Technical details for developers</strong></summary>
 
