@@ -217,6 +217,7 @@ Please include your Vita model, port version, original PC edition and language, 
 
 ## Development log
 
+- **December 16 — STEP288 (p747–p754):** [OLED hardware results, analog controls, adaptive rendering and stability work](docs/devlogs/2026-12-16-step288-hardware-progress.md). Internal development, not a new release.
 - **December 15 — STEP288 (p610–p620):** [Physical Slim tests, the prison performance finding and native character architecture initiative](docs/devlogs/2026-12-15-step288-character-architecture.md). Internal development, not a new release.
 - **December 15 — v0.0.2 / p589:** [release notes](RELEASE-NOTES.md) — five languages, preparation tool V3 and hardware-tested improvements.
 - **December 14 — STEP286:** [engine progress and real gameplay profiling](docs/devlogs/2026-12-14-step286-engine-progress.md).
