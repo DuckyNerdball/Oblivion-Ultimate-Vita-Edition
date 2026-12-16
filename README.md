@@ -31,6 +31,12 @@ The original *The Elder Scrolls IV: Oblivion* runs natively on PlayStation Vita 
 
 This is my first game porting project, developed alongside nursing school. My goal is to preserve the original game experience while making it work as well as possible on the Vita. There is no promised support or update schedule. Still cooking! 🐇
 
+### My long-term goal
+
+The current pre-alpha is unstable and can suffer from low frame rates, crashes, and long loading times. While a proof of concept is a valuable milestone for any homebrew port, it is not where I intend to stop. **My long-term goal is to complete the port and achieve a stable minimum of 30 FPS during normal gameplay, including demanding NPC-heavy scenes and combat, on real PS Vita hardware.**
+
+I am studying nursing alongside this project, so development time will vary. The disclaimer about support and updates is there because I want to be honest about what I can realistically commit to, not because I lack the ambition to finish the project. I cannot guarantee a completion date, regular releases, ongoing support, or that the performance target will ultimately be achievable. I intend to keep working towards it as time and technical feasibility allow.
+
 ## Latest public release — December 15, 2026
 
 **v0.0.2 (p589)** brings improvements to graphics, memory and loading, plus a new Windows preparation tool and five-language support.

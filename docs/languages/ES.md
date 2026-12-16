@@ -32,6 +32,12 @@ Documentación v0.0.2 (p589). La interfaz de GitHub, los vídeos externos y los 
 
 Oblivion funciona de forma nativa en PS Vita (ARMv7), sin streaming, Remote Play ni emulación del ejecutable de Windows. Remastered y el prototipo cancelado de PSP no son compatibles. Es el primer proyecto de portabilidad de Patrick, desarrollado mientras estudia enfermería, sin compromiso de soporte ni fechas de publicación. 🐇
 
+### Mi objetivo a largo plazo
+
+La prealfa actual es inestable y puede sufrir bajas tasas de fotogramas, cierres inesperados y tiempos de carga prolongados. Una prueba de concepto es un hito valioso para cualquier adaptación homebrew, pero no pretendo detenerme ahí. **Mi objetivo a largo plazo es completar la adaptación y alcanzar un mínimo de 30 FPS estables durante el juego normal en una PS Vita real, incluso en escenas exigentes con muchos PNJ y durante los combates.**
+
+Estudio enfermería mientras desarrollo este proyecto, por lo que el tiempo que puedo dedicarle varía. El aviso sobre la ausencia de garantías de soporte y actualizaciones refleja mi deseo de ser honesto sobre los compromisos que puedo asumir de forma realista, no una falta de ambición por terminar el proyecto. No puedo garantizar una fecha de finalización, publicaciones periódicas, soporte continuo ni que se alcance el objetivo de rendimiento. Mi intención es seguir trabajando en ello en la medida en que mi tiempo y la viabilidad técnica lo permitan.
+
 ## Novedades
 
 La v0.0.2 mejora los gráficos, la gestión de memoria y la lectura de archivos. La herramienta Windows V3 detecta automáticamente cinco idiomas. El diario de logros contiene 660 definiciones, 481 con activadores implementados, aún pendientes de validación individual. Los trofeos nativos de Vita son experimentales y están desactivados de forma predeterminada.

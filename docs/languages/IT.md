@@ -32,6 +32,12 @@ Documentazione v0.0.2 (p589). Interfaccia GitHub, video esterni e resoconti stor
 
 Oblivion gira nativamente su PS Vita (ARMv7), senza streaming, Remote Play o emulazione dell’eseguibile Windows. Remastered e il prototipo PSP cancellato non sono supportati. È il primo progetto di porting di Patrick, sviluppato mentre studia infermieristica, senza promesse di assistenza o date di rilascio. 🐇
 
+### Il mio obiettivo a lungo termine
+
+L’attuale pre-alpha è instabile e può presentare frame rate bassi, crash e lunghi caricamenti. Una prova di fattibilità è un traguardo importante per qualsiasi porting homebrew, ma non intendo fermarmi lì. **Il mio obiettivo a lungo termine è completare il porting e raggiungere almeno 30 FPS stabili durante il normale gameplay su una vera PS Vita, anche nelle scene impegnative con molti PNG e durante i combattimenti.**
+
+Studio infermieristica parallelamente al progetto, quindi il tempo che posso dedicare allo sviluppo varia. L’avvertenza sull’assenza di garanzie di assistenza e aggiornamenti riflette il mio desiderio di essere onesto riguardo agli impegni che posso realisticamente mantenere, non una mancanza di ambizione nel completare il progetto. Non posso garantire una data di completamento, pubblicazioni regolari, assistenza continuativa o il raggiungimento dell’obiettivo prestazionale. Intendo continuare a lavorarci compatibilmente con il tempo a disposizione e la fattibilità tecnica.
+
 ## Novità
 
 La v0.0.2 migliora grafica, gestione della memoria e lettura dei file. Il tool Windows V3 riconosce automaticamente cinque lingue. Il registro dei traguardi contiene 660 definizioni, 481 con trigger implementati, ancora da verificare individualmente. I trofei nativi Vita sono sperimentali e disattivati per impostazione predefinita.
