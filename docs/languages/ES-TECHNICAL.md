@@ -2,7 +2,7 @@
 
 [Inicio](ES.md) · [Instalación](ES-INSTALLATION.md) · [FAQ](ES-FAQ.md) · [Problemas conocidos](ES-KNOWN-ISSUES.md) · [Actualización / reversión](ES-UPGRADE.md) · [Notas de versión y descargas](ES-RELEASE.md) · [Técnica y rendimiento](ES-TECHNICAL.md) · [Créditos e historial](ES-CREDITS.md)
 
-[English](../../TECHNICAL-GLOSSARY.md) · [Deutsch](DE-TECHNICAL.md) · [Français](FR-TECHNICAL.md) · [Italiano](IT-TECHNICAL.md) · [Español](ES-TECHNICAL.md)
+[English](../technical/TECHNICAL-GLOSSARY.md) · [Deutsch](DE-TECHNICAL.md) · [Français](FR-TECHNICAL.md) · [Italiano](IT-TECHNICAL.md) · [Español](ES-TECHNICAL.md)
 
 **Para jugadores:** queremos reducir tirones, tiempos de carga y cierres durante combate y exploración sin cambiar la experiencia original. Repartimos mejor el trabajo CPU/GPU, evitamos operaciones gráficas repetidas y preparamos recursos. No significa que todo el juego funcione ya a 30 FPS.
 
@@ -50,6 +50,6 @@ Las mejoras A/B p530 son combinadas, no solo GXM. Rindir al 50%: 46,1 → 33,0 m
 
 Primero 30 FPS estables, después más donde el hardware lo permita. Prioridades: gráficos correctos, coste de personajes/animaciones, draws redundantes, visibilidad, memoria, streaming, guardado, misiones, DLC y audio. Las pruebas estáticas controladas y dinámicas se complementan. Validación física antes de afirmar mejoras; sin fechas ni garantías.
 
-[Informe original inglés (opcional): BENCHMARK_RESULTS.md](../../BENCHMARK_RESULTS.md) · [Informe original inglés (opcional): TECHNICAL-GLOSSARY.md](../../TECHNICAL-GLOSSARY.md) · [Notas de versión y descargas](ES-RELEASE.md)
+[Informe original inglés (opcional): BENCHMARK_RESULTS.md](../technical/BENCHMARK_RESULTS.md) · [Informe original inglés (opcional): TECHNICAL-GLOSSARY.md](../technical/TECHNICAL-GLOSSARY.md) · [Notas de versión y descargas](ES-RELEASE.md)
 
 [Inicio](ES.md)

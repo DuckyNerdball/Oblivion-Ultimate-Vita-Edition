@@ -2,7 +2,7 @@
 
 [Home](IT.md) · [Installazione](IT-INSTALLATION.md) · [FAQ](IT-FAQ.md) · [Problemi noti](IT-KNOWN-ISSUES.md) · [Aggiornamento / rollback](IT-UPGRADE.md) · [Note di versione e download](IT-RELEASE.md) · [Tecnica e prestazioni](IT-TECHNICAL.md) · [Crediti e storia](IT-CREDITS.md)
 
-[English](../../FAQ.md) · [Deutsch](DE-FAQ.md) · [Français](FR-FAQ.md) · [Italiano](IT-FAQ.md) · [Español](ES-FAQ.md)
+[English](../guides/FAQ.md) · [Deutsch](DE-FAQ.md) · [Français](FR-FAQ.md) · [Italiano](IT-FAQ.md) · [Español](ES-FAQ.md)
 
 Documentazione v0.0.2 (p589). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
 

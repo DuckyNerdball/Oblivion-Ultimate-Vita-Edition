@@ -1,6 +1,6 @@
 # Known issues, v0.0.2 Pre-Alpha
 
-**Language / Sprache / Langue / Lingua / Idioma:** [English](KNOWN-ISSUES.md) · [Deutsch](docs/languages/DE-KNOWN-ISSUES.md) · [Français](docs/languages/FR-KNOWN-ISSUES.md) · [Italiano](docs/languages/IT-KNOWN-ISSUES.md) · [Español](docs/languages/ES-KNOWN-ISSUES.md)
+**Language / Sprache / Langue / Lingua / Idioma:** [English](KNOWN-ISSUES.md) · [Deutsch](../languages/DE-KNOWN-ISSUES.md) · [Français](../languages/FR-KNOWN-ISSUES.md) · [Italiano](../languages/IT-KNOWN-ISSUES.md) · [Español](../languages/ES-KNOWN-ISSUES.md)
 
 | Issue | Detail |
 |---|---|

@@ -2,7 +2,7 @@
 
 [Accueil](FR.md) · [Installation](FR-INSTALLATION.md) · [FAQ](FR-FAQ.md) · [Problèmes connus](FR-KNOWN-ISSUES.md) · [Mise à jour / retour arrière](FR-UPGRADE.md) · [Notes de version et téléchargements](FR-RELEASE.md) · [Technique et performances](FR-TECHNICAL.md) · [Crédits et historique](FR-CREDITS.md)
 
-[English](../../TECHNICAL-GLOSSARY.md) · [Deutsch](DE-TECHNICAL.md) · [Français](FR-TECHNICAL.md) · [Italiano](IT-TECHNICAL.md) · [Español](ES-TECHNICAL.md)
+[English](../technical/TECHNICAL-GLOSSARY.md) · [Deutsch](DE-TECHNICAL.md) · [Français](FR-TECHNICAL.md) · [Italiano](IT-TECHNICAL.md) · [Español](ES-TECHNICAL.md)
 
 **Pour les joueurs :** réduire les saccades, les chargements et les plantages pendant les combats et les déplacements, sans modifier l’expérience originale. Nous répartissons mieux le travail CPU/GPU, évitons les opérations graphiques répétées et préparons les ressources. Cela ne signifie pas que tout le jeu tourne déjà à 30 FPS.
 
@@ -50,6 +50,6 @@ Les gains A/B p530 sont combinés, pas uniquement GXM. Rindir à 50% : 46,1 → 
 
 30 FPS stables d’abord, puis davantage si le matériel le permet. Priorités : rendu correct, coût des personnages et animations, commandes redondantes, visibilité, mémoire, streaming, sauvegardes, quêtes, DLC et audio. Les tests statiques contrôlés et dynamiques se complètent. Validation sur console avant toute revendication de gain ; aucun calendrier ni garantie.
 
-[Rapport original anglais (facultatif): BENCHMARK_RESULTS.md](../../BENCHMARK_RESULTS.md) · [Rapport original anglais (facultatif): TECHNICAL-GLOSSARY.md](../../TECHNICAL-GLOSSARY.md) · [Notes de version et téléchargements](FR-RELEASE.md)
+[Rapport original anglais (facultatif): BENCHMARK_RESULTS.md](../technical/BENCHMARK_RESULTS.md) · [Rapport original anglais (facultatif): TECHNICAL-GLOSSARY.md](../technical/TECHNICAL-GLOSSARY.md) · [Notes de version et téléchargements](FR-RELEASE.md)
 
 [Accueil](FR.md)

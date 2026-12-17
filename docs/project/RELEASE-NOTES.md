@@ -1,6 +1,6 @@
 # Release notes
 
-**Language / Sprache / Langue / Lingua / Idioma:** [English](RELEASE-NOTES.md) · [Deutsch](docs/languages/DE-RELEASE.md) · [Français](docs/languages/FR-RELEASE.md) · [Italiano](docs/languages/IT-RELEASE.md) · [Español](docs/languages/ES-RELEASE.md)
+**Language / Sprache / Langue / Lingua / Idioma:** [English](RELEASE-NOTES.md) · [Deutsch](../languages/DE-RELEASE.md) · [Français](../languages/FR-RELEASE.md) · [Italiano](../languages/IT-RELEASE.md) · [Español](../languages/ES-RELEASE.md)
 
 ## v0.0.2 Pre-Alpha (experimental, unstable)
 
@@ -26,7 +26,7 @@ three guards, yielding) did not freeze. The cause is not found yet. If the game 
 and load your last save, and please send `port.log` and `stall.log`.
 
 French and Italian installations were also tested successfully on a real Vita. The Italian one needed one retry of
-"Prepare shaders" (see KNOWN-ISSUES.md).
+"Prepare shaders" (see [KNOWN-ISSUES.md](../guides/KNOWN-ISSUES.md)).
 
 ### Extended physical hardware validation — December 15, 2026
 
@@ -92,10 +92,10 @@ rate depends on the place, the number of people and the resolution.
   were tested successfully (Italian needed one retry of "Prepare shaders"); German and Spanish are tested in the emulator only.
 
 ### Credits
-- The community installation video by ALEX IS A DEAD MAN is now in the credits (main menu and CREDITS.md).
+- The community installation video by ALEX IS A DEAD MAN is now in the credits (main menu and [CREDITS.md](CREDITS.md)).
 
 ### Not changed
-- Saves keep the original format. Existing compatible shader-cache entries can be reused; additional programs may still need compilation (see UPGRADE-AND-ROLLBACK.md).
+- Saves keep the original format. Existing compatible shader-cache entries can be reused; additional programs may still need compilation (see [UPGRADE-AND-ROLLBACK.md](../guides/UPGRADE-AND-ROLLBACK.md)).
 
 Build number: shown as the version (05.89) in the LiveArea's information screen and in `build.txt`.
 SHA256 of the package: `2cbfcbcd0408124884c62bece4c354ba5d2f77531e5b99aa09b6bbdffcd88ba8`.

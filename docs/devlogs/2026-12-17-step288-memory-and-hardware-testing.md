@@ -2,7 +2,7 @@
 
 *Development update — internal builds up to p805, tested on a physical PS Vita OLED. The public release remains v0.0.2 (p589). This is not a new release.*
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-16-step288-hardware-progress.md) · [Technical glossary](../../TECHNICAL-GLOSSARY.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-16-step288-hardware-progress.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
 
 ![Imperial City Market District, internal build p805](../images/2026-12-17-step288/01-market-gate-p805.png)
 
@@ -78,4 +78,4 @@ The goal is still at least a stable 30 FPS in representative gameplay. We are no
 
 Thank you for the feedback, testing and encouragement. ❤️🐇
 
-*Technical basis: physical OLED sessions 12–23 with p779 and p805 on December 17, 2026. Screenshots are in-game captures from automated tests. The FPS counter in a screenshot is a momentary reading, not a benchmark average. See [credits](../../CREDITS.md). No new VPK or game data files are included in this update.*
+*Technical basis: physical OLED sessions 12–23 with p779 and p805 on December 17, 2026. Screenshots are in-game captures from automated tests. The FPS counter in a screenshot is a momentary reading, not a benchmark average. See [credits](../project/CREDITS.md). No new VPK or game data files are included in this update.*

@@ -24,7 +24,7 @@
 
 [English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
 
-[Installation](#downloads-and-installation) · [Gameplay](#gameplay-demonstration) · [Features](#development-status) · [Performance](#performance-on-real-hardware) · [FAQ](FAQ.md) · [Roadmap](#roadmap) · [Devlog](#development-log) · [Credits](#credits)
+[Installation](#downloads-and-installation) · [Gameplay](#gameplay-demonstration) · [Features](#development-status) · [Performance](#performance-on-real-hardware) · [FAQ](docs/guides/FAQ.md) · [Roadmap](#roadmap) · [Devlog](#development-log) · [Credits](#credits)
 
 </div>
 
@@ -57,7 +57,7 @@ I am studying nursing alongside this project, so development time will vary. The
 
 English, French and Italian installations were tested on physical Vita; German and Spanish in Vita3K only. Italian shader preparation required one retry. English clean installs passed on OLED and Slim. Save upgrade and rollback were checked on hardware; settings and achievement migration were checked in the emulator only.
 
-[Full release notes](RELEASE-NOTES.md) · [Known issues](KNOWN-ISSUES.md) · [Upgrade and rollback](UPGRADE-AND-ROLLBACK.md)
+[Full release notes](docs/project/RELEASE-NOTES.md) · [Known issues](docs/guides/KNOWN-ISSUES.md) · [Upgrade and rollback](docs/guides/UPGRADE-AND-ROLLBACK.md)
 
 ## Downloads and installation
 
@@ -75,7 +75,7 @@ All additional technical assets, checksums and source/relinking materials remain
 3. Install the VPK and check the required shader compiler on your own console.
 4. For a fresh install, press Square in the main menu to prepare the 114 shader programs, wait for completion, close the game and relaunch. This restart is recommended, not established as mandatory.
 
-Updating from v0.0.1? Read the [upgrade guide](UPGRADE-AND-ROLLBACK.md); normally you can install the new VPK over the old one without preparing the data again.
+Updating from v0.0.1? Read the [upgrade guide](docs/guides/UPGRADE-AND-ROLLBACK.md); normally you can install the new VPK over the old one without preparing the data again.
 
 ### Play in your preferred language
 
@@ -132,7 +132,7 @@ The goal is smoother gameplay, not just higher benchmark scores. Some scenes rea
 
 Selected p530 physical A/B tests showed up to 39.6% higher FPS with combined optimizations in Rindir's Staffs at 50% internal render scale. The p589 release reports 2.6–6.0 ms frame-time savings from adaptive merged highlights in selected diagnostic scenes at 50% scale. These are scene-specific, not whole-game or native-resolution speedups. Hardware tests use elevated clocks (ARM 444 MHz / GPU 222 MHz).
 
-[Read the complete benchmark report, test settings and limitations](BENCHMARK_RESULTS.md).
+[Read the complete benchmark report, test settings and limitations](docs/technical/BENCHMARK_RESULTS.md).
 
 <details>
 <summary><strong>What do FPS, frame times and render scale mean?</strong></summary>
@@ -163,7 +163,7 @@ Selected p530 physical A/B tests showed up to 39.6% higher FPS with combined opt
 </tr>
 </table>
 
-[Full photo galleries, earlier gameplay captures and prototype screenshots](DEVELOPMENT-HISTORY.md#screenshots) · [Full p513 photo gallery](DEVELOPMENT-HISTORY.md#v001--physical-ps-vita-hardware-gallery)
+[Full photo galleries, earlier gameplay captures and prototype screenshots](docs/project/DEVELOPMENT-HISTORY.md#screenshots) · [Full p513 photo gallery](docs/project/DEVELOPMENT-HISTORY.md#v001--physical-ps-vita-hardware-gallery)
 
 ## Technical direction
 
@@ -186,7 +186,7 @@ The native engine adaptation is primarily C++, with C system libraries and an AR
 
 The active track adapts the reconstructed original engine from [Viblivion](https://github.com/new-coke/viblivion) and [TES4Decomp](https://github.com/SurDno/tes4decomp-public) to native ARMv7 using vitaGL/GXM, shader translation and persistent shader caching. The earlier v067 native prototype remains a historical milestone. Current engineering directions include CPU/GPU work distribution, render submission, visibility, asset processing, streaming, animation and memory efficiency. New experimental changes require physical hardware validation before performance claims.
 
-See [technical glossary](TECHNICAL-GLOSSARY.md), [benchmarks](BENCHMARK_RESULTS.md) and [development history](DEVELOPMENT-HISTORY.md#technical-direction).
+See [technical glossary](docs/technical/TECHNICAL-GLOSSARY.md), [benchmarks](docs/technical/BENCHMARK_RESULTS.md) and [development history](docs/project/DEVELOPMENT-HISTORY.md#technical-direction).
 
 </details>
 
@@ -201,7 +201,7 @@ See [technical glossary](TECHNICAL-GLOSSARY.md), [benchmarks](BENCHMARK_RESULTS.
 | Gameplay | Validate original quests, DLCs, audio, controls and achievement triggers. |
 | Presentation | Improve Vita-specific menus, LiveArea and optional trophy integration. |
 
-No promised dates or guarantees. See [historical milestone roadmap](DEVELOPMENT-HISTORY.md#roadmap) for the complete development record.
+No promised dates or guarantees. See [historical milestone roadmap](docs/project/DEVELOPMENT-HISTORY.md#roadmap) for the complete development record.
 
 ## Frequently asked questions
 
@@ -213,7 +213,7 @@ No promised dates or guarantees. See [historical milestone roadmap](DEVELOPMENT-
 
 **Is it free?** The port is free and unofficial; you need your own original game files.
 
-[Read all answers and troubleshooting tips](FAQ.md) · [Known issues](KNOWN-ISSUES.md)
+[Read all answers and troubleshooting tips](docs/guides/FAQ.md) · [Known issues](docs/guides/KNOWN-ISSUES.md)
 
 ## Found a bug or something weird?
 
@@ -226,10 +226,10 @@ Please include your Vita model, port version, original PC edition and language, 
 - **December 17 — STEP288 (p779–p805):** [Tracking down a memory leak on real hardware](docs/devlogs/2026-12-17-step288-memory-and-hardware-testing.md). Internal development, not a new release.
 - **December 16 — STEP288 (p747–p754):** [OLED hardware results, analog controls, adaptive rendering and stability work](docs/devlogs/2026-12-16-step288-hardware-progress.md). Internal development, not a new release.
 - **December 15 — STEP288 (p610–p620):** [Physical Slim tests, the prison performance finding and native character architecture initiative](docs/devlogs/2026-12-15-step288-character-architecture.md). Internal development, not a new release.
-- **December 15 — v0.0.2 / p589:** [release notes](RELEASE-NOTES.md) — five languages, preparation tool V3 and hardware-tested improvements.
+- **December 15 — v0.0.2 / p589:** [release notes](docs/project/RELEASE-NOTES.md) — five languages, preparation tool V3 and hardware-tested improvements.
 - **December 14 — STEP286:** [engine progress and real gameplay profiling](docs/devlogs/2026-12-14-step286-engine-progress.md).
 - **December 13 — v0.0.1 / p513:** [first public pre-alpha](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1).
-- **Earlier milestones:** [complete development history, screenshots, benchmark notes and roadmap](DEVELOPMENT-HISTORY.md).
+- **Earlier milestones:** [complete development history, screenshots, benchmark notes and roadmap](docs/project/DEVELOPMENT-HISTORY.md).
 
 The archive preserves the earlier README as it appeared on December 15, 2026. Historical statements describe their original point in development; use this page and current release notes for current status.
 
@@ -246,7 +246,7 @@ The Vita adaptation stands on the shoulders of existing community work. Full cre
 - **[ALEX IS A DEAD MAN](https://www.youtube.com/@ALEX-IS-DEAD-MAN) ([Filebusiness](https://github.com/Filebusiness))** — community testing, preparation-tool feedback and installation tutorial.
 - **PS Vita homebrew and Oblivion communities** — feedback, research and support.
 
-[Full credits and acknowledgements](CREDITS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [LGPL source and relinking materials](LGPL-SOURCES-AND-RELINKING.md)
+[Full credits and acknowledgements](docs/project/CREDITS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [LGPL source and relinking materials](LGPL-SOURCES-AND-RELINKING.md)
 
 Unofficial fan project, not affiliated with Bethesda or PlayStation. Original game assets and trademarks belong to their respective rights holders.
 

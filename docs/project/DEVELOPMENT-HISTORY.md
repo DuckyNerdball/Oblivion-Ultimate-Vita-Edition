@@ -15,11 +15,11 @@
 
 **v0.0.2 — Unstable Pre-Alpha (p589) · Available now!**
 
-*Original PC game files required. Read the [installation guide](INSTALLATION.md) before downloading.*
+*Original PC game files required. Read the [installation guide](../../INSTALLATION.md) before downloading.*
 
 [All releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases)
 
-[Gameplay video](#gameplay-demonstration) · [About](#about) · [Development status](#development-status) · [Screenshots](#screenshots) · [Devlog](#development-log) · [Benchmarks](BENCHMARK_RESULTS.md) · [Roadmap](#roadmap) · [Credits](#credits) · [Report a bug](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
+[Gameplay video](#gameplay-demonstration) · [About](#about) · [Development status](#development-status) · [Screenshots](#screenshots) · [Devlog](#development-log) · [Benchmarks](../technical/BENCHMARK_RESULTS.md) · [Roadmap](#roadmap) · [Credits](#credits) · [Report a bug](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
 
 </div>
 
@@ -33,7 +33,7 @@ The same v0.0.2 VPK supports **English, French, German, Italian and Spanish**. S
 
 English, French and Italian have been tested on physical Vita hardware; German and Spanish have been tested in Vita3K. Italian shader preparation required one retry. Voice availability depends on the original PC game files.
 
-**[Step-by-step multilingual installation guide](INSTALLATION.md#installing-oblivion-in-your-preferred-language)** — includes instructions for changing the language of an existing installation without deleting your backups.
+**[Step-by-step multilingual installation guide](../../INSTALLATION.md#installing-oblivion-in-your-preferred-language)** — includes instructions for changing the language of an existing installation without deleting your backups.
 
 **v0.0.2 Pre-Alpha (p589) — OUT NOW! 🐇**
 
@@ -43,7 +43,7 @@ Physical OLED and Slim clean installs passed, including persistent shader prepar
 
 At 50% render scale, adaptive merged highlights reduced measured frame times by 2.6–6.0 ms in selected diagnostic scenes. These are scene-specific observations, not a whole-game speedup or a visual-equivalence certification. Crowded scenes and visible characters remain major performance challenges.
 
-Read the [release notes](RELEASE-NOTES.md), [known issues](KNOWN-ISSUES.md), [upgrade and rollback guide](UPGRADE-AND-ROLLBACK.md) and [LGPL source and relinking guide](LGPL-SOURCES-AND-RELINKING.md). [Download v0.0.2](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2). The previous v0.0.1 remains available for rollback.
+Read the [release notes](RELEASE-NOTES.md), [known issues](../guides/KNOWN-ISSUES.md), [upgrade and rollback guide](../guides/UPGRADE-AND-ROLLBACK.md) and [LGPL source and relinking guide](../../LGPL-SOURCES-AND-RELINKING.md). [Download v0.0.2](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2). The previous v0.0.1 remains available for rollback.
 
 ## Development update — December 14, 2026 (evening)
 
@@ -53,7 +53,7 @@ p546 completed a 53-segment physical OLED benchmark without failed save loads. O
 
 Five-language support (English, German, French, Spanish and Italian) is in development alongside an expanded Achievement Journal: 660 definitions, 481 with implemented triggers, many still awaiting individual validation. Optional native Vita trophies remain experimental.
 
-**[Read the new development log — what changed, why it matters and what still needs testing](docs/devlogs/2026-12-14-step286-engine-progress.md).** At the time of this historical update, p555–p569 improvements had not yet been performance-validated on physical Vita and v0.0.1 was the public release.
+**[Read the new development log — what changed, why it matters and what still needs testing](../devlogs/2026-12-14-step286-engine-progress.md).** At the time of this historical update, p555–p569 improvements had not yet been performance-validated on physical Vita and v0.0.1 was the public release.
 
 ## Earlier development update — December 14, 2026
 
@@ -61,7 +61,7 @@ Five-language support (English, German, French, Spanish and Italian) is in devel
 
 Today's experimental p530 and public p513 hardware tests completed 107/107 benchmark segments across three sessions, with no failed save loads reported. Selected p530 A/B tests show up to 39.6% higher FPS with the combined STEP286 optimizations enabled (Rindir's Staffs, 50% internal render scale). This is not a whole-game improvement or a gain from GXM alone. The separate p513-to-p530 ceiling comparison also shows promising scene-specific gains; Glenroy is excluded from speedup claims because its workloads differ substantially.
 
-**[Read the physical hardware benchmark report](BENCHMARK_RESULTS.md)** for FPS, frame times, settings, limitations and the next optimization priorities. p530 was a private experimental build; v0.0.1 was the public release at the time.
+**[Read the physical hardware benchmark report](../technical/BENCHMARK_RESULTS.md)** for FPS, frame times, settings, limitations and the next optimization priorities. p530 was a private experimental build; v0.0.1 was the public release at the time.
 
 ## Previous public release — December 13, 2026
 
@@ -81,9 +81,9 @@ Optional shader preparation completed all 114 programs on real hardware; after r
 
 **OLED validation — December 13, 2026:** I also performed a clean installation on my physical PS Vita OLED using the Windows preparation tool, my original Steam GOTY Deluxe files and the released p513 VPK. Installation and gameplay worked successfully, as on the Slim. The complete tutorial milestone above refers to the Slim session; no separate OLED performance benchmark or full tutorial completion is claimed.
 
-**Recommended first-launch procedure (tested on both Slim and OLED):** Press Square in the main menu, wait for shader preparation to finish, fully close and relaunch the game, then select New Game or Continue. Both New Game and loading existing saves worked after restarting. Playing immediately after shader preparation without restarting has not been separately tested. See the [installation guide](INSTALLATION.md).
+**Recommended first-launch procedure (tested on both Slim and OLED):** Press Square in the main menu, wait for shader preparation to finish, fully close and relaunch the game, then select New Game or Continue. Both New Game and loading existing saves worked after restarting. Playing immediately after shader preparation without restarting has not been separately tested. See the [installation guide](../../INSTALLATION.md).
 
-- [Installation and compatibility guide](INSTALLATION.md)
+- [Installation and compatibility guide](../../INSTALLATION.md)
 - [Latest video](https://youtu.be/78SwY0XnNrE)
 
 Expect inconsistent FPS, slow loading, occasional missing dialogue audio, graphical defects and possible crashes or save issues. The entire game and DLC questlines have not been validated. Save often, in multiple slots.
@@ -122,32 +122,32 @@ Original photographs from the developer, showing the p513 milestone on physical 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/v0.0.1/vita%20menu%20screen%20with%20cover.png" width="100%" alt="Oblivion on physical PS Vita"><br><em>Oblivion on physical PS Vita</em></td>
-    <td width="50%"><img src="docs/images/v0.0.1/my%202%20ps%20vita.png" width="100%" alt="Both PS Vita consoles"><br><em>Both PS Vita consoles</em></td>
+    <td width="50%"><img src="../images/v0.0.1/vita%20menu%20screen%20with%20cover.png" width="100%" alt="Oblivion on physical PS Vita"><br><em>Oblivion on physical PS Vita</em></td>
+    <td width="50%"><img src="../images/v0.0.1/my%202%20ps%20vita.png" width="100%" alt="Both PS Vita consoles"><br><em>Both PS Vita consoles</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/v0.0.1/vita%20ultimate%20menu.png" width="100%" alt="Ultimate Vita Edition main menu"><br><em>Ultimate Vita Edition main menu</em></td>
-    <td width="50%"><img src="docs/images/v0.0.1/the%20screen%20livearea.png" width="100%" alt="LiveArea"><br><em>LiveArea</em></td>
+    <td width="50%"><img src="../images/v0.0.1/vita%20ultimate%20menu.png" width="100%" alt="Ultimate Vita Edition main menu"><br><em>Ultimate Vita Edition main menu</em></td>
+    <td width="50%"><img src="../images/v0.0.1/the%20screen%20livearea.png" width="100%" alt="LiveArea"><br><em>LiveArea</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/v0.0.1/live%20area%20bagground.png" width="100%" alt="LiveArea background"><br><em>LiveArea background</em></td>
-    <td width="50%"><img src="docs/images/v0.0.1/live%20area%20bagground%20-%20Copy.png" width="100%" alt="LiveArea — additional photograph"><br><em>LiveArea — additional photograph</em></td>
+    <td width="50%"><img src="../images/v0.0.1/live%20area%20bagground.png" width="100%" alt="LiveArea background"><br><em>LiveArea background</em></td>
+    <td width="50%"><img src="../images/v0.0.1/live%20area%20bagground%20-%20Copy.png" width="100%" alt="LiveArea — additional photograph"><br><em>LiveArea — additional photograph</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/v0.0.1/menu%20loading%20screen.png" width="100%" alt="Loading screen"><br><em>Loading screen</em></td>
-    <td width="50%"><img src="docs/images/v0.0.1/goblin%20fight.png" width="100%" alt="Goblin combat"><br><em>Goblin combat</em></td>
+    <td width="50%"><img src="../images/v0.0.1/menu%20loading%20screen.png" width="100%" alt="Loading screen"><br><em>Loading screen</em></td>
+    <td width="50%"><img src="../images/v0.0.1/goblin%20fight.png" width="100%" alt="Goblin combat"><br><em>Goblin combat</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/v0.0.1/goblin%20fight%20-%20Copy.png" width="100%" alt="Goblin combat — additional photograph"><br><em>Goblin combat — additional photograph</em></td>
-    <td width="50%"><img src="docs/images/v0.0.1/lockpick%20system.png" width="100%" alt="Lockpicking"><br><em>Lockpicking</em></td>
+    <td width="50%"><img src="../images/v0.0.1/goblin%20fight%20-%20Copy.png" width="100%" alt="Goblin combat — additional photograph"><br><em>Goblin combat — additional photograph</em></td>
+    <td width="50%"><img src="../images/v0.0.1/lockpick%20system.png" width="100%" alt="Lockpicking"><br><em>Lockpicking</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/v0.0.1/lockpick%20system%20-%20Copy.png" width="100%" alt="Lockpicking — additional photograph"><br><em>Lockpicking — additional photograph</em></td>
-    <td width="50%"><img src="docs/images/v0.0.1/orc%20inventory.png" width="100%" alt="Orc inventory"><br><em>Orc inventory</em></td>
+    <td width="50%"><img src="../images/v0.0.1/lockpick%20system%20-%20Copy.png" width="100%" alt="Lockpicking — additional photograph"><br><em>Lockpicking — additional photograph</em></td>
+    <td width="50%"><img src="../images/v0.0.1/orc%20inventory.png" width="100%" alt="Orc inventory"><br><em>Orc inventory</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/v0.0.1/entering%20cyrodill.png" width="100%" alt="Entering Cyrodiil"><br><em>Entering Cyrodiil</em></td>
-    <td width="50%"><img src="docs/images/v0.0.1/entering%20cyrodill%20brigde.png" width="100%" alt="Cyrodiil bridge"><br><em>Cyrodiil bridge</em></td>
+    <td width="50%"><img src="../images/v0.0.1/entering%20cyrodill.png" width="100%" alt="Entering Cyrodiil"><br><em>Entering Cyrodiil</em></td>
+    <td width="50%"><img src="../images/v0.0.1/entering%20cyrodill%20brigde.png" width="100%" alt="Cyrodiil bridge"><br><em>Cyrodiil bridge</em></td>
   </tr>
 </table>
 
@@ -337,7 +337,7 @@ I saw around 15–20 FPS in some interiors and up to 24 FPS outside. Heavy scrip
 
 Recorded directly from physical hardware, demonstrating an earlier build of the native ARMv7 port rather than emulation or remote play. Rendering defects, variable performance and Save/Load instability were unresolved in this historical milestone.
 
-[Read the accompanying hardware development log](docs/devlogs/2026-12-06-p141.md).
+[Read the accompanying hardware development log](../devlogs/2026-12-06-p141.md).
 
 ## About
 
@@ -407,82 +407,82 @@ Several implemented systems are still partial. Emulator results and physical har
 I finally got to walk around Cyrodiil on my own Vita! These are five real photos from that hardware test, not AI artwork or emulator captures. The fog and reduced rendering detail are part of the current experimental build. There's still a lot of work to do on performance, but getting outside and being able to explore, jump and fight enemies is a huge step forward for me.
 
 <div align="center">
-  <img src="docs/screenshots/IMG_0144.jpeg" width="850" alt="Cyrodiil shoreline running on a physical PS Vita OLED">
+  <img src="../screenshots/IMG_0144.jpeg" width="850" alt="Cyrodiil shoreline running on a physical PS Vita OLED">
   <p><em>Cyrodiil on my Vita — p205, December 8, 2026</em></p>
 </div>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/IMG_0145.jpeg" width="100%" alt="p205 outdoor gameplay photograph"><br><em>Exploring the shoreline</em></td>
-    <td width="50%"><img src="docs/screenshots/IMG_0146.jpeg" width="100%" alt="p205 physical Vita outdoor gameplay photograph"><br><em>Outdoor gameplay</em></td>
+    <td width="50%"><img src="../screenshots/IMG_0145.jpeg" width="100%" alt="p205 outdoor gameplay photograph"><br><em>Exploring the shoreline</em></td>
+    <td width="50%"><img src="../screenshots/IMG_0146.jpeg" width="100%" alt="p205 physical Vita outdoor gameplay photograph"><br><em>Outdoor gameplay</em></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/IMG_0147.jpeg" width="100%" alt="p205 physical Vita vegetation and terrain"><br><em>Exploring Cyrodiil</em></td>
-    <td width="50%"><img src="docs/screenshots/IMG_0148.jpeg" width="100%" alt="p205 physical Vita outdoor rendering"><br><em>Exterior rendering test</em></td>
+    <td width="50%"><img src="../screenshots/IMG_0147.jpeg" width="100%" alt="p205 physical Vita vegetation and terrain"><br><em>Exploring Cyrodiil</em></td>
+    <td width="50%"><img src="../screenshots/IMG_0148.jpeg" width="100%" alt="p205 physical Vita outdoor rendering"><br><em>Exterior rendering test</em></td>
   </tr>
 </table>
 
-[Read the p205 development update](docs/devlogs/2026-12-08-p205.md).
+[Read the p205 development update](../devlogs/2026-12-08-p205.md).
 
 ### Physical PS Vita — p141 · December 6, 2026
 
 Photographs from the real PS Vita OLED hardware test, not Vita3K. These show experimental gameplay, including unresolved rendering defects. FPS overlays are scene-specific observations, not a whole-game benchmark.
 
 <div align="center">
-  <img src="docs/screenshots/physical-vita-05.jpg" width="850" alt="p141 physical PS Vita gameplay photograph 5">
+  <img src="../screenshots/physical-vita-05.jpg" width="850" alt="p141 physical PS Vita gameplay photograph 5">
   <p><em>Imperial Prison — p141 · physical hardware</em></p>
 </div>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/physical-vita-01.jpg" width="100%" alt="p141 physical PS Vita test photograph 1"><br><em>Hardware test · 01</em></td>
-    <td width="50%"><img src="docs/screenshots/physical-vita-02.jpg" width="100%" alt="p141 physical PS Vita test photograph 2"><br><em>Hardware test · 02</em></td>
+    <td width="50%"><img src="../screenshots/physical-vita-01.jpg" width="100%" alt="p141 physical PS Vita test photograph 1"><br><em>Hardware test · 01</em></td>
+    <td width="50%"><img src="../screenshots/physical-vita-02.jpg" width="100%" alt="p141 physical PS Vita test photograph 2"><br><em>Hardware test · 02</em></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/physical-vita-03.jpg" width="100%" alt="p141 physical PS Vita test photograph 3"><br><em>Hardware test · 03</em></td>
-    <td width="50%"><img src="docs/screenshots/physical-vita-04.jpg" width="100%" alt="p141 physical PS Vita test photograph 4"><br><em>Hardware test · 04</em></td>
+    <td width="50%"><img src="../screenshots/physical-vita-03.jpg" width="100%" alt="p141 physical PS Vita test photograph 3"><br><em>Hardware test · 03</em></td>
+    <td width="50%"><img src="../screenshots/physical-vita-04.jpg" width="100%" alt="p141 physical PS Vita test photograph 4"><br><em>Hardware test · 04</em></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/physical-vita-06.jpg" width="100%" alt="p141 physical PS Vita test photograph 6"><br><em>Hardware test · 06</em></td>
-    <td width="50%"><img src="docs/screenshots/physical-vita-07.jpg" width="100%" alt="p141 physical PS Vita test photograph 7"><br><em>Hardware test · 07</em></td>
+    <td width="50%"><img src="../screenshots/physical-vita-06.jpg" width="100%" alt="p141 physical PS Vita test photograph 6"><br><em>Hardware test · 06</em></td>
+    <td width="50%"><img src="../screenshots/physical-vita-07.jpg" width="100%" alt="p141 physical PS Vita test photograph 7"><br><em>Hardware test · 07</em></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/physical-vita-08.jpg" width="100%" alt="p141 physical PS Vita test photograph 8"><br><em>Hardware test · 08</em></td>
-    <td width="50%"><img src="docs/screenshots/physical-vita-09.jpg" width="100%" alt="p141 physical PS Vita test photograph 9"><br><em>Hardware test · 09</em></td>
+    <td width="50%"><img src="../screenshots/physical-vita-08.jpg" width="100%" alt="p141 physical PS Vita test photograph 8"><br><em>Hardware test · 08</em></td>
+    <td width="50%"><img src="../screenshots/physical-vita-09.jpg" width="100%" alt="p141 physical PS Vita test photograph 9"><br><em>Hardware test · 09</em></td>
   </tr>
 </table>
 
-[Read the full p141 hardware development log](docs/devlogs/2026-12-06-p141.md).
+[Read the full p141 hardware development log](../devlogs/2026-12-06-p141.md).
 
 ### Historical prototype — Vita3K
 
 Development captures from **Vita3K (PC emulator)**, collected December 5, 2026. Window titles are retained for transparency. Displayed emulator FPS must not be interpreted as physical Vita performance.
 
 <div align="center">
-  <img src="docs/screenshots/main-menu-v068.webp" width="850" alt="Oblivion main menu in v068 on Vita3K">
+  <img src="../screenshots/main-menu-v068.webp" width="850" alt="Oblivion main menu in v068 on Vita3K">
   <p><em>Main menu — v068 · Vita3K</em></p>
 </div>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/facegen-v068.webp" width="100%" alt="FaceGen slider stress test"><br><strong>FaceGen slider stress test</strong><br><em>v068 · Vita3K</em></td>
-    <td width="50%"><img src="docs/screenshots/prison-gate-v066.webp" width="100%" alt="Gate interaction and Redguard dialogue"><br><strong>Gate interaction and Redguard dialogue</strong><br><em>v066 · Vita3K</em></td>
+    <td width="50%"><img src="../screenshots/facegen-v068.webp" width="100%" alt="FaceGen slider stress test"><br><strong>FaceGen slider stress test</strong><br><em>v068 · Vita3K</em></td>
+    <td width="50%"><img src="../screenshots/prison-gate-v066.webp" width="100%" alt="Gate interaction and Redguard dialogue"><br><strong>Gate interaction and Redguard dialogue</strong><br><em>v066 · Vita3K</em></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/character-menu-v066.webp" width="100%" alt="Character attributes and menu tabs"><br><strong>Character attributes and menu tabs</strong><br><em>v066 · Vita3K</em></td>
-    <td width="50%"><img src="docs/screenshots/prison-dialogue-smoke-test.webp" width="100%" alt="Breton dialogue and HUD"><br><strong>Breton dialogue and HUD</strong><br><em>Smoke test · Vita3K</em></td>
+    <td width="50%"><img src="../screenshots/character-menu-v066.webp" width="100%" alt="Character attributes and menu tabs"><br><strong>Character attributes and menu tabs</strong><br><em>v066 · Vita3K</em></td>
+    <td width="50%"><img src="../screenshots/prison-dialogue-smoke-test.webp" width="100%" alt="Breton dialogue and HUD"><br><strong>Breton dialogue and HUD</strong><br><em>Smoke test · Vita3K</em></td>
   </tr>
 </table>
 
@@ -490,9 +490,9 @@ The exaggerated FaceGen preview demonstrates slider deformation at an extreme se
 
 ## Development log
 
-- **14 December 2026 — p546–p569 / STEP286 (evening):** [engine optimization, real gameplay profiling, loading, five-language development and achievements](docs/devlogs/2026-12-14-step286-engine-progress.md). Physical p546 measurements are distinguished from newer experimental changes.
+- **14 December 2026 — p546–p569 / STEP286 (evening):** [engine optimization, real gameplay profiling, loading, five-language development and achievements](../devlogs/2026-12-14-step286-engine-progress.md). Physical p546 measurements are distinguished from newer experimental changes.
 
-- **14 December 2026 — p530 / STEP286:** [physical OLED benchmark results](BENCHMARK_RESULTS.md), native GXM validated and preliminary performance comparisons with p513.
+- **14 December 2026 — p530 / STEP286:** [physical OLED benchmark results](../technical/BENCHMARK_RESULTS.md), native GXM validated and preliminary performance comparisons with p513.
 
 - **13 December 2026 — p513 / STEP285-R:** [38-minute video](https://youtu.be/78SwY0XnNrE), clean Slim tutorial completed, shader cache persistence demonstrated, public pre-alpha released and clean OLED installation successfully tested.
 
@@ -505,9 +505,9 @@ The exaggerated FaceGen preview demonstrates slider deformation at an extreme se
 
 - **8 December 2026 — p229:** hardware benchmark milestone (16/16 segments), asynchronous logging, packed shader cache and experimental lighting optimization. See the latest development update above.
 
-- [8 December 2026 — p205: Cyrodiil on physical PS Vita](docs/devlogs/2026-12-08-p205.md): outdoor gameplay breakthrough and performance roadmap.
+- [8 December 2026 — p205: Cyrodiil on physical PS Vita](../devlogs/2026-12-08-p205.md): outdoor gameplay breakthrough and performance roadmap.
 
-- [6 December 2026 — p141 physical hardware milestone](docs/devlogs/2026-12-06-p141.md): gameplay, detailed FPS observations, Save/Load crashes and rendering issues.
+- [6 December 2026 — p141 physical hardware milestone](../devlogs/2026-12-06-p141.md): gameplay, detailed FPS observations, Save/Load crashes and rendering issues.
 
 ## Technical direction
 
@@ -545,7 +545,7 @@ Following the planned unstable proof-of-concept preview, the first playable alph
 
 ## Downloads and installation
 
-The p589 unstable pre-alpha is publicly available from [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2). Read the [installation and compatibility guide](INSTALLATION.md) before installing. English Steam GOTY Deluxe was tested on both Vita models; French and Italian installations were tested on physical Vita, German and Spanish in Vita3K. Original game files are required. [Previous release v0.0.1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) remains available.
+The p589 unstable pre-alpha is publicly available from [GitHub Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2). Read the [installation and compatibility guide](../../INSTALLATION.md) before installing. English Steam GOTY Deluxe was tested on both Vita models; French and Italian installations were tested on physical Vita, German and Spanish in Vita3K. Original game files are required. [Previous release v0.0.1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) remains available.
 
 ### Community installation video
 
@@ -553,7 +553,7 @@ The p589 unstable pre-alpha is publicly available from [GitHub Releases](https:/
 
 **[Watch the community installation guide on YouTube](https://youtu.be/Qo_b254JDtw)**
 
-A huge thank you to [**ALEX IS A DEAD MAN** (@ALEX-IS-DEAD-MAN)](https://www.youtube.com/@ALEX-IS-DEAD-MAN) for taking the time to make such a detailed, professional installation guide for our PS Vita community! Full video credit goes to Alex, the creator of this independent community tutorial. Alex also mentions in his video that he originally reported the Windows preparation tool issue ([GitHub issue #1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1)), which helped us identify a missing-drive handling problem. Thank you for the early feedback as well! For current requirements and downloads, please refer to our [official installation guide](INSTALLATION.md) and GitHub releases.
+A huge thank you to [**ALEX IS A DEAD MAN** (@ALEX-IS-DEAD-MAN)](https://www.youtube.com/@ALEX-IS-DEAD-MAN) for taking the time to make such a detailed, professional installation guide for our PS Vita community! Full video credit goes to Alex, the creator of this independent community tutorial. Alex also mentions in his video that he originally reported the Windows preparation tool issue ([GitHub issue #1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1)), which helped us identify a missing-drive handling problem. Thank you for the early feedback as well! For current requirements and downloads, please refer to our [official installation guide](../../INSTALLATION.md) and GitHub releases.
 
 ## Credits
 
@@ -570,7 +570,7 @@ This Vita adaptation stands on the shoulders of existing community work. All cre
 - **[ALEX IS A DEAD MAN](https://www.youtube.com/@ALEX-IS-DEAD-MAN) ([Filebusiness](https://github.com/Filebusiness))** — early community tester, original [Windows Preparation Tool bug reporter](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1), confirmation of the V2 fix, and creator of the [community installation tutorial](https://youtu.be/Qo_b254JDtw).
 - **The PS Vita homebrew and Oblivion communities** — research, feedback, testing and bug reports.
 
-**[Full credits and acknowledgements](CREDITS.md)** · **[Third-party notices and preliminary licensing review](THIRD_PARTY_NOTICES.md)**
+**[Full credits and acknowledgements](CREDITS.md)** · **[Third-party notices and preliminary licensing review](../../THIRD_PARTY_NOTICES.md)**
 
 Thank you to everyone whose work made this experiment possible. If an attribution is missing or inaccurate, please let me know through GitHub Issues. ❤️🐇
 

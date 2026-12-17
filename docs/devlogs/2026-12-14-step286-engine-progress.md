@@ -4,7 +4,7 @@
 
 *Development snapshot: December 14, 2026, evening. Public release: v0.0.1 (p513). Latest physical test: p546, PS Vita OLED. Latest internal development build reported: p569. The newer changes described below are not a public release.*
 
-[Back to README](../../README.md) · [Earlier physical hardware benchmarks (p530)](../../BENCHMARK_RESULTS.md) · [Public releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases)
+[Back to README](../../README.md) · [Earlier physical hardware benchmarks (p530)](../technical/BENCHMARK_RESULTS.md) · [Public releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases)
 
 Thank you to everyone who has tried the pre-alpha, shared feedback or followed the project. Getting Oblivion running on a Vita was the first milestone. Making it enjoyable to actually play is the next one.
 

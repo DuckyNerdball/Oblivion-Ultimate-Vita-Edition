@@ -73,7 +73,7 @@ ux0:data/oblivion/
 5. Check that the shader compiler exists at the path above. If missing, use an appropriate extraction utility on your own console.
 6. Install `Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk` in VitaShell and launch the new application bubble. Verify build p589 in the main menu (version 05.89 in the LiveArea information screen).
 
-Updating from v0.0.1? You do not need to run the Windows tool again: install the new VPK over the old one. Read [UPGRADE-AND-ROLLBACK.md](UPGRADE-AND-ROLLBACK.md) first.
+Updating from v0.0.1? You do not need to run the Windows tool again: install the new VPK over the old one. Read [UPGRADE-AND-ROLLBACK.md](docs/guides/UPGRADE-AND-ROLLBACK.md) first.
 
 ### Installing Oblivion in your preferred language
 

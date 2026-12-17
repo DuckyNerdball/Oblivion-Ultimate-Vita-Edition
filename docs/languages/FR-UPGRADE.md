@@ -2,7 +2,7 @@
 
 [Accueil](FR.md) · [Installation](FR-INSTALLATION.md) · [FAQ](FR-FAQ.md) · [Problèmes connus](FR-KNOWN-ISSUES.md) · [Mise à jour / retour arrière](FR-UPGRADE.md) · [Notes de version et téléchargements](FR-RELEASE.md) · [Technique et performances](FR-TECHNICAL.md) · [Crédits et historique](FR-CREDITS.md)
 
-[English](../../UPGRADE-AND-ROLLBACK.md) · [Deutsch](DE-UPGRADE.md) · [Français](FR-UPGRADE.md) · [Italiano](IT-UPGRADE.md) · [Español](ES-UPGRADE.md)
+[English](../guides/UPGRADE-AND-ROLLBACK.md) · [Deutsch](DE-UPGRADE.md) · [Français](FR-UPGRADE.md) · [Italiano](IT-UPGRADE.md) · [Español](ES-UPGRADE.md)
 
 Documentation v0.0.2 (p589). L’interface GitHub, les vidéos externes et les rapports historiques originaux peuvent rester en anglais.
 

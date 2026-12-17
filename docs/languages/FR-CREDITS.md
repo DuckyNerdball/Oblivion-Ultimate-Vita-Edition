@@ -2,7 +2,7 @@
 
 [Accueil](FR.md) · [Installation](FR-INSTALLATION.md) · [FAQ](FR-FAQ.md) · [Problèmes connus](FR-KNOWN-ISSUES.md) · [Mise à jour / retour arrière](FR-UPGRADE.md) · [Notes de version et téléchargements](FR-RELEASE.md) · [Technique et performances](FR-TECHNICAL.md) · [Crédits et historique](FR-CREDITS.md)
 
-[English](../../CREDITS.md) · [Deutsch](DE-CREDITS.md) · [Français](FR-CREDITS.md) · [Italiano](IT-CREDITS.md) · [Español](ES-CREDITS.md)
+[English](../project/CREDITS.md) · [Deutsch](DE-CREDITS.md) · [Français](FR-CREDITS.md) · [Italiano](IT-CREDITS.md) · [Español](ES-CREDITS.md)
 
 Bethesda Game Studios a créé le jeu original. SurDno/TES4Decomp et ses contributeurs ont reconstruit le moteur ; new-coke/Viblivion constitue une base essentielle. VitaSDK, Rinnegatamante/vitaGL et Vita3K permettent le développement et les tests. Jolt Physics appartient au prototype antérieur. Oblivion Android, NVForever et OpenSK-Vita sont des références techniques du développement publié. Patrick Rasmussen assure l’adaptation Vita, l’intégration, les tests physiques et les versions. Claude/Claude Code et ChatGPT/Codex assistent le développement. ALEX IS A DEAD MAN (Filebusiness) a signalé le problème de l’outil et créé le tutoriel. Merci à tous les contributeurs et à la communauté. La liste intégrale des noms reste inchangée.
 
@@ -17,6 +17,6 @@ Bethesda Game Studios a créé le jeu original. SurDno/TES4Decomp et ses contrib
 
 *Photos originales, p513*
 
-[Crédits complets en anglais (facultatif)](../../CREDITS.md) · [Archives originales anglaises (facultatif)](../../DEVELOPMENT-HISTORY.md) · [Technique et performances](FR-TECHNICAL.md)
+[Crédits complets en anglais (facultatif)](../project/CREDITS.md) · [Archives originales anglaises (facultatif)](../project/DEVELOPMENT-HISTORY.md) · [Technique et performances](FR-TECHNICAL.md)
 
 [Accueil](FR.md)

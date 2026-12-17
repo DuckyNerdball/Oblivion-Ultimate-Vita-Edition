@@ -2,7 +2,7 @@
 
 *Development update — internal builds up to p754; physical hardware results from p747. The public release remains v0.0.2 (p589). This is not a new release.*
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-15-step288-character-architecture.md) · [Technical glossary](../../TECHNICAL-GLOSSARY.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-15-step288-character-architecture.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
 
 ## The short version — for everyone
 
@@ -60,4 +60,4 @@ My long-term goal is still to finish the port and achieve at least a stable 30 F
 
 Thank you for the feedback, testing and encouragement. The aim is not just to make Oblivion boot on Vita, but to make it genuinely enjoyable to play. ❤️🐇
 
-*Technical basis: internal p726–p754 development reports; physical p747 OLED sessions 7–9 and manual gameplay logs on December 16, 2026. Vita3K results establish functionality only, not hardware performance. See [credits](../../CREDITS.md). No new VPK or game assets are included in this update.*
+*Technical basis: internal p726–p754 development reports; physical p747 OLED sessions 7–9 and manual gameplay logs on December 16, 2026. Vita3K results establish functionality only, not hardware performance. See [credits](../project/CREDITS.md). No new VPK or game assets are included in this update.*

@@ -2,7 +2,7 @@
 
 [Inicio](ES.md) · [Instalación](ES-INSTALLATION.md) · [FAQ](ES-FAQ.md) · [Problemas conocidos](ES-KNOWN-ISSUES.md) · [Actualización / reversión](ES-UPGRADE.md) · [Notas de versión y descargas](ES-RELEASE.md) · [Técnica y rendimiento](ES-TECHNICAL.md) · [Créditos e historial](ES-CREDITS.md)
 
-[English](../../KNOWN-ISSUES.md) · [Deutsch](DE-KNOWN-ISSUES.md) · [Français](FR-KNOWN-ISSUES.md) · [Italiano](IT-KNOWN-ISSUES.md) · [Español](ES-KNOWN-ISSUES.md)
+[English](../guides/KNOWN-ISSUES.md) · [Deutsch](DE-KNOWN-ISSUES.md) · [Français](FR-KNOWN-ISSUES.md) · [Italiano](IT-KNOWN-ISSUES.md) · [Español](ES-KNOWN-ISSUES.md)
 
 Documentación v0.0.2 (p589). La interfaz de GitHub, los vídeos externos y los informes históricos originales pueden seguir en inglés.
 

@@ -2,7 +2,7 @@
 
 [Home](IT.md) · [Installazione](IT-INSTALLATION.md) · [FAQ](IT-FAQ.md) · [Problemi noti](IT-KNOWN-ISSUES.md) · [Aggiornamento / rollback](IT-UPGRADE.md) · [Note di versione e download](IT-RELEASE.md) · [Tecnica e prestazioni](IT-TECHNICAL.md) · [Crediti e storia](IT-CREDITS.md)
 
-[English](../../RELEASE-NOTES.md) · [Deutsch](DE-RELEASE.md) · [Français](FR-RELEASE.md) · [Italiano](IT-RELEASE.md) · [Español](ES-RELEASE.md)
+[English](../project/RELEASE-NOTES.md) · [Deutsch](DE-RELEASE.md) · [Français](FR-RELEASE.md) · [Italiano](IT-RELEASE.md) · [Español](ES-RELEASE.md)
 
 **v0.0.2 / p589 · 15.12.2026**
 
@@ -13,7 +13,7 @@ v0.0.2 è una pre-alpha instabile (p589). GXM nativo, unione adattiva dei rifles
 
 [Installazione](IT-INSTALLATION.md) · [Aggiornamento / rollback](IT-UPGRADE.md) · [Problemi noti](IT-KNOWN-ISSUES.md) · [Tecnica e prestazioni](IT-TECHNICAL.md)
 
-[Pagina GitHub release (inglese)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2) · [Rapporto originale inglese (facoltativo): RELEASE-NOTES.md](../../RELEASE-NOTES.md)
+[Pagina GitHub release (inglese)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2) · [Rapporto originale inglese (facoltativo): RELEASE-NOTES.md](../project/RELEASE-NOTES.md)
 
 `SHA256: 2cbfcbcd0408124884c62bece4c354ba5d2f77531e5b99aa09b6bbdffcd88ba8`
 

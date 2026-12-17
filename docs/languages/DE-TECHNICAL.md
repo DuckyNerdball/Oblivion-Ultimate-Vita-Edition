@@ -2,7 +2,7 @@
 
 [Startseite](DE.md) · [Installation](DE-INSTALLATION.md) · [FAQ](DE-FAQ.md) · [Bekannte Probleme](DE-KNOWN-ISSUES.md) · [Update / Rollback](DE-UPGRADE.md) · [Versionshinweise & Downloads](DE-RELEASE.md) · [Technik & Leistung](DE-TECHNICAL.md) · [Credits & Historie](DE-CREDITS.md)
 
-[English](../../TECHNICAL-GLOSSARY.md) · [Deutsch](DE-TECHNICAL.md) · [Français](FR-TECHNICAL.md) · [Italiano](IT-TECHNICAL.md) · [Español](ES-TECHNICAL.md)
+[English](../technical/TECHNICAL-GLOSSARY.md) · [Deutsch](DE-TECHNICAL.md) · [Français](FR-TECHNICAL.md) · [Italiano](IT-TECHNICAL.md) · [Español](ES-TECHNICAL.md)
 
 **Für Spieler:** Wir möchten weniger Ruckler, kürzere Ladezeiten und stabilere Kämpfe und Reisen, ohne das ursprüngliche Spiel zu verändern. Dazu verteilen wir die Arbeit effizienter zwischen CPU und GPU, vermeiden doppelte Grafikarbeit und bereiten Ressourcen vor. Das bedeutet nicht, dass die gesamte Welt schon mit 30 FPS läuft.
 
@@ -50,6 +50,6 @@ Die p530-A/B-Gewinne sind kombiniert, nicht nur GXM. Rindir bei 50%: 46,1 → 33
 
 Zuerst stabile 30 FPS, danach höhere Bildraten, wo die Hardware es zulässt. Prioritäten: korrekte Grafik, NPC-/Animationskosten, redundante Draws, Sichtbarkeit, Speicher und Streaming, Save/Load, Quests, DLCs und Audio. Kontrollierte stationäre und dynamische Tests ergänzen sich. Neue Experimente brauchen physische Validierung; keine Garantie oder Termine.
 
-[Englischer Originalbericht (optional): BENCHMARK_RESULTS.md](../../BENCHMARK_RESULTS.md) · [Englischer Originalbericht (optional): TECHNICAL-GLOSSARY.md](../../TECHNICAL-GLOSSARY.md) · [Versionshinweise & Downloads](DE-RELEASE.md)
+[Englischer Originalbericht (optional): BENCHMARK_RESULTS.md](../technical/BENCHMARK_RESULTS.md) · [Englischer Originalbericht (optional): TECHNICAL-GLOSSARY.md](../technical/TECHNICAL-GLOSSARY.md) · [Versionshinweise & Downloads](DE-RELEASE.md)
 
 [Startseite](DE.md)

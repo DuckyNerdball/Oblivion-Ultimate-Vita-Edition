@@ -14,7 +14,7 @@ The public pre-alpha p513 adapts upstream engine work. The complete local build 
 | [vitaGL](https://github.com/Rinnegatamante/vitaGL) | Vita rendering library |
 | [Jolt Physics](https://github.com/jrouwe/JoltPhysics) | Earlier prototype; verify whether any component is present in the distributed build |
 
-Other projects in [CREDITS.md](CREDITS.md) may be development tools or technical references rather than bundled dependencies. The final inventory must distinguish those roles.
+Other projects in [CREDITS.md](docs/project/CREDITS.md) may be development tools or technical references rather than bundled dependencies. The final inventory must distinguish those roles.
 
 ## Outstanding review
 

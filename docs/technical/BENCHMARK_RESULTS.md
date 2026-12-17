@@ -1,6 +1,6 @@
 # Physical PS Vita benchmark results
 
-**Language / Sprache / Langue / Lingua / Idioma:** [English](BENCHMARK_RESULTS.md) · [Deutsch](docs/languages/DE-TECHNICAL.md) · [Français](docs/languages/FR-TECHNICAL.md) · [Italiano](docs/languages/IT-TECHNICAL.md) · [Español](docs/languages/ES-TECHNICAL.md)
+**Language / Sprache / Langue / Lingua / Idioma:** [English](BENCHMARK_RESULTS.md) · [Deutsch](../languages/DE-TECHNICAL.md) · [Français](../languages/FR-TECHNICAL.md) · [Italiano](../languages/IT-TECHNICAL.md) · [Español](../languages/ES-TECHNICAL.md)
 
 ## December 14, 2026 — STEP286: native GXM hardware milestone
 
@@ -123,4 +123,4 @@ Development priorities include draw preparation, redundant state elimination, po
 
 Compiled from the developer's three hardware-session summaries and accompanying logs dated December 14, 2026. Raw diagnostic logs and original game assets are not published here. The report is preliminary and not independently replicated. No emulator FPS is included. Later development builds are not represented in these measurements.
 
-The project is an unofficial hobby experiment, built on existing community work; see [credits](CREDITS.md) and [third-party notices](THIRD_PARTY_NOTICES.md). No new VPK, release date or commitment to future updates is announced by this report.
+The project is an unofficial hobby experiment, built on existing community work; see [credits](../project/CREDITS.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md). No new VPK, release date or commitment to future updates is announced by this report.

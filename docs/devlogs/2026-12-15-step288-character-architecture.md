@@ -6,7 +6,7 @@
 
 [English](2026-12-15-step288-character-architecture.md) · [Deutsch](2026-12-15-step288-character-architecture-de.md) · [Français](2026-12-15-step288-character-architecture-fr.md) · [Italiano](2026-12-15-step288-character-architecture-it.md) · [Español](2026-12-15-step288-character-architecture-es.md)
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-14-step286-engine-progress.md) · [Public release notes](../../RELEASE-NOTES.md) · [Technical glossary](../../TECHNICAL-GLOSSARY.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-14-step286-engine-progress.md) · [Public release notes](../project/RELEASE-NOTES.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
 
 Today v0.0.2 went public with Preparation Tool V3, five-language support and previously tested engine improvements. Thank you to everyone following the project, trying the pre-alpha and reporting problems. I am still working on this alongside nursing school. Tonight, an accidental trip to prison became one of our most useful performance investigations. 🐇
 
