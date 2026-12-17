@@ -6,6 +6,8 @@
 
 ![Imperial City Market District, internal build p805](../images/2026-12-17-step288/01-market-gate-p805.png)
 
+> **Captured on a physical PS Vita OLED — NOT ON AN EMULATOR.** All screenshots in this devlog are original 960×544 PNG captures taken directly on the physical console, not photographs of the display or PC/emulator screenshots. This is why the images look so sharp and clean.
+
 ## The short version — for everyone
 
 Today was about one question: why does the game slowly use more and more memory during long sessions?
