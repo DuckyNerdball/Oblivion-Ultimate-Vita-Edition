@@ -16,6 +16,12 @@
 
 **v0.0.2 — Unstable Pre-Alpha (p589) · December 15, 2026**
 
+**📢 Latest Development Update — December 17, 2026**
+
+[**Click here to see the latest development progress**](docs/devlogs/2026-12-17-step288-memory-and-hardware-testing.md)
+
+*Internal builds up to p805 · Not a new release.*
+
 [English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
 
 [Installation](#downloads-and-installation) · [Gameplay](#gameplay-demonstration) · [Features](#development-status) · [Performance](#performance-on-real-hardware) · [FAQ](FAQ.md) · [Roadmap](#roadmap) · [Devlog](#development-log) · [Credits](#credits)
