@@ -16,11 +16,11 @@
 
 **v0.0.2 — Unstable Pre-Alpha (p589) · December 15, 2026**
 
-**📢 Latest Development Update — December 17, 2026**
+**📢 Latest Development Update — December 18, 2026**
 
-[**Click here to see the latest development progress**](docs/devlogs/2026-12-17-step288-memory-and-hardware-testing.md)
+[**Click here to see the latest development progress**](docs/devlogs/2026-12-18-hardware-testing-and-release-candidate.md)
 
-*Internal builds up to p805 · Not a new release.*
+*Internal RC3 hardware testing · Not a new release.*
 
 [English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
 
@@ -223,6 +223,7 @@ Please include your Vita model, port version, original PC edition and language, 
 
 ## Development log
 
+- **December 18 — RC3 hardware testing:** [Crash fixes, real OLED screenshots and the road to v0.0.3](docs/devlogs/2026-12-18-hardware-testing-and-release-candidate.md). Internal development, not a new release.
 - **December 17 — STEP288 (p779–p805):** [Tracking down a memory leak on real hardware](docs/devlogs/2026-12-17-step288-memory-and-hardware-testing.md). Internal development, not a new release.
 - **December 16 — STEP288 (p747–p754):** [OLED hardware results, analog controls, adaptive rendering and stability work](docs/devlogs/2026-12-16-step288-hardware-progress.md). Internal development, not a new release.
 - **December 15 — STEP288 (p610–p620):** [Physical Slim tests, the prison performance finding and native character architecture initiative](docs/devlogs/2026-12-15-step288-character-architecture.md). Internal development, not a new release.
