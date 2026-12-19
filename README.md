@@ -16,11 +16,11 @@
 
 **v0.0.2 — Unstable Pre-Alpha (p589) · December 15, 2026**
 
-**📢 Latest Development Update — December 18, 2026**
+**📢 Latest Development Update — December 19, 2026**
 
-[**Click here to see the latest development progress**](docs/devlogs/2026-12-18-hardware-testing-and-release-candidate.md)
+[**Click here to see the latest development progress**](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md)
 
-*Internal RC3 hardware testing · Not a new release.*
+*Real OLED HW-25 performance measurements · RC5 hardware validation pending · Not a new release.*
 
 [English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
 
@@ -132,6 +132,8 @@ The goal is smoother gameplay, not just higher benchmark scores. Some scenes rea
 
 Selected p530 physical A/B tests showed up to 39.6% higher FPS with combined optimizations in Rindir's Staffs at 50% internal render scale. The p589 release reports 2.6–6.0 ms frame-time savings from adaptive merged highlights in selected diagnostic scenes at 50% scale. These are scene-specific, not whole-game or native-resolution speedups. Hardware tests use elevated clocks (ARM 444 MHz / GPU 222 MHz).
 
+On December 19, HW-25 testing on a physical OLED measured 7.7–9.0 ms savings from reduced invisible-character updates in the Imperial City Market and 8.3 ms from folded lighting highlights in the four-guard scene. These experimental results are scene-specific; the switches are planned for v0.0.4 after further validation, not included in the public v0.0.2 release. [See the measured results and comparisons](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md).
+
 [Read the complete benchmark report, test settings and limitations](docs/technical/BENCHMARK_RESULTS.md).
 
 <details>
@@ -223,6 +225,7 @@ Please include your Vita model, port version, original PC edition and language, 
 
 ## Development log
 
+- **December 19 — HW-25 (p966) and RC5 (p983):** [Measured frame-time savings on real OLED hardware, comparison screenshots and the road to v0.0.3](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md). Internal development, not a new release.
 - **December 18 — RC3 hardware testing:** [Crash fixes, real OLED screenshots and the road to v0.0.3](docs/devlogs/2026-12-18-hardware-testing-and-release-candidate.md). Internal development, not a new release.
 - **December 17 — STEP288 (p779–p805):** [Tracking down a memory leak on real hardware](docs/devlogs/2026-12-17-step288-memory-and-hardware-testing.md). Internal development, not a new release.
 - **December 16 — STEP288 (p747–p754):** [OLED hardware results, analog controls, adaptive rendering and stability work](docs/devlogs/2026-12-16-step288-hardware-progress.md). Internal development, not a new release.
