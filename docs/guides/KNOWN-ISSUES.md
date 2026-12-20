@@ -1,18 +1,20 @@
-# Known issues, v0.0.2 Pre-Alpha
+# Known issues, v0.0.3 Pre-Alpha
 
 **Language / Sprache / Langue / Lingua / Idioma:** [English](KNOWN-ISSUES.md) · [Deutsch](../languages/DE-KNOWN-ISSUES.md) · [Français](../languages/FR-KNOWN-ISSUES.md) · [Italiano](../languages/IT-KNOWN-ISSUES.md) · [Español](../languages/ES-KNOWN-ISSUES.md)
 
+
 | Issue | Detail |
 |---|---|
-| Freeze in a scripted guard fight on the Slim | In the automated test tour on a PS Vita Slim the game stopped drawing right after a theft in the Imperial City Market, during the guard-wait segment (main thread busy; cause unresolved). Not seen on the OLED with the same script, and not when the same theft, arrest, resisting and fight against three guards were played by hand on the Slim. Cause not found. If the picture stops, close the game, load your last save and send `port.log` and `stall.log` |
-| Italian: "Prepare shaders" needed one retry | In the Italian installation tested on a real Vita, shader preparation completed after one retry. Press Square in the main menu again: shaders already prepared are kept and it continues where it stopped. Please report it if it does not reach 114 |
-| Low frame rate in crowded places | Glenroy dungeon scene (about 1,000 draws): 54-64 ms per frame at 50 % resolution on the Vita. Market with many people walking: 45-54 ms. A fight with guards in a shop: about 50 ms. Fights with several people drop hard |
-| Long loading | Loading a save takes 15-45 s; the game reads the same 20 MB of Oblivion.esm each time. Work on it continues |
-| Crashes | They will happen. Save often, in several slots |
-| People or objects look plain at first | Their shader is still being compiled. "Prepare shaders" (Square, main menu) does part of it in advance |
-| Memory on long trips | Many loading doors in a row can still end in a crash. Restart the game now and then |
-| Update from v0.0.1 | Keeping saves was checked on a real Vita. Keeping achievement progress, changed settings and compiled shaders was checked only in the emulator. Copy `My Games/Oblivion` and `achievements` to your PC before updating |
-| Movies | The original `.bik` movies are not played |
+| Low frame rate with many people and in fights | The main open problem. OLED free play: median 19 FPS, slowest tenth 9 FPS; a large fight in the Imperial City Market dropped to 1-2 FPS. On the Slim the frame rate drops whenever many characters are near. Work on character drawing and updates continues in v0.0.4 |
+| Long loading screens | Fast travel into busy places can take 35-55 seconds. Loading a save reads the same large plugin data each time. Work on it continues |
+| White speckles on some rug edges | Seen on the OLED and the Slim. Cosmetic; the cause is being investigated |
+| Very low frame rate in the character creation | While turning or editing the face, until the character is named. Normal again afterwards (about 30 FPS in the prison cell). It has always been like this; work on it is planned for v0.0.4 |
+| New Game skips the intro movies | No movie is played in this version (converted movies could crash a New Game with an older build). Movies may return later |
+| Left stick angle on the Slim | Holding the left stick straight forward no longer walks diagonally (checked on OLED and Slim; on the Slim the push sits near the snap edge, so the angle gets fine-tuned in v0.0.4). |
+| Long sessions | In a 56-minute OLED session, video memory became fragmented after about 30 minutes: some large textures kept a smaller copy for a while. Nothing looked wrong and the game did not crash. Restarting the game now and then still helps |
+| Crashes | They can still happen. Save often, in several slots, and send `ux0:data/oblivion/logs/` with a report |
+| People or objects look plain at first | Their shader is still being compiled. "Prepare shaders" (Square, main menu) does most of it in advance (132 programs; 2 always use a simplified version) |
+| Update from v0.0.2 | Settings, achievement progress and the shader cache are kept (checked in the emulator). Copy `My Games/Oblivion` and `achievements` to your PC before updating |
 | Mods | Not supported or tested. Plugins that need OBSE `.dll` files cannot work |
-| Other languages and editions | English, French and Italian were tested successfully on a real Vita. German and Spanish were tested in the emulator only. GOG and retail editions are not tested |
+| Other languages and editions | English, French and Italian were tested on a real Vita with v0.0.2; German and Spanish in the emulator only. Steam Game of the Year with the Deluxe add-ons is verified; GOG is reported to work by players, not verified |
 | PS TV | Not tested |

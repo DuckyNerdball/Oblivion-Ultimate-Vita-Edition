@@ -10,17 +10,17 @@
 ![Platform](https://img.shields.io/badge/Platform-PS_Vita-244b80?style=flat-square)
 ![Architecture](https://img.shields.io/badge/Architecture-ARMv7-7d633d?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Pre--Alpha-b58b49?style=flat-square)
-[![Public release](https://img.shields.io/badge/Public_release-v0.0.2-244b80?style=flat-square)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
+[![Public release](https://img.shields.io/badge/Public_release-v0.0.3-244b80?style=flat-square)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.3)
 
-[![Download v0.0.2](https://img.shields.io/badge/DOWNLOAD-v0.0.2-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
+[![Download v0.0.3](https://img.shields.io/badge/DOWNLOAD-v0.0.3-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.3)
 
-**v0.0.2 — Unstable Pre-Alpha (p589) · December 15, 2026**
+**v0.0.3 — Unstable Pre-Alpha (p983) · December 20, 2026**
 
-**📢 Latest Development Update — December 19, 2026**
+**📢 Latest Development Update — December 20, 2026**
 
-[**Click here to see the latest development progress**](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md)
+[**Click here to see the v0.0.3 release devlog and 15 real hardware screenshots**](docs/devlogs/2026-12-20-v0.0.3-stability-release.md)
 
-*Real OLED HW-25 performance measurements · RC5 hardware validation pending · Not a new release.*
+*Stability update · Final p983 tested on real hardware · v0.0.4 performance work planned.*
 
 [English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
 
@@ -43,21 +43,23 @@ The current pre-alpha is unstable and can suffer from low frame rates, crashes, 
 
 I am studying nursing alongside this project, so development time will vary. The disclaimer about support and updates is there because I want to be honest about what I can realistically commit to, not because I lack the ambition to finish the project. I cannot guarantee a completion date, regular releases, ongoing support, or that the performance target will ultimately be achievable. I intend to keep working towards it as time and technical feasibility allow.
 
-## Latest public release — December 15, 2026
+## Latest public release — December 20, 2026
 
-**v0.0.2 (p589)** brings improvements to graphics, memory and loading, plus a new Windows preparation tool and five-language support.
+**v0.0.3 (p983) — stability update.** This is still an experimental pre-alpha, not a measured FPS improvement.
 
 | What's new | What it means for players |
 | --- | --- |
-| Native GXM and adaptive merged lighting highlights | More direct use of Vita graphics hardware; fewer redundant rendering operations in selected scenes. |
-| Buffered plugin reads | More efficient reading of some game files during loading. |
-| Memory safeguards | Reduces some memory risks during gameplay; crashes can still occur. |
-| Windows Preparation Tool V3 | Easier installation and automatic detection of the original game's language. |
-| Achievement Journal | 660 definitions, 481 implemented triggers; individual validation ongoing. Native Vita trophies remain experimental and disabled by default. |
+| Long-session memory fixes | Character bodies and collision shapes no longer accumulate in the fixed paths. |
+| Kvatch / Oblivion gate | Fixed the observed GPU shutdown, allocation-related crash and near-zero FPS stall; memory pressure can still occur. |
+| Windows Preparation Tool 3.1 | Movies are disabled by default; old generated movies are removed from the prepared destination, not the original PC files. |
+| Visual and controls fixes | Jail wall noise, Kvatch blue faces, straight-forward analog movement and menu focus addressed. |
+| Shaders | 132 programs, including 2 simplified shaders. |
 
-English, French and Italian installations were tested on physical Vita; German and Spanish in Vita3K only. Italian shader preparation required one retry. English clean installs passed on OLED and Slim. Save upgrade and rollback were checked on hardware; settings and achievement migration were checked in the emulator only.
+**Physical hardware:** final p983 completed 56 minutes of demanding OLED free play and the automated Kvatch-to-tower route twice without crashing. The Slim completed approximately 60 minutes from a clean install on RC2; final p983 passed its start-up check. No whole-game stability or performance guarantee.
 
-[Full release notes](docs/project/RELEASE-NOTES.md) · [Known issues](docs/guides/KNOWN-ISSUES.md) · [Upgrade and rollback](docs/guides/UPGRADE-AND-ROLLBACK.md)
+English Steam GOTY Deluxe was the verified reference; GOG GOTY is community-reported and not independently verified. French and Italian installations were previously physically tested with p589; German and Spanish in Vita3K only.
+
+[Full release notes](docs/project/RELEASE-NOTES.md) · [Real hardware screenshots and devlog](docs/devlogs/2026-12-20-v0.0.3-stability-release.md) · [Known issues](docs/guides/KNOWN-ISSUES.md) · [Upgrade and rollback](docs/guides/UPGRADE-AND-ROLLBACK.md)
 
 ## Downloads and installation
 
@@ -65,21 +67,21 @@ English, French and Italian installations were tested on physical Vita; German a
 
 | File | Purpose |
 | --- | --- |
-| [Vita application (.VPK)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk) | Install the game application with VitaShell. |
-| [Windows Preparation Tool V3 (.ZIP)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Windows-Preparation-Tool-V3.zip) | Prepare your own original PC game files for Vita. |
+| [Vita application (.VPK)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Ultimate-Vita-Edition-v0.0.3.vpk) | Install the game application with VitaShell. |
+| [Windows Preparation Tool 3.1 (.ZIP)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Windows-Preparation-Tool-3.1.zip) | Prepare your own original PC game files for Vita. |
 
-All additional technical assets, checksums and source/relinking materials remain available on the [release page](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2).
+[Checksums](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/SHA256SUMS.txt) · [Technical assets](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.3) · [LGPL source and relinking status](LGPL-SOURCES-AND-RELINKING.md). The technical materials are not needed to install the game.
 
 1. Read the [complete installation and compatibility guide](INSTALLATION.md).
 2. Back up saves, settings and achievements; prepare your original game data and transfer it as instructed.
 3. Install the VPK and check the required shader compiler on your own console.
-4. For a fresh install, press Square in the main menu to prepare the 114 shader programs, wait for completion, close the game and relaunch. This restart is recommended, not established as mandatory.
+4. For a fresh install, press Square in the main menu to prepare the 132 shader programs (2 simplified), wait for completion, close the game and relaunch. This restart is recommended, not established as mandatory.
 
-Updating from v0.0.1? Read the [upgrade guide](docs/guides/UPGRADE-AND-ROLLBACK.md); normally you can install the new VPK over the old one without preparing the data again.
+Updating from v0.0.1 or v0.0.2? Back up first and read the [upgrade guide](docs/guides/UPGRADE-AND-ROLLBACK.md). Install over the old VPK; if you used Tool V3 with movies, rerun Tool 3.1 on the same prepared destination (or use the documented manual cleanup).
 
 ### Play in your preferred language
 
-The same VPK supports English, French, German, Italian and Spanish. Choose the language in Steam, let it download the original files, then use Preparation Tool V3. Do not mix language archives. See [language installation instructions](INSTALLATION.md#installing-oblivion-in-your-preferred-language). Voice availability depends on your original PC files.
+The same VPK supports English, French, German, Italian and Spanish. Choose the language in Steam, let it download the original files, then use Preparation Tool 3.1. Do not mix language archives. See [language installation instructions](INSTALLATION.md#installing-oblivion-in-your-preferred-language). Voice availability depends on your original PC files.
 
 ### Community installation video
 
@@ -98,7 +100,7 @@ A huge thank you to [**ALEX IS A DEAD MAN**](https://www.youtube.com/@ALEX-IS-DE
 <p><em>p513 · December 13, 2026 · historical hardware milestone</em></p>
 </div>
 
-Also watch [24 minutes of real open-world gameplay with commentary](https://www.youtube.com/watch?v=zq_s2DnM7wE) (p366, December 11). These videos show earlier builds, not guaranteed performance in v0.0.2.
+Also watch [24 minutes of real open-world gameplay with commentary](https://www.youtube.com/watch?v=zq_s2DnM7wE) (p366, December 11). These videos show earlier builds, not guaranteed performance in v0.0.3.
 
 ## Development status
 
@@ -118,10 +120,10 @@ Also watch [24 minutes of real open-world gameplay with commentary](https://www.
 | Feature | Current status |
 | --- | --- |
 | Original tutorial and sewer exit | Completed in a physical Slim test on p513. |
-| Open world, fast travel, combat and dialogue | Demonstrated; full gameplay and long-session stability not validated. |
+| Open world, fast travel, combat and dialogue | Final p983 passed one 56-minute OLED free-play session and two scripted Kvatch routes; full gameplay and long-session stability remain unverified. |
 | Ten official add-ons | Loading/activation demonstrated; full DLC questlines not validated. |
-| Saves | Upgrade/rollback checked for v0.0.2; save often in multiple slots. |
-| Languages | English, French, Italian physically tested; German and Spanish emulator-tested. |
+| Saves | Upgrade/rollback on physical hardware checked between v0.0.1 and v0.0.2; v0.0.2 → v0.0.3 checked in emulator only. Save often. |
+| Languages | English, French, Italian physically tested with earlier builds; German and Spanish emulator-tested. |
 | Achievements | Custom journal available; 481 of 660 definitions have implemented triggers, not all validated. |
 | Native system trophies | Experimental, off by default. |
 | Hardware | Physical OLED and Slim; PS TV untested. |
@@ -132,7 +134,7 @@ The goal is smoother gameplay, not just higher benchmark scores. Some scenes rea
 
 Selected p530 physical A/B tests showed up to 39.6% higher FPS with combined optimizations in Rindir's Staffs at 50% internal render scale. The p589 release reports 2.6–6.0 ms frame-time savings from adaptive merged highlights in selected diagnostic scenes at 50% scale. These are scene-specific, not whole-game or native-resolution speedups. Hardware tests use elevated clocks (ARM 444 MHz / GPU 222 MHz).
 
-On December 19, HW-25 testing on a physical OLED measured 7.7–9.0 ms savings from reduced invisible-character updates in the Imperial City Market and 8.3 ms from folded lighting highlights in the four-guard scene. These experimental results are scene-specific; the switches are planned for v0.0.4 after further validation, not included in the public v0.0.2 release. [See the measured results and comparisons](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md).
+On December 19, HW-25 testing on a physical OLED measured 7.7–9.0 ms savings from reduced invisible-character updates in the Imperial City Market and 8.3 ms from folded lighting highlights in the four-guard scene. These experimental results are scene-specific. p983 prepares the additional highlight-fold shaders; no equivalent v0.0.2-to-v0.0.3 performance benchmark was conducted. The invisible-character experiment requires normal gameplay validation for v0.0.4. [See the measured results and comparisons](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md).
 
 [Read the complete benchmark report, test settings and limitations](docs/technical/BENCHMARK_RESULTS.md).
 
@@ -148,6 +150,13 @@ On December 19, HW-25 testing on a physical OLED measured 7.7–9.0 ms savings f
 </details>
 
 ## Screenshots
+
+<div align="center">
+<img src="docs/images/v0.0.3/v0.0.3-PSVita-OLED-01-lucien-lachance.png" width="760" alt="Lucien Lachance on real PS Vita OLED running p983">
+<p><em>Real PS Vita OLED (PCH-1000), exact v0.0.3 build p983 — built-in screenshot, not an emulator.</em></p>
+</div>
+
+[See all 15 v0.0.3 OLED and Slim screenshots](docs/devlogs/2026-12-20-v0.0.3-stability-release.md).
 
 <div align="center">
 <img src="docs/images/v0.0.1/my%202%20ps%20vita.png" width="700" alt="The developer's two physical PS Vita consoles">
@@ -225,12 +234,13 @@ Please include your Vita model, port version, original PC edition and language, 
 
 ## Development log
 
+- **December 20 — v0.0.3 / p983:** [Stability release, hardware tests and 15 original OLED/Slim screenshots](docs/devlogs/2026-12-20-v0.0.3-stability-release.md). [Download](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.3).
 - **December 19 — HW-25 (p966) and RC5 (p983):** [Measured frame-time savings on real OLED hardware, comparison screenshots and the road to v0.0.3](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md). Internal development, not a new release.
 - **December 18 — RC3 hardware testing:** [Crash fixes, real OLED screenshots and the road to v0.0.3](docs/devlogs/2026-12-18-hardware-testing-and-release-candidate.md). Internal development, not a new release.
 - **December 17 — STEP288 (p779–p805):** [Tracking down a memory leak on real hardware](docs/devlogs/2026-12-17-step288-memory-and-hardware-testing.md). Internal development, not a new release.
 - **December 16 — STEP288 (p747–p754):** [OLED hardware results, analog controls, adaptive rendering and stability work](docs/devlogs/2026-12-16-step288-hardware-progress.md). Internal development, not a new release.
 - **December 15 — STEP288 (p610–p620):** [Physical Slim tests, the prison performance finding and native character architecture initiative](docs/devlogs/2026-12-15-step288-character-architecture.md). Internal development, not a new release.
-- **December 15 — v0.0.2 / p589:** [release notes](docs/project/RELEASE-NOTES.md) — five languages, preparation tool V3 and hardware-tested improvements.
+- **December 15 — v0.0.2 / p589:** [release notes](docs/project/RELEASE-NOTES.md#v002-pre-alpha-experimental-unstable) — five languages, preparation tool V3 and hardware-tested improvements.
 - **December 14 — STEP286:** [engine progress and real gameplay profiling](docs/devlogs/2026-12-14-step286-engine-progress.md).
 - **December 13 — v0.0.1 / p513:** [first public pre-alpha](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1).
 - **Earlier milestones:** [complete development history, screenshots, benchmark notes and roadmap](docs/project/DEVELOPMENT-HISTORY.md).
@@ -251,6 +261,8 @@ The Vita adaptation stands on the shoulders of existing community work. Full cre
 - **PS Vita homebrew and Oblivion communities** — feedback, research and support.
 
 [Full credits and acknowledgements](docs/project/CREDITS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [LGPL source and relinking materials](LGPL-SOURCES-AND-RELINKING.md)
+
+[Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Disclaimer](DISCLAIMER.md) · [Troubleshooting](docs/guides/TROUBLESHOOTING.md)
 
 Unofficial fan project, not affiliated with Bethesda or PlayStation. Original game assets and trademarks belong to their respective rights holders.
 

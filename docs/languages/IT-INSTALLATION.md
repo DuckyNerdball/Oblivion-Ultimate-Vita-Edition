@@ -4,25 +4,25 @@
 
 [English](../../INSTALLATION.md) · [Deutsch](DE-INSTALLATION.md) · [Français](FR-INSTALLATION.md) · [Italiano](IT-INSTALLATION.md) · [Español](ES-INSTALLATION.md)
 
-Documentazione v0.0.2 (p589). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
+Documentazione v0.0.3 (p983). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
 
 **Requisiti:** Vita con homebrew (HENkaku/taiHEN), VitaShell, i tuoi file PC originali, circa 6 GB di spazio più quello per salvataggi e cache, e il compilatore shader estratto dalla tua console in `ur0:data/libshacccg.suprx`. Windows serve per il tool consigliato.
 
-Riferimento testato: Steam GOTY Deluxe, versione originale 1.2.0.416 (AppID 22330, BuildID 1510065). GOTY e gioco base senza DLC sono previsti ma non validati separatamente su console. GOG, DVD e PlayStation TV non sono stati testati. Mod Windows DLL/OBSE non supportate.
+Riferimento testato: Steam GOTY Deluxe, versione originale 1.2.0.416 (AppID 22330, BuildID 1510065). GOTY e gioco base senza DLC sono previsti ma non validati separatamente su console. GOG GOTY segnalato funzionante dai giocatori, non verificato indipendentemente; DVD e PS TV non testati.  Mod Windows DLL/OBSE non supportate.
 
 ### Metodo Windows consigliato
 
-- [Applicazione Vita (.VPK)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk)
-- [Windows Preparation Tool V3 (.ZIP)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Windows-Preparation-Tool-V3.zip)
+- [Applicazione Vita (.VPK)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Ultimate-Vita-Edition-v0.0.3.vpk)
+- [Windows Preparation Tool 3.1 (.ZIP)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Windows-Preparation-Tool-3.1.zip)
 
 1. Esegui un backup di salvataggi, impostazioni e traguardi, e della cache shader se cambi lingua.
 2. Installa il gioco originale sul PC. Seleziona la lingua nelle proprietà di Steam e attendi il download.
-3. Estrai il tool. Mantieni insieme `Prepare Oblivion for PS Vita.cmd` e `prepare.ps1`, avvia il file CMD e segui le istruzioni. Conferma la lingua rilevata.
+3. Estrai il tool. Mantieni insieme `Prepare Oblivion for PS Vita.cmd` e `prepare.ps1`, `known-files.txt`, avvia il file CMD e segui le istruzioni. Conferma la lingua rilevata.
 4. Trasferisci la cartella preparata tramite VitaShell (USB o FTP) in `ux0:data/oblivion/`. Evita cartelle annidate in più: `Data/Oblivion.esm` deve essere direttamente sotto quel percorso, con `env.txt`, `Oblivion_default.ini` e `pc-setup-manifest.json` accanto a Data.
-5. Controlla il compilatore shader nel percorso indicato. Installa il VPK tramite VitaShell e avvia il gioco. Il menu deve mostrare p589 (LiveArea 05.89).
-6. Nel menu principale premi Quadrato per preparare i 114 shader, attendi il termine, chiudi completamente l’applicazione e riavviala. Scegli Nuova partita o Continua. Il riavvio è consigliato, non dimostrato obbligatorio. La preparazione è facoltativa.
+5. Controlla il compilatore shader nel percorso indicato. Installa il VPK tramite VitaShell e avvia il gioco. Il menu deve mostrare p983 (LiveArea 09.83).
+6. Nel menu principale premi Quadrato per preparare i 132 shader, attendi il termine, chiudi completamente l’applicazione e riavviala. Scegli Nuova partita o Continua. Il riavvio è consigliato, non dimostrato obbligatorio. La preparazione è facoltativa.
 
-Aggiornando da v0.0.1 normalmente non serve preparare di nuovo i dati. Esegui un backup e installa il nuovo VPK sopra quello vecchio. [Aggiornamento e rollback](IT-UPGRADE.md).
+Aggiornando da v0.0.1 o v0.0.2, esegui il backup e installa il nuovo VPK sopra quello precedente. Se hai convertito filmati con V3, esegui di nuovo il tool 3.1 nella stessa cartella di destinazione preparata. Non modifica i file PC originali. L’aggiornamento da v0.0.2 a v0.0.3 è stato verificato solo nell’emulatore. [Aggiornamento e rollback](IT-UPGRADE.md)
 
 ### Cambiare lingua
 
@@ -31,7 +31,7 @@ Un solo VPK per inglese, francese, tedesco, italiano e spagnolo. Inglese, france
 
 ## Installazione manuale (sperimentale)
 
-Il metodo manuale è sperimentale, non verificato su console con p513/p589. Esegui un backup e rinomina la vecchia cartella. Copia l’intera cartella PC originale `Data` in `ux0:data/oblivion/Data/` e `Oblivion_default.ini` accanto a Data. Non estrarre gli archivi BSA. Verifica `ur0:data/libshacccg.suprx`, installa il VPK, prepara facoltativamente 114 shader, riavvia e prova nuova partita, salvataggio e caricamento. Senza il tool Windows potrebbero mancare `env.txt` e `pc-setup-manifest.json`; l’equivalenza non è dimostrata. Non inventare configurazioni né scaricare file non ufficiali. Windows resta consigliato.
+Il metodo manuale è sperimentale, non verificato su console con p513/p589/p983. Esegui un backup e rinomina la vecchia cartella. Copia l’intera cartella PC originale `Data` in `ux0:data/oblivion/Data/` e `Oblivion_default.ini` accanto a Data. Non estrarre gli archivi BSA. Verifica `ur0:data/libshacccg.suprx`, installa il VPK, prepara facoltativamente 132 shader, riavvia e prova nuova partita, salvataggio e caricamento. Senza il tool Windows potrebbero mancare `env.txt` e `pc-setup-manifest.json`; l’equivalenza non è dimostrata. Non inventare configurazioni né scaricare file non ufficiali. Windows resta consigliato.
 
 ## Impostazioni e assistenza
 

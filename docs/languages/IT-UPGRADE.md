@@ -4,10 +4,14 @@
 
 [English](../guides/UPGRADE-AND-ROLLBACK.md) · [Deutsch](DE-UPGRADE.md) · [Français](FR-UPGRADE.md) · [Italiano](IT-UPGRADE.md) · [Español](ES-UPGRADE.md)
 
-Documentazione v0.0.2 (p589). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
+Documentazione v0.0.3 (p983). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
 
-Copia su PC `ux0:data/oblivion/My Games/Oblivion/` (salvataggi e impostazioni) e `ux0:data/oblivion/achievements/`. Installa v0.0.2 sopra v0.0.1 tramite VitaShell senza eliminare la bolla. LiveArea 05.89. Non serve rieseguire il tool Windows; Data resta invariato. Salvataggi e dati verificati su Vita fisica; impostazioni, 11/11 traguardi e cache solo nell’emulatore. `env.txt` non cambia. Per tornare indietro installa v0.0.1 sopra v0.0.2: lo stesso salvataggio ha funzionato su Slim nel rollback e successivo aggiornamento. Conserva i backup. Per installazione pulita rinomina la vecchia cartella invece di eliminarla.
+Aggiornando da v0.0.1 o v0.0.2, esegui il backup e installa il nuovo VPK sopra quello precedente. Se hai convertito filmati con V3, esegui di nuovo il tool 3.1 nella stessa cartella di destinazione preparata. Non modifica i file PC originali. L’aggiornamento da v0.0.2 a v0.0.3 è stato verificato solo nell’emulatore.
+
+Il rollback tra v0.0.1 e v0.0.2 è stato testato su Slim; il rollback da p983 su console non è garantito. Conserva i backup.
 
 [Versione precedente](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Note di versione e download](IT-RELEASE.md)
 
 [Home](IT.md)
+
+[Note complete e aggiornate (inglese)](../guides/UPGRADE-AND-ROLLBACK.md)

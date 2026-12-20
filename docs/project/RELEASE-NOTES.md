@@ -2,6 +2,96 @@
 
 **Language / Sprache / Langue / Lingua / Idioma:** [English](RELEASE-NOTES.md) · [Deutsch](../languages/DE-RELEASE.md) · [Français](../languages/FR-RELEASE.md) · [Italiano](../languages/IT-RELEASE.md) · [Español](../languages/ES-RELEASE.md)
 
+[Download v0.0.3](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.3) · [Release devlog](../devlogs/2026-12-20-v0.0.3-stability-release.md)
+
+## v0.0.3 Pre-Alpha (experimental, unstable)
+
+Build **p983** (release candidate 5; stability release). Package: `Oblivion-Ultimate-Vita-Edition-v0.0.3.vpk`. Windows preparation tool: version **3.1**.
+
+Same rules as before: unofficial, no game files included, save often in several slots.
+
+### If you used the Windows tool version 3 with movies
+v0.0.3 never plays movies, so the converted movies cannot crash it. With an **older** game build, a New Game could crash when the
+movies made by tool version 3 were present. If that happens: delete the folder `ux0:data/oblivion/Data/Video` and remove the line
+`VITA_MOVIES=1` from `ux0:data/oblivion/env.txt`. Tool version 3.1 does both for you when you run it on the same destination folder
+again (it only removes the movies it made itself and never changes your game folder). Movies may return in a later version.
+
+### Windows preparation tool 3.1
+- Movies are no longer converted unless you ask for it; movies it made before are removed from the prepared folder (never from your game folder).
+- It now comes with `known-files.txt` and compares your files with the known original Steam files. Unknown or different files are only
+  reported, never refused, so other releases with small differences still work. Verified: Steam Game of the Year with the Deluxe add-ons.
+  GOG Game of the Year: reported to work by players, not verified by the project.
+
+### Shader preparation
+"Prepare shaders" now builds 132 programs instead of 114: 18 more for the highlight fold (highlights drawn in the same pass as the
+surface, on by default). A first start without a shader cache takes correspondingly longer.
+
+### Fixed
+- **GPU crash in the Oblivion gate tower at Kvatch** (seen on the OLED with RC3 after about 40 minutes): when video memory was too
+  fragmented for a texture, the texture kept pointing at freed memory and the graphics chip read it. Such a texture is now drawn black
+  until it can be loaded, the resolution stops changing for a minute after a failed allocation (every change needed new screen-sized
+  buffers), and a failed allocation waits at most 50 ms instead of up to four seconds (the near-0 fps lag before the crash).
+  When a large texture still finds no room (seen late in a long session), the game keeps the smaller copy it already has instead of
+  crashing (OLED: 56 minutes of play with such moments, no crash, nothing visibly wrong).
+- **Rainbow-coloured noise on some walls** (jail, seen with RC3): compressed textures whose memory grew level by level could end up
+  half a block off; such memory is now moved to a correct boundary.
+- **Crash after serving time in jail** (seen once after about an hour of play, after a failed lockpick in a small jail): a deleted crime
+  stayed in a guard's alarm list.
+- **Characters' bodies were never freed** after they had made a sound you heard: memory grew during long sessions until the game
+  crashed. On a real Vita: 0 bodies left over in the memory test (before: up to 18 per character).
+- **Crash when memory ran out for a sound** (a long session in the Cheydinhal Mages Guild); a failed allocation now skips the sound,
+  reads the file in small pieces or shows a replacement texture that is reloaded later, instead of crashing.
+- **Dialogue topics:** the selection can no longer get stuck on the scroll bar.
+- **Left stick held straight forward could walk diagonally** (community report). Holding the left stick straight forward no longer walks diagonally (checked on OLED and Slim; on the Slim the push sits near the snap edge, so the angle gets fine-tuned in v0.0.4).
+  OLED: 0 of 111 samples drift (before: 86 of 87); Slim: median drift 0 degrees with the new setting.
+- A rare hang when a helper thread could not start; a door crash after a resisted arrest; a damaged read of `Oblivion.esm` now stops
+  with a message before anything is saved.
+- No movies are played (see above).
+
+### Tested on a real PS Vita
+All with release candidates of this version; the build number and its check ("identity agrees") are in every log.
+
+| Test | OLED (this exact build, p983) | Slim (release candidate 2, p934, plus a start-up check on the final build p983) |
+|---|---|---|
+| Clean installation with the Windows tool 3.1, first start | not tested (installed over the previous candidate) | passed |
+| "Prepare shaders": 132 programs, 2 with a simplified stand-in, none without a result | passed | passed (final build p983) |
+| New Game reaches the character creation, movies skipped | passed | passed |
+| Scripted Kvatch route (camp, Oblivion gate, tower, halls) twice, memory logged | complete, no crash, no failed allocation | not tested |
+| Free play | 56 minutes: Market fight, jail and serving time, long fast travels, main quest, Oblivion plane, Leyawiin, jail again; no crash | 60 minutes: New Game, jail twice (served once, broke out once), Shivering Isles, fights, fast travel; no crash, no failed allocation |
+| Faces | normal (Kvatch camp) | normal |
+| Start-up check on the final build (p983) | (the runs above) | passed: build check agrees, movies switched off, New Game reaches the character creation, own save loaded and played, no failed allocation |
+
+Late in the OLED free play (minutes 32-44) video memory was fragmented: some large textures could not grow and kept their smaller copy;
+nothing looked wrong and the game did not crash. Measured frame rate in that session: median 19 FPS, slowest tenth 9, fastest tenth 30.
+
+### Tested only in the emulator (Vita3K)
+- Updating over v0.0.2 keeps settings, achievement progress (11 of 11) and the shader cache.
+- The 17-door memory test with sound.
+- The jail fix's own check (a crime deleted while a guard still lists it): passed.
+
+### Known issues
+- **Low frame rate with many people around and in fights** (OLED free play: 1-2 FPS in a large Market fight; the Slim drops too when
+  many characters are near). This is the main work for v0.0.4.
+- **White speckles on some rug edges** (OLED and Slim). Cosmetic; cause under investigation.
+- **Very low frame rate in the character creation** while turning or editing the face, until the character is named; normal again
+  afterwards (about 30 FPS in the prison cell). It has always been like this; work on it is planned for v0.0.4.
+- **New Game skips the intro movies** (no movie is played in this version).
+- **Long loading screens** remain: in an hour of play, the longest waits were 35-55 seconds (fast travel into busy places).
+- **Frame rate compared with v0.0.2: not measured.** No scene has been measured on a real Vita with both v0.0.2 (p589) and this
+  release's code, so no gain or loss is claimed:
+
+  | Scene (OLED) | v0.0.2 (p589) | v0.0.3 | Change |
+  |---|---|---|---|
+  | Imperial City Market (shop, theft scene, 50 %) | 34.2-50.9 ms per frame (walk to guards) | not measured | unmeasured |
+  | Rindir's Staffs upstairs | 109.1 ms (100 %), 48.6 ms (50 %) | not measured | unmeasured |
+  | Dungeon | not measured | not measured | unmeasured |
+  | Free play, median | not measured | OLED 19 FPS (slowest tenth 9, fastest tenth 30; 56 min, p983) | unmeasured |
+
+  This is a stability release; it adds no frame-rate work. Free-play numbers depend on where you go and are not comparable between sessions.
+
+Build number: shown as the version (09.83) in the LiveArea's information screen and in `build.txt`.
+SHA256 of the package: `8e47546939d8ae88d5a52ec0a09996700c8be7bc2f93c702d5af3493b6e8af39` (same file as the tested release candidate, renamed).
+
 ## v0.0.2 Pre-Alpha (experimental, unstable)
 
 Build **p589**. Package: `Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk`. Windows preparation tool: version 3.

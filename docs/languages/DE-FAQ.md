@@ -4,7 +4,7 @@
 
 [English](../guides/FAQ.md) · [Deutsch](DE-FAQ.md) · [Français](FR-FAQ.md) · [Italiano](IT-FAQ.md) · [Español](ES-FAQ.md)
 
-Dokumentation für v0.0.2 (p589). GitHub selbst, externe Videos und die historischen Originalberichte können Englisch bleiben.
+Dokumentation für v0.0.3 (p983). GitHub selbst, externe Videos und die historischen Originalberichte können Englisch bleiben.
 
 **Ist es das Originalspiel?** Ja, native Anpassung des PC-Spiels von 2006. **Ist es kostenlos?** Ja, eigene Spieldateien erforderlich. **Ganzes Spiel spielbar?** Noch nicht nachgewiesen. **PS TV?** Ungetestet. **Trophäen?** Eigene Erfolge sind keine PSN-Trophäen. Native Trophäen sind experimentell und aus. **Nächstes Update?** Kein zugesagter Termin.
 
@@ -15,7 +15,7 @@ Dokumentation für v0.0.2 (p589). GitHub selbst, externe Videos und die historis
 | Was ist GXM? | Direktere Nutzung des Grafikchips der Vita. |
 | Was ist adaptive Auflösung? | Die 3D-Auflösung kann sinken, um die Leistung zu verbessern; das Bild wird auf das Display hochskaliert. |
 | Was ist ein Shader-Cache? | Bereits vorbereitete Grafikprogramme werden wiederverwendet. |
-| Shader bleiben vor 114 stehen? | Drücke erneut Quadrat; bisherige Ergebnisse bleiben erhalten. |
+| Shader bleiben vor 132 stehen? | Drücke erneut Quadrat; bisherige Ergebnisse bleiben erhalten. |
 | Absturz oder Freeze? | Starte das Spiel neu und lade einen Spielstand. Ein automatisierter Wachen-Test auf Slim fror ein; manuelles Spielen reproduzierte dies damals nicht. Ursache offen. |
 | Lange Ladezeiten? | Noch in Optimierung. Häufige Ortswechsel können Speicherprobleme verursachen. |
 | Fehlende Grafik oder Ton? | Shader werden teilweise erst im Spiel kompiliert. Grafik- und Audiofehler sind möglich; originale BIK-Filme werden nicht abgespielt. |
@@ -30,3 +30,7 @@ Grafikeinstellungen können im Spiel geändert werden. Standardmäßig sind adap
 [Installation](DE-INSTALLATION.md) · [Technik & Leistung](DE-TECHNICAL.md)
 
 [Startseite](DE.md)
+
+Menschenmengen, Kämpfe und Gesichtsbearbeitung können sehr langsam sein. Lange Ladezeiten, weiße Punkte an Teppichrändern und mögliche Abstürze bleiben. Filme sind deaktiviert. GOG GOTY ist von Spielern gemeldet, nicht unabhängig geprüft. Bei Problemen Modell, Firmware, Plugins und Logs melden. Häufig in mehreren Slots speichern.
+
+[Vollständige aktuelle Versionshinweise (Englisch)](../guides/FAQ.md)

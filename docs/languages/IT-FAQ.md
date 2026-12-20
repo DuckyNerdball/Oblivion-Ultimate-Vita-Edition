@@ -4,7 +4,7 @@
 
 [English](../guides/FAQ.md) · [Deutsch](DE-FAQ.md) · [Français](FR-FAQ.md) · [Italiano](IT-FAQ.md) · [Español](ES-FAQ.md)
 
-Documentazione v0.0.2 (p589). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
+Documentazione v0.0.3 (p983). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
 
 **È il gioco originale?** Sì, adattamento nativo del gioco PC del 2006. **Gratis?** Sì, servono i tuoi file originali. **Gioco completo?** Non dimostrato. **PS TV?** Non testata. **Trofei?** I traguardi personalizzati non sono trofei PSN; i trofei nativi sono sperimentali e disattivati. **Prossimo aggiornamento?** Nessuna data promessa.
 
@@ -15,7 +15,7 @@ Documentazione v0.0.2 (p589). Interfaccia GitHub, video esterni e resoconti stor
 | Cos’è GXM? | Accesso più diretto al chip grafico della Vita. |
 | Risoluzione adattiva? | La risoluzione 3D può diminuire per migliorare le prestazioni; l’immagine viene ingrandita sul display. |
 | Cache shader? | Riutilizza programmi grafici già preparati. |
-| Preparazione ferma prima di 114? | Premi nuovamente Quadrato; i risultati precedenti restano. |
+| Preparazione ferma prima di 132? | Premi nuovamente Quadrato; i risultati precedenti restano. |
 | Crash o blocco? | Riavvia e carica un salvataggio. Un test automatico con guardie si è bloccato su Slim; il gioco manuale non lo aveva riprodotto. Causa aperta. |
 | Caricamenti lunghi? | Ottimizzazione in corso. Molti passaggi di zona possono causare problemi di memoria. |
 | Grafica o audio mancanti? | Gli shader possono compilare durante il gioco. Sono possibili difetti grafici e audio; i filmati BIK originali non vengono riprodotti. |
@@ -30,3 +30,7 @@ Le impostazioni grafiche sono modificabili nel gioco. Di default: risoluzione ad
 [Installazione](IT-INSTALLATION.md) · [Tecnica e prestazioni](IT-TECHNICAL.md)
 
 [Home](IT.md)
+
+Folla, combattimenti e modifica del viso possono essere molto lenti. Caricamenti lunghi, puntini bianchi sui bordi dei tappeti e possibili crash rimangono. Filmati disattivati. GOG GOTY segnalato dai giocatori, non verificato indipendentemente. Segnala modello, firmware, plugin e log; salva spesso.
+
+[Note complete e aggiornate (inglese)](../guides/FAQ.md)

@@ -4,12 +4,14 @@
 
 [English](../guides/KNOWN-ISSUES.md) · [Deutsch](DE-KNOWN-ISSUES.md) · [Français](FR-KNOWN-ISSUES.md) · [Italiano](IT-KNOWN-ISSUES.md) · [Español](ES-KNOWN-ISSUES.md)
 
-Documentazione v0.0.2 (p589). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
+Documentazione v0.0.3 (p983). Interfaccia GitHub, video esterni e resoconti storici originali possono restare in inglese.
 
-Il test automatico p589 con guardie si è bloccato su Slim alla parte 26/31; OLED ha terminato lo script senza validare arresto e combattimento reali. Il gioco manuale non aveva riprodotto il blocco. Causa aperta. Riavvia, carica e invia `port.log` e `stall.log`. Italiano: se prima di 114 shader, premi di nuovo Quadrato. Folla, luci e combattimenti possono rallentare molto. Ripetuti cambi di zona possono causare crash di memoria. Filmati BIK non riprodotti. Mod Windows DLL/OBSE non supportate; GOG/DVD/PS TV non testati. Tedesco/spagnolo solo nell’emulatore. Salva spesso in più slot.
+Folla, combattimenti e modifica del viso possono essere molto lenti. Caricamenti lunghi, puntini bianchi sui bordi dei tappeti e possibili crash rimangono. Filmati disattivati. GOG GOTY segnalato dai giocatori, non verificato indipendentemente. Segnala modello, firmware, plugin e log; salva spesso.
 
 [Segnala un bug](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml)
 
 [Installazione](IT-INSTALLATION.md)
 
 [Home](IT.md)
+
+[Note complete e aggiornate (inglese)](../guides/KNOWN-ISSUES.md)

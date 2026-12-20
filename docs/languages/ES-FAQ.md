@@ -4,7 +4,7 @@
 
 [English](../guides/FAQ.md) · [Deutsch](DE-FAQ.md) · [Français](FR-FAQ.md) · [Italiano](IT-FAQ.md) · [Español](ES-FAQ.md)
 
-Documentación v0.0.2 (p589). La interfaz de GitHub, los vídeos externos y los informes históricos originales pueden seguir en inglés.
+Documentación v0.0.3 (p983). La interfaz de GitHub, los vídeos externos y los informes históricos originales pueden seguir en inglés.
 
 **¿Es el juego original?** Sí, adaptación nativa del juego de PC de 2006. **¿Gratis?** Sí, necesitas tus archivos originales. **¿Juego completo?** No demostrado. **¿PS TV?** No probada. **¿Trofeos?** Los logros propios no son trofeos PSN; los nativos son experimentales y están desactivados. **¿Próxima actualización?** No hay fecha prometida.
 
@@ -15,7 +15,7 @@ Documentación v0.0.2 (p589). La interfaz de GitHub, los vídeos externos y los 
 | ¿Qué es GXM? | Un acceso más directo al chip gráfico de Vita. |
 | ¿Resolución adaptativa? | La resolución 3D puede reducirse para mejorar el rendimiento y luego la imagen se amplía al tamaño de la pantalla. |
 | ¿Caché de shaders? | Reutiliza programas gráficos ya preparados. |
-| ¿La preparación se detiene antes de 114? | Pulsa Cuadrado otra vez; se conservan los resultados anteriores. |
+| ¿La preparación se detiene antes de 132? | Pulsa Cuadrado otra vez; se conservan los resultados anteriores. |
 | ¿Cierre o bloqueo? | Reinicia y carga una partida. Una prueba automática con guardias se bloqueó en Slim; el juego manual no lo había reproducido. Causa sin resolver. |
 | ¿Cargas largas? | Optimización en curso. Muchos cambios de zona pueden causar problemas de memoria. |
 | ¿Gráficos o sonido ausentes? | Algunos shaders se compilan durante el juego. Puede haber errores gráficos y de audio; los vídeos BIK originales no se reproducen. |
@@ -30,3 +30,7 @@ Los ajustes gráficos se pueden cambiar en el juego. De forma predeterminada: re
 [Instalación](ES-INSTALLATION.md) · [Técnica y rendimiento](ES-TECHNICAL.md)
 
 [Inicio](ES.md)
+
+Multitudes, combates y edición de caras pueden ser muy lentos. Persisten cargas largas, puntos blancos en bordes de alfombras y posibles fallos. Los vídeos están desactivados. GOG GOTY funciona según usuarios, sin verificación independiente. Indica modelo, firmware, plugins y logs al informar de problemas; guarda con frecuencia.
+
+[Notas completas y actualizadas (inglés)](../guides/FAQ.md)

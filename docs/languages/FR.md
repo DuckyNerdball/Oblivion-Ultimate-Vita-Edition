@@ -7,9 +7,9 @@
 
 <img src="../images/v0.0.1/vita%20menu%20screen%20with%20cover.png" width="720" alt="Photo originale de la PS Vita physique avec p513">
 
-**v0.0.2 · p589 · Pre-Alpha · 15.12.2026**
+**v0.0.3 · p983 · Pre-Alpha · 20.12.2026**
 
-[Télécharger la version v0.0.2](FR-RELEASE.md)
+[Télécharger la version v0.0.3](FR-RELEASE.md)
 
 [Accueil](FR.md) · [Installation](FR-INSTALLATION.md) · [FAQ](FR-FAQ.md) · [Problèmes connus](FR-KNOWN-ISSUES.md) · [Mise à jour / retour arrière](FR-UPGRADE.md) · [Notes de version et téléchargements](FR-RELEASE.md) · [Technique et performances](FR-TECHNICAL.md) · [Crédits et historique](FR-CREDITS.md)
 
@@ -17,13 +17,20 @@
 
 </div>
 
+
+**Mise à jour de stabilité — 20.12.2026**
+
+v0.0.3 (p983) est une mise à jour de stabilité : fuites mémoire, plantages à la porte d’Oblivion, défauts visuels, plantage lié aux vidéos et commandes corrigés. OLED : 56 minutes de jeu libre et deux parcours de Kvatch sans plantage avec p983. Slim : 60 minutes avec RC2 et vérification du démarrage avec p983. Aucune comparaison FPS mesurée avec v0.0.2. L’outil 3.1 ne convertit plus les vidéos par défaut ; 132 shaders, dont 2 simplifiés.
+
+[Nouvelles captures OLED et Slim réelles](../devlogs/2026-12-20-v0.0.3-stability-release.md) · [Notes de version complètes (anglais)](../project/RELEASE-NOTES.md)
+
 ## Journal du 15 décembre — STEP288
 
 Tests sur Slim, trois cycles combat/sortie réussis avec p610, la prison comme test de performance des personnages (30 → environ 13–15 FPS) et la nouvelle architecture modulaire. Développement interne, pas de nouvelle version.
 
 [Journal du 15 décembre — STEP288](../devlogs/2026-12-15-step288-character-architecture-fr.md)
 
-Documentation v0.0.2 (p589). L’interface GitHub, les vidéos externes et les rapports historiques originaux peuvent rester en anglais.
+Documentation v0.0.3 (p983). L’interface GitHub, les vidéos externes et les rapports historiques originaux peuvent rester en anglais.
 
 > [!IMPORTANT]
 > Projet de fans gratuit et non officiel, en pré-alpha instable. Vous devez fournir vos propres fichiers PC du jeu original de 2006, acquis légalement. Des plantages, des chargements longs et des performances variables sont possibles. Sauvegardez souvent dans plusieurs emplacements.
@@ -40,7 +47,7 @@ Je poursuis des études en soins infirmiers en parallèle du projet, et le temps
 
 ## Nouveautés
 
-La v0.0.2 améliore le rendu, la gestion de la mémoire et la lecture de fichiers. L’outil Windows V3 détecte automatiquement cinq langues. Le journal de succès comporte 660 définitions, dont 481 avec des déclencheurs implémentés, encore à valider individuellement. Les trophées natifs Vita sont expérimentaux et désactivés par défaut.
+Le journal de succès comporte 660 définitions, dont 481 avec des déclencheurs implémentés, encore à valider individuellement. Les trophées natifs Vita sont expérimentaux et désactivés par défaut.
 
 Le tutoriel original a été terminé sur une Slim physique avec p513. Exploration, combats, dialogues, voyage rapide et chargement des dix extensions officielles ont été démontrés. Le jeu complet et toutes les quêtes des DLC restent à valider.
 
@@ -52,21 +59,21 @@ Ce guide localisé résume les étapes essentielles. Le [guide détaillé](FR-IN
 
 **Prérequis :** une Vita compatible homebrew (HENkaku/taiHEN), VitaShell, vos fichiers PC originaux, environ 6 Go de stockage plus de la place pour les sauvegardes et caches, et le compilateur de shaders extrait de votre propre console à l’emplacement `ur0:data/libshacccg.suprx`. Windows est nécessaire pour l’outil recommandé.
 
-Référence testée : Steam GOTY Deluxe, version originale 1.2.0.416 (AppID 22330, BuildID 1510065). GOTY et le jeu de base sans DLC sont prévus mais pas validés séparément sur console. GOG, DVD et PlayStation TV n’ont pas été testés. Les mods Windows DLL/OBSE ne sont pas pris en charge.
+Référence testée : Steam GOTY Deluxe, version originale 1.2.0.416 (AppID 22330, BuildID 1510065). GOTY et le jeu de base sans DLC sont prévus mais pas validés séparément sur console. GOG GOTY fonctionne selon des joueurs, sans vérification indépendante ; DVD et PS TV non testés.  Les mods Windows DLL/OBSE ne sont pas pris en charge.
 
 ### Méthode Windows recommandée
 
-- [Application Vita (.VPK)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Ultimate-Vita-Edition-v0.0.2.vpk)
-- [Outil de préparation Windows V3 (.ZIP)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.2/Oblivion-Windows-Preparation-Tool-V3.zip)
+- [Application Vita (.VPK)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Ultimate-Vita-Edition-v0.0.3.vpk)
+- [Outil de préparation Windows 3.1 (.ZIP)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Windows-Preparation-Tool-3.1.zip)
 
 1. Sauvegardez vos parties, paramètres et succès, ainsi que le cache de shaders en cas de changement de langue.
 2. Installez le jeu original sur PC. Choisissez la langue dans les propriétés Steam et attendez la fin du téléchargement.
-3. Décompressez l’outil. Gardez `Prepare Oblivion for PS Vita.cmd` et `prepare.ps1` ensemble, lancez le fichier CMD et suivez les instructions. Confirmez la langue détectée.
+3. Décompressez l’outil. Gardez `Prepare Oblivion for PS Vita.cmd` et `prepare.ps1`, `known-files.txt` ensemble, lancez le fichier CMD et suivez les instructions. Confirmez la langue détectée.
 4. Transférez le dossier préparé avec VitaShell (USB ou FTP) vers `ux0:data/oblivion/`. Évitez les dossiers imbriqués supplémentaires : `Data/Oblivion.esm` doit se trouver directement sous ce chemin, avec `env.txt`, `Oblivion_default.ini` et `pc-setup-manifest.json` à côté de Data.
-5. Vérifiez le compilateur de shaders au chemin indiqué. Installez le VPK avec VitaShell et lancez le jeu. Le menu doit afficher p589 (LiveArea 05.89).
-6. Dans le menu principal, appuyez sur Carré pour préparer les 114 shaders, attendez la fin, fermez complètement l’application puis relancez-la. Choisissez Nouvelle partie ou Continuer. Ce redémarrage est recommandé, pas établi comme obligatoire. La préparation est facultative.
+5. Vérifiez le compilateur de shaders au chemin indiqué. Installez le VPK avec VitaShell et lancez le jeu. Le menu doit afficher p983 (LiveArea 09.83).
+6. Dans le menu principal, appuyez sur Carré pour préparer les 132 shaders, attendez la fin, fermez complètement l’application puis relancez-la. Choisissez Nouvelle partie ou Continuer. Ce redémarrage est recommandé, pas établi comme obligatoire. La préparation est facultative.
 
-Depuis v0.0.1, il n’est normalement pas nécessaire de préparer à nouveau les fichiers. Sauvegardez vos données et installez le VPK par-dessus l’ancien. [Mise à jour et retour arrière](FR-UPGRADE.md).
+Depuis v0.0.1 ou v0.0.2, sauvegardez vos données et installez le nouveau VPK par-dessus l’ancien. Si vous avez converti des vidéos avec V3, relancez l’outil 3.1 dans le même dossier de destination préparé. Il ne modifie pas les fichiers PC originaux. La mise à jour de v0.0.2 vers v0.0.3 a été vérifiée uniquement dans l’émulateur. [Mise à jour et retour arrière](FR-UPGRADE.md)
 
 ### Changer de langue
 
@@ -74,7 +81,7 @@ Un seul VPK pour l’anglais, le français, l’allemand, l’italien et l’esp
 
 ### Sans Windows ?
 
-La [méthode manuelle expérimentale](FR-INSTALLATION.md) n’a pas été vérifiée sur console avec p513/p589. Elle exige vos propres fichiers originaux et peut ne pas générer toute la configuration de l’outil Windows. La méthode Windows reste recommandée.
+La [méthode manuelle expérimentale](FR-INSTALLATION.md) n’a pas été vérifiée sur console avec p513/p589/p983. Elle exige vos propres fichiers originaux et peut ne pas générer toute la configuration de l’outil Windows. La méthode Windows reste recommandée.
 
 [Tutoriel indépendant d’ALEX IS A DEAD MAN](https://youtu.be/Qo_b254JDtw) · [38 minutes de gameplay sur console (p513)](https://youtu.be/78SwY0XnNrE)
 
@@ -86,7 +93,7 @@ La [méthode manuelle expérimentale](FR-INSTALLATION.md) n’a pas été vérif
 | GXM ? | Un accès plus direct à la puce graphique de la Vita. |
 | Résolution adaptative ? | La résolution 3D diminue si nécessaire pour améliorer les performances, puis l’image est agrandie à la taille de l’écran. |
 | Cache de shaders ? | Réutilise les programmes graphiques déjà préparés. |
-| Préparation arrêtée avant 114 ? | Appuyez à nouveau sur Carré ; les résultats précédents sont conservés. |
+| Préparation arrêtée avant 132 ? | Appuyez à nouveau sur Carré ; les résultats précédents sont conservés. |
 | Plantage ou blocage ? | Relancez le jeu et chargez une sauvegarde. Un test automatisé avec des gardes a bloqué sur Slim ; le jeu manuel ne l’avait pas reproduit. Cause non résolue. |
 | Chargements longs ? | Optimisation en cours. Les déplacements successifs peuvent entraîner des problèmes de mémoire. |
 | Graphismes ou son manquants ? | Des shaders peuvent compiler pendant le jeu. Des défauts visuels et audio sont possibles ; les films BIK originaux ne sont pas lus. |
