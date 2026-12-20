@@ -57,7 +57,7 @@ I am studying nursing alongside this project, so development time will vary. The
 
 **Physical hardware:** final p983 completed 56 minutes of demanding OLED free play and the automated Kvatch-to-tower route twice without crashing. The Slim completed approximately 60 minutes from a clean install on RC2; final p983 passed its start-up check. No whole-game stability or performance guarantee.
 
-English Steam GOTY Deluxe was the verified reference; GOG GOTY is community-reported and not independently verified. French and Italian installations were previously physically tested with p589; German and Spanish in Vita3K only.
+English Steam GOTY Deluxe was the verified reference; GOG GOTY is community-reported and not independently verified. French and Italian installations were previously physically tested with p589; German and Spanish in Vita3K only
 
 [Full release notes](docs/project/RELEASE-NOTES.md) · [Real hardware screenshots and devlog](docs/devlogs/2026-12-20-v0.0.3-stability-release.md) · [Known issues](docs/guides/KNOWN-ISSUES.md) · [Upgrade and rollback](docs/guides/UPGRADE-AND-ROLLBACK.md)
 
