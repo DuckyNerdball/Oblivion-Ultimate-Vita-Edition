@@ -225,6 +225,7 @@ Please include your Vita model, port version, original PC edition and language, 
 
 ## Development log
 
+- **December 20 — v0.0.3 (p983):** [Stability release, physical hardware tests, screenshots and plans for v0.0.4](docs/devlogs/2026-12-20-v0.0.3-stability-release.md). See GitHub Releases for availability.
 - **December 19 — HW-25 (p966) and RC5 (p983):** [Measured frame-time savings on real OLED hardware, comparison screenshots and the road to v0.0.3](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md). Internal development, not a new release.
 - **December 18 — RC3 hardware testing:** [Crash fixes, real OLED screenshots and the road to v0.0.3](docs/devlogs/2026-12-18-hardware-testing-and-release-candidate.md). Internal development, not a new release.
 - **December 17 — STEP288 (p779–p805):** [Tracking down a memory leak on real hardware](docs/devlogs/2026-12-17-step288-memory-and-hardware-testing.md). Internal development, not a new release.
