@@ -17,6 +17,12 @@
 
 </div>
 
+**📢 Aktuelles Entwicklungsupdate — 21.12.2026**
+
+[**Zum p1067-Entwicklungsupdate und zu 9 echten OLED-Screenshots**](../devlogs/2026-12-21-p1067-development-update-de.md)
+
+*Interner Entwicklungsbuild p1067: gemessene Leistungsverbesserungen, schnellere Türladezeiten und Stabilitätstests. Keine neue öffentliche Version.*
+
 
 **Stabilitätsupdate — 20.12.2026**
 

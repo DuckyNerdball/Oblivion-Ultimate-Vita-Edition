@@ -17,6 +17,12 @@
 
 </div>
 
+**📢 Dernière mise à jour de développement — 21.12.2026**
+
+[**Voir le journal p1067 et les 9 captures sur véritable OLED**](../devlogs/2026-12-21-p1067-development-update-fr.md)
+
+*Build de développement interne p1067 : améliorations de performances mesurées, chargements de portes plus rapides et tests de stabilité. Pas de nouvelle version publique.*
+
 
 **Mise à jour de stabilité — 20.12.2026**
 

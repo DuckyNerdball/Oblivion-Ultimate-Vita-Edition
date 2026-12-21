@@ -4,6 +4,8 @@
 
 [Back to project](../../README.md) · [Previous devlog](2026-12-20-v0.0.3-stability-release.md)
 
+[English](2026-12-21-p1067-development-update.md) · [Deutsch](2026-12-21-p1067-development-update-de.md) · [Français](2026-12-21-p1067-development-update-fr.md) · [Italiano](2026-12-21-p1067-development-update-it.md) · [Español](2026-12-21-p1067-development-update-es.md)
+
 Today I finally got some proper hands-on time with the new development build: about 26 minutes playing in the Market, visiting shops, chatting with NPCs, fighting the Imperial Watch, fast travelling, visiting the stables and stealing a horse. No crash, door loading feels very fast, and the controls feel clean.
 
 All nine screenshots below are from my physical PS Vita OLED (PCH-1000), running p1067. No emulator screenshots. The little counter in the top-right is live FPS. The game is capped at 30 FPS for even frame pacing on the Vita's 60 Hz screen.
