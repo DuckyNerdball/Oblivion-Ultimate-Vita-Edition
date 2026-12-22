@@ -4,6 +4,12 @@
 
 [Back to project](../../README.md) · [Previous devlog](2026-12-15-step288-character-architecture.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
 
+## What does this mean for the average player?
+
+- **What improved:** Walking straight forward with the left stick worked correctly in the OLED test. Two known startup crash causes were also addressed in the internal builds.
+- **What still needs work:** Some graphics changes improved certain scenes, but not every change made the game faster. Crowds and fights still slowed it down, and a longer prison session ended in a crash.
+- **Availability and testing:** These were development tests, not a new download. At the time, v0.0.2 remained the public version.
+
 ## The short version — for everyone
 
 Today was mostly about making the port more reliable, finding out what actually slows it down on a real Vita, and addressing feedback from players.

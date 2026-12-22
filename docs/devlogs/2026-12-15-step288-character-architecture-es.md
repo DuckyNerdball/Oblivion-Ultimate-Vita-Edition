@@ -8,6 +8,12 @@
 
 [Inicio](../languages/ES.md) · [Técnica y rendimiento](../languages/ES-TECHNICAL.md) · [Notas de versión](../languages/ES-RELEASE.md)
 
+## ¿Qué significa esto para el jugador?
+
+- **Qué ha mejorado:** La v0.0.2 incorporó cinco idiomas de juego y una nueva herramienta de preparación para PC. Algunas zonas ya iban fluidas en una Vita real.
+- **Qué falta por mejorar:** Luchar contra los guardias o encontrarse con varios personajes podía ralentizar mucho el juego. Las pruebas internas de combate eran alentadoras, pero aún no se había confirmado que los fallos y bloqueos anteriores estuvieran resueltos.
+- **Disponibilidad y pruebas:** Empezó el trabajo para mostrar los personajes de forma más rápida sin cambiar las misiones, los combates ni el mundo original. Estos cambios todavía no eran una actualización pública.
+
 Hoy salió v0.0.2 con herramienta V3, cinco idiomas y mejoras ya probadas. ¡Gracias a la comunidad! Una visita inesperada a la cárcel se convirtió en una prueba especialmente útil. 🐇
 
 ## Qué muestran las pruebas en consola real

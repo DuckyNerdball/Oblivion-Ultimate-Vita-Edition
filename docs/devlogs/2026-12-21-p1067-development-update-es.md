@@ -6,6 +6,12 @@
 
 [English](2026-12-21-p1067-development-update.md) · [Deutsch](2026-12-21-p1067-development-update-de.md) · [Français](2026-12-21-p1067-development-update-fr.md) · [Italiano](2026-12-21-p1067-development-update-it.md) · [Español](2026-12-21-p1067-development-update-es.md)
 
+## ¿Qué significa esto para el jugador?
+
+- **Qué ha mejorado:** En esta versión de desarrollo, las puertas cargaban más rápido en una prueba del mercado, había menos tirones fuertes al caminar por exteriores y se corrigió un problema con los controles de la consola real.
+- **Qué falta por mejorar:** Una sesión real en OLED se sentía más fluida en algunos momentos, pero aún promediaba unos 24 fotogramas por segundo. Las tiendas, diálogos, combates y caballos podían seguir ralentizando el juego.
+- **Disponibilidad y pruebas:** Las pruebas automáticas más largas eran alentadoras, pero no demostraban una estabilidad total. Era un adelanto interno, no una nueva descarga pública.
+
 Hoy por fin he podido echar una buena partida con la nueva compilación de desarrollo: unos 26 minutos en el mercado, visitando tiendas, hablando con PNJ, luchando contra la Guardia Imperial, haciendo viajes rápidos, visitando los establos y robando un caballo. Ningún fallo, las cargas al atravesar puertas se sienten muy rápidas y los controles responden bien.
 
 Las nueve capturas de abajo son de mi PS Vita OLED real (PCH-1000), con la compilación p1067. Ninguna viene de un emulador. El pequeño contador de la esquina superior derecha muestra los FPS en directo. El juego está limitado a 30 FPS para mantener una cadencia uniforme de fotogramas en la pantalla de 60 Hz de la Vita.

@@ -6,6 +6,12 @@
 
 [English](2026-12-22-p1126-p1143-development-update.md) · [Deutsch](2026-12-22-p1126-p1143-development-update-de.md) · [Français](2026-12-22-p1126-p1143-development-update-fr.md) · [Italiano](2026-12-22-p1126-p1143-development-update-it.md) · [Español](2026-12-22-p1126-p1143-development-update-es.md)
 
+## Qu'est-ce que cela change pour les joueurs ?
+
+- **Ce qui s'améliore:** Les dialogues sont passés d'environ 10 à 24 FPS lors d'un test sur une vraie Vita, avec une image de résolution réduite. Certains combats sont aussi devenus plus fluides grâce à un affichage moins détaillé des personnages éloignés.
+- **Ce qui reste à faire:** En extérieur et dans le marché, le jeu approche par endroits les 30 FPS. La création de personnage, les intérieurs peuplés, les foules et certaines pauses de chargement nécessitent encore beaucoup de travail.
+- **Disponibilité et tests:** L'OLED a terminé les 23 sessions de test sans plantage. Le correctif d'un plantage distinct lors du chargement d'une sauvegarde était encore vérifié sur la Slim. Ce sont des versions de développement, pas un nouveau téléchargement public.
+
 Aujourd'hui, deux tests matériels sans surveillance ont tourné sur ma véritable PS Vita OLED (PCH-1000) : 23 sessions au total, aucun plantage sur cette console. Les dix captures ci-dessous ont été prises automatiquement par le système de test, avec les builds p1126 / p1143, et non dans un émulateur. Le compteur en haut à droite indique les FPS en direct et le temps moyen par image pour chaque scénario de test. Le jeu est normalement limité à 30 FPS ; cette limite est désactivée pour ces mesures.
 
 ## Le goulot d'étranglement des personnages
@@ -31,6 +37,8 @@ En extérieur et dans le marché, on approche les 30 FPS (~26–30 ms par image)
 Combiner le LOD et la modification de shader, commencer à dessiner directement les personnages sur le GPU de la Vita (à la manière d'OpenSK) tout en conservant le moteur d'Oblivion pour les quêtes, scripts, IA et sauvegardes, déplacer davantage de préparation sur PC et mesurer la répartition du travail entre les cœurs CPU de la Vita.
 
 ## Captures — véritable PS Vita OLED
+
+*Les valeurs affichées proviennent de scénarios de test individuels ; elles peuvent différer des résultats comparatifs résumés ci-dessus.*
 
 | | |
 | --- | --- |

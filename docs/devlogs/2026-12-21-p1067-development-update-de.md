@@ -6,6 +6,12 @@
 
 [English](2026-12-21-p1067-development-update.md) · [Deutsch](2026-12-21-p1067-development-update-de.md) · [Français](2026-12-21-p1067-development-update-fr.md) · [Italiano](2026-12-21-p1067-development-update-it.md) · [Español](2026-12-21-p1067-development-update-es.md)
 
+## Was bedeutet das für normale Spieler?
+
+- **Was besser wurde:** In diesem Entwicklungsbuild verkürzten sich die Ladezeiten beim Betreten von Gebäuden in einem Markttest, starke Ruckler beim Laufen im Freien nahmen ab, und ein Fehler bei den Bedienelementen der echten Vita wurde behoben.
+- **Was noch Arbeit braucht:** Eine echte OLED-Spielsitzung lief stellenweise flüssiger, lag im Durchschnitt aber noch bei etwa 24 Bildern pro Sekunde. Läden, Dialoge, Kämpfe und Pferde konnten das Spiel weiterhin verlangsamen.
+- **Verfügbarkeit und Tests:** Längere automatische Tests waren ermutigend, aber kein Beweis für vollständige Stabilität. Dies war eine interne Vorschau, kein neuer öffentlicher Download.
+
 Heute konnte ich den neuen Entwicklungsbuild endlich richtig selbst spielen: etwa 26 Minuten im Marktbezirk, in Läden, im Gespräch mit NPCs, im Kampf gegen die kaiserliche Wache, per Schnellreise und bei den Stallungen. Ein Pferd habe ich auch gestohlen. Kein Absturz, die Ladezeiten beim Betreten von Gebäuden fühlen sich sehr schnell an und die Steuerung läuft sauber.
 
 Alle neun Screenshots unten stammen von meiner echten PS Vita OLED (PCH-1000) mit p1067. Keine Emulator-Screenshots. Die kleine Anzeige oben rechts zeigt die aktuellen FPS. Das Spiel ist auf 30 FPS begrenzt, damit die Bilder auf dem 60-Hz-Display der Vita gleichmäßig ausgegeben werden.

@@ -6,6 +6,12 @@
 
 [English](2026-12-21-p1067-development-update.md) · [Deutsch](2026-12-21-p1067-development-update-de.md) · [Français](2026-12-21-p1067-development-update-fr.md) · [Italiano](2026-12-21-p1067-development-update-it.md) · [Español](2026-12-21-p1067-development-update-es.md)
 
+## Cosa significa per i giocatori?
+
+- **Cosa è migliorato:** In questa build di sviluppo, le porte si caricavano più velocemente in un test al mercato, gli scatti più forti camminando all'aperto si erano ridotti e un problema dei controlli sulla console reale è stato corretto.
+- **Cosa resta da fare:** Una vera sessione di gioco su OLED era più fluida in alcune situazioni, ma la media era ancora di circa 24 fotogrammi al secondo. Negozi, dialoghi, combattimenti e cavalli potevano ancora rallentare il gioco.
+- **Disponibilità e test:** I test automatici più lunghi erano incoraggianti, ma non dimostravano una stabilità completa. Era un'anteprima interna, non un nuovo download pubblico.
+
 Oggi ho finalmente avuto modo di giocare davvero con la nuova build di sviluppo: circa 26 minuti al mercato, nei negozi, parlando con i PNG, combattendo contro la Guardia Imperiale, usando il viaggio rapido, visitando le scuderie e rubando un cavallo. Nessun crash, i caricamenti attraverso le porte sembrano molto veloci e i controlli rispondono bene.
 
 Tutti e nove gli screenshot qui sotto provengono dalla mia vera PS Vita OLED (PCH-1000), con la build p1067. Nessuno screenshot da emulatore. Il piccolo contatore in alto a destra mostra gli FPS in tempo reale. Il gioco è limitato a 30 FPS per una cadenza regolare dei fotogrammi sullo schermo a 60 Hz della Vita.

@@ -6,6 +6,12 @@
 
 [English](2026-12-21-p1067-development-update.md) · [Deutsch](2026-12-21-p1067-development-update-de.md) · [Français](2026-12-21-p1067-development-update-fr.md) · [Italiano](2026-12-21-p1067-development-update-it.md) · [Español](2026-12-21-p1067-development-update-es.md)
 
+## What does this mean for the average player?
+
+- **What improved:** In this development build, doors loaded faster in a Market test, outdoor walking had fewer severe pauses, and a missed physical-controller bug was corrected.
+- **What still needs work:** A real OLED play session felt smoother in places, but still averaged about 24 frames per second. Shops, dialogue, fights and horses could still slow the game down.
+- **Availability and testing:** Longer automated tests were encouraging, not proof of complete stability. This was an internal preview, not a new public download.
+
 Today I finally got some proper hands-on time with the new development build: about 26 minutes playing in the Market, visiting shops, chatting with NPCs, fighting the Imperial Watch, fast travelling, visiting the stables and stealing a horse. No crash, door loading feels very fast, and the controls feel clean.
 
 All nine screenshots below are from my physical PS Vita OLED (PCH-1000), running p1067. No emulator screenshots. The little counter in the top-right is live FPS. The game is capped at 30 FPS for even frame pacing on the Vita's 60 Hz screen.

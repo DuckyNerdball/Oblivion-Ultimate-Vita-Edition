@@ -19,8 +19,8 @@ Oblivion – Ultimate Vita Edition is an independent, experimental PlayStation V
 
 ## Technical references and inspiration
 
-- **[HHKK0127 / Oblivion Android](https://github.com/HHKK0127/Oblivion_Android)** — engine development reference.
-- **[elpepi21 / NVForever](https://github.com/elpepi21/NVForever)** and the Fallout: New Vegas Vita development community — platform research and inspiration.
+- **HHKK0127 / Oblivion Android (original repository currently unavailable)** — engine development reference.
+- **[elpepi21 / NVForever](https://github.com/elpepi21/NVForever-NewVitas)** and the Fallout: New Vegas Vita development community — platform research and inspiration.
 - **[j-w-i / OpenSK-Vita](https://github.com/j-w-i/OpenSK-Vita)** — inspiration and technical reference for native Vita rendering and Direct GXM experimentation. Listed as a reference, not as a claim that OpenSK-Vita code is included in p513.
 
 ## Oblivion – Ultimate Vita Edition
@@ -63,7 +63,7 @@ The same credits are in the game: main menu, Credits. The label after each title
 
 Studied. None of their code is in this port.
 
-- [Oblivion Android](https://github.com/HHKK0127/Oblivion_Android) (technical research): HHKK0127
+- Oblivion Android (technical research): HHKK0127 (original repository currently unavailable)
 - [Oblivion Android (recompiled)](https://github.com/ttom795/Oblivion_Android) (technical research): Toby Tomkinson
 
 ## PlayStation Vita Homebrew

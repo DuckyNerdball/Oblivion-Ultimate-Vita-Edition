@@ -8,6 +8,12 @@
 
 [Home](../languages/IT.md) · [Tecnica e prestazioni](../languages/IT-TECHNICAL.md) · [Note di versione](../languages/IT-RELEASE.md)
 
+## Cosa significa per i giocatori?
+
+- **Cosa è migliorato:** La v0.0.2 ha introdotto cinque lingue di gioco e un nuovo strumento di preparazione per PC. Alcune zone erano già fluide su una vera Vita.
+- **Cosa resta da fare:** Combattere contro le guardie o incontrare più personaggi poteva ancora rallentare molto il gioco. I test interni di combattimento erano incoraggianti, ma i precedenti crash e blocchi non erano ancora definitivamente risolti.
+- **Disponibilità e test:** È iniziato il lavoro per disegnare i personaggi più velocemente, senza cambiare missioni, combattimenti o mondo originali. Queste novità non erano ancora una release pubblica.
+
 Oggi è uscita v0.0.2 con tool V3, cinque lingue e miglioramenti già testati. Grazie alla community! Un viaggio imprevisto in prigione è diventato un test particolarmente utile. 🐇
 
 ## Cosa mostrano i test su console

@@ -256,7 +256,7 @@ The Vita adaptation stands on the shoulders of existing community work. Full cre
 - **Bethesda Game Studios** — the original game.
 - **[SurDno / TES4Decomp](https://github.com/SurDno/tes4decomp-public)** and **[new-coke / Viblivion](https://github.com/new-coke/viblivion)** and contributors — engine reconstruction and native port foundations.
 - **[VitaSDK](https://vitasdk.org/), [Rinnegatamante / vitaGL](https://github.com/Rinnegatamante/vitaGL), [Vita3K](https://github.com/Vita3K/Vita3K)** — toolchain, rendering and testing.
-- **[Jolt Physics](https://github.com/jrouwe/JoltPhysics), [Oblivion Android](https://github.com/HHKK0127/Oblivion_Android), [NVForever](https://github.com/elpepi21/NVForever), [OpenSK-Vita](https://github.com/j-w-i/OpenSK-Vita)** — earlier prototype and technical references.
+- **[Jolt Physics](https://github.com/jrouwe/JoltPhysics), Oblivion Android (HHKK0127; original repository currently unavailable), [NVForever](https://github.com/elpepi21/NVForever-NewVitas), [OpenSK-Vita](https://github.com/j-w-i/OpenSK-Vita)** — earlier prototype and technical references.
 - **[Patrick Rasmussen](https://github.com/patrickrasmussen1996)** — Vita adaptation, integration, project coordination, hardware testing and releases.
 - **Anthropic Claude / Claude Code and OpenAI ChatGPT / Codex** — AI-assisted development.
 - **[ALEX IS A DEAD MAN](https://www.youtube.com/@ALEX-IS-DEAD-MAN) ([Filebusiness](https://github.com/Filebusiness))** — community testing, preparation-tool feedback and installation tutorial.

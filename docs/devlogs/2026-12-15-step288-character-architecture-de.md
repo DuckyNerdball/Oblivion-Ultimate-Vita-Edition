@@ -8,6 +8,12 @@
 
 [Zur Startseite](../languages/DE.md) · [Technik und Leistung](../languages/DE-TECHNICAL.md) · [Versionshinweise](../languages/DE-RELEASE.md)
 
+## Was bedeutet das für normale Spieler?
+
+- **Was besser wurde:** Version v0.0.2 brachte Unterstützung für fünf Spielsprachen und ein neues PC-Vorbereitungstool. Manche Bereiche liefen auf einer echten Vita bereits flüssig.
+- **Was noch Arbeit braucht:** Kämpfe gegen Wachen oder Begegnungen mit mehreren Charakteren konnten das Spiel noch deutlich verlangsamen. Die internen Kampftests waren ermutigend, doch frühere Abstürze und Hänger waren noch nicht nachweislich behoben.
+- **Verfügbarkeit und Tests:** Die Arbeit an einer schnelleren Darstellung der Charaktere begann, ohne die originalen Quests, Kämpfe oder die Spielwelt zu verändern. Diese neue Arbeit war noch kein öffentliches Update.
+
 Heute erschien v0.0.2 mit Vorbereitungstool V3, fünf Sprachen und zuvor getesteten Verbesserungen. Vielen Dank für eure Unterstützung! Eine unfreiwillige Reise ins Gefängnis wurde heute zu einem besonders aufschlussreichen Leistungstest. 🐇
 
 ## Was wurde auf echter Hardware gezeigt?

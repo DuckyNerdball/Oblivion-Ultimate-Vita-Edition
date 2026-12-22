@@ -6,6 +6,12 @@
 
 [English](2026-12-22-p1126-p1143-development-update.md) · [Deutsch](2026-12-22-p1126-p1143-development-update-de.md) · [Français](2026-12-22-p1126-p1143-development-update-fr.md) · [Italiano](2026-12-22-p1126-p1143-development-update-it.md) · [Español](2026-12-22-p1126-p1143-development-update-es.md)
 
+## What does this mean for the average player?
+
+- **What improved:** Talking to characters improved from about 10 to 24 FPS in a real Vita test, using a lower-resolution image. Certain fights also became smoother by drawing distant characters with less detail.
+- **What still needs work:** Outdoors and in the Market, parts of the game are close to 30 FPS. Character creation, crowded interiors, large groups and some loading pauses are still far from where they need to be.
+- **Availability and testing:** The OLED completed all 23 test sessions without crashing. A separate save-loading crash fix was still being checked on the Slim. These are development builds, not a new public download.
+
 Today we ran two unattended hardware tests on my physical PS Vita OLED (PCH-1000): 23 test sessions in total, zero crashes on that console. All ten screenshots below were captured automatically by the test harness on development builds p1126 / p1143, not an emulator. The top-right counter shows live FPS / average frame time for each test row. Normal gameplay is capped at 30 FPS; these rows are uncapped for measurement.
 
 ## The character bottleneck
@@ -31,6 +37,8 @@ Outdoors and in the Market we're close to 30 FPS (~26–30 ms per frame). Popula
 Combine LOD and the shader change, start drawing characters directly on the Vita GPU (OpenSK-style) while keeping Oblivion's engine for quests, scripts, AI and saves, move more preparation to the PC, and measure how work is distributed across the Vita's CPU cores.
 
 ## Screenshots — real OLED hardware
+
+*The overlay readings are from individual test rows; they may differ from the summarized comparison measurements above.*
 
 | | |
 | --- | --- |

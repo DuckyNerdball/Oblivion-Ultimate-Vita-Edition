@@ -4,6 +4,12 @@
 
 [Back to project](../../README.md) · [Previous devlog](2026-12-18-hardware-testing-and-release-candidate.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
 
+## What does this mean for the average player?
+
+- **What improved:** Tests on a real Vita showed that making the game do less work for characters you cannot see and simplifying how lighting is drawn could make some town scenes and fights smoother. The results applied to particular tests, not the entire game.
+- **What still needs work:** Busy shops and large fights were still slow. Several experimental changes were dropped or needed more visual checks.
+- **Availability and testing:** The upcoming v0.0.3 was focused on crashes, including the first Oblivion gate. The new speed improvements were not part of a public release yet, and the stability fixes still needed hardware confirmation.
+
 > **REAL PS VITA OLED (PCH-1000) — NOT AN EMULATOR.** Every individual screenshot in this update was captured by the game's own automated test system on my physical OLED Vita (HW-25, build p966). The two comparison panels combine those same hardware captures. The FPS and frame-time counter shows the real hardware reading at the moment of capture, not a whole-test average. The measurements in the tables come from the controlled A/B tests.
 
 ## 1. Two optimizations finally passed the hardware test

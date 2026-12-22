@@ -4,6 +4,12 @@
 
 [Back to project](../../README.md) · [Previous devlog](2026-12-17-step288-memory-and-hardware-testing.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
 
+## What does this mean for the average player?
+
+- **What improved:** The next version was being prepared to reduce crashes during long sessions and when starting a new game. Movies were disabled to avoid the reported crash, and one fresh Slim installation lasted about an hour without crashing.
+- **What still needs work:** A serious new problem in Kvatch and the first Oblivion gate could still cause major slowdowns and even shut down the Vita.
+- **Availability and testing:** At the time, v0.0.3 was being held back until the problem could be fixed and tested on real hardware.
+
 > **REAL PS VITA OLED (PCH-1000) — NOT AN EMULATOR.** All 16 screenshots in this post were captured during normal gameplay on my physical OLED Vita running RC3, using the game's new built-in screenshot feature. They are original 960×544 PNG captures, not photos of the display or PC/emulator screenshots. That's why they can look so clean. The FPS counter in the top-right corner shows the actual frame rate on the console at the moment of capture, not an average or a guaranteed frame rate.
 
 ## The short version

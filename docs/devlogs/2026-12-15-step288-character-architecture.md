@@ -8,6 +8,12 @@
 
 [Back to project](../../README.md) · [Previous devlog](2026-12-14-step286-engine-progress.md) · [Public release notes](../project/RELEASE-NOTES.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
 
+## What does this mean for the average player?
+
+- **What improved:** Version v0.0.2 added support for five game languages and a new PC preparation tool. Some areas could already feel smooth on a real Vita.
+- **What still needs work:** Fighting guards or meeting several characters could still make the game much slower. Internal combat tests were encouraging, but the earlier crash and freezing problems were not proven fixed.
+- **Availability and testing:** Work started on a faster way to draw characters without changing the original quests, combat or game world. This new work was not a public update yet.
+
 Today v0.0.2 went public with Preparation Tool V3, five-language support and previously tested engine improvements. Thank you to everyone following the project, trying the pre-alpha and reporting problems. I am still working on this alongside nursing school. Tonight, an accidental trip to prison became one of our most useful performance investigations. 🐇
 
 ## The short version — what we actually learned

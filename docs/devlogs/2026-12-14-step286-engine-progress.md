@@ -6,6 +6,12 @@
 
 [Back to README](../../README.md) · [Earlier physical hardware benchmarks (p530)](../technical/BENCHMARK_RESULTS.md) · [Public releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases)
 
+## What does this mean for the average player?
+
+- **What improved:** Work after the first public release was focused on smoother movement, faster loading and less lag around characters. Some short tests were faster, but a real fight with guards could still slow the game badly.
+- **What still needs work:** Support for more game languages, achievements and optional Vita trophies was being developed and tested. These were not all available in the public build yet.
+- **Availability and testing:** At the time, v0.0.1 remained the public download. The newer changes were still under development.
+
 Thank you to everyone who has tried the pre-alpha, shared feedback or followed the project. Getting Oblivion running on a Vita was the first milestone. Making it enjoyable to actually play is the next one.
 
 ## What is STEP286?

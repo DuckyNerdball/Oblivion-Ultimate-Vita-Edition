@@ -6,6 +6,12 @@
 
 [English](2026-12-22-p1126-p1143-development-update.md) · [Deutsch](2026-12-22-p1126-p1143-development-update-de.md) · [Français](2026-12-22-p1126-p1143-development-update-fr.md) · [Italiano](2026-12-22-p1126-p1143-development-update-it.md) · [Español](2026-12-22-p1126-p1143-development-update-es.md)
 
+## Was bedeutet das für normale Spieler?
+
+- **Was besser wurde:** Gespräche mit Charakteren liefen in einem Test auf einer echten Vita mit etwa 24 statt 10 FPS, bei geringerer Bildauflösung. Bestimmte Kämpfe wurden ebenfalls flüssiger, weil entfernte Charaktere mit weniger Details dargestellt werden.
+- **Was noch Arbeit braucht:** Im Freien und im Marktbezirk kommt das Spiel stellenweise nahe an 30 FPS. Charaktererstellung, volle Innenräume, große Gruppen und einige Ladepausen benötigen noch viel Arbeit.
+- **Verfügbarkeit und Tests:** Die OLED absolvierte alle 23 Testsitzungen ohne Absturz. Ein separater Fehler beim Laden von Spielständen wurde noch auf der Slim überprüft. Dies sind Entwicklungsbuilds, kein neuer öffentlicher Download.
+
 Heute liefen zwei unbeaufsichtigte Hardwaretests auf meiner echten PS Vita OLED (PCH-1000): insgesamt 23 Testsitzungen, kein Absturz auf dieser Konsole. Alle zehn Screenshots unten wurden vom Testsystem automatisch mit den Entwicklungsbuilds p1126 / p1143 aufgenommen, nicht im Emulator. Die Anzeige oben rechts zeigt die aktuellen FPS und die durchschnittliche Framezeit der jeweiligen Testreihe. Im normalen Spiel gilt ein 30-FPS-Limit; für diese Messungen ist es aufgehoben.
 
 ## Der Flaschenhals bei Charakteren
@@ -31,6 +37,8 @@ Im Freien und im Marktbezirk liegen wir nahe bei 30 FPS (~26–30 ms pro Frame).
 LOD und Shader-Änderung kombinieren, Charaktere direkt auf der Vita-GPU rendern (wie bei OpenSK) und Oblivions Engine für Quests, Skripte, KI und Spielstände beibehalten, mehr Vorbereitung auf den PC verlagern und die Arbeitsverteilung auf den CPU-Kernen der Vita messen.
 
 ## Screenshots — echte OLED-Hardware
+
+*Die Anzeigen stammen aus einzelnen Testreihen; ihre Werte können von den oben zusammengefassten Vergleichsmessungen abweichen.*
 
 | | |
 | --- | --- |

@@ -4,6 +4,12 @@
 
 [Back to project](../../README.md) · [Previous devlog](2026-12-16-step288-hardware-progress.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
 
+## What does this mean for the average player?
+
+- **What improved:** We found why the game could run out of memory after playing for a while: it was keeping old information it no longer needed. One cause appeared fixed in testing; another involving old character models was still being investigated.
+- **What still needs work:** Several prison tests finished without crashing, and a Market experiment looked promising. A different speed-up made characters disappear, so it was rejected.
+- **Availability and testing:** Long sessions and crowded areas still needed work. These improvements were not in a new public version yet.
+
 ![Imperial City Market District, internal build p805](../images/2026-12-17-step288/01-market-gate-p805.png)
 
 > **Captured on a physical PS Vita OLED — NOT ON AN EMULATOR.** All screenshots in this devlog are original 960×544 PNG captures taken directly on the physical console, not photographs of the display or PC/emulator screenshots. This is why the images look so sharp and clean.

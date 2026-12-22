@@ -6,6 +6,12 @@
 
 [English](2026-12-22-p1126-p1143-development-update.md) · [Deutsch](2026-12-22-p1126-p1143-development-update-de.md) · [Français](2026-12-22-p1126-p1143-development-update-fr.md) · [Italiano](2026-12-22-p1126-p1143-development-update-it.md) · [Español](2026-12-22-p1126-p1143-development-update-es.md)
 
+## Cosa significa per i giocatori?
+
+- **Cosa è migliorato:** In un test su una vera Vita, i dialoghi sono passati da circa 10 a 24 FPS, con un'immagine a risoluzione inferiore. Anche alcuni combattimenti sono diventati più fluidi, disegnando i personaggi lontani con meno dettagli.
+- **Cosa resta da fare:** All'aperto e al mercato, in alcune zone il gioco si avvicina ai 30 FPS. Creazione del personaggio, interni affollati, grandi gruppi e alcuni scatti di caricamento richiedono ancora molto lavoro.
+- **Disponibilità e test:** La OLED ha completato tutte le 23 sessioni di test senza crash. La correzione di un crash distinto al caricamento dei salvataggi era ancora in verifica sulla Slim. Sono build di sviluppo, non un nuovo download pubblico.
+
 Oggi abbiamo eseguito due test hardware non presidiati sulla mia vera PS Vita OLED (PCH-1000): 23 sessioni in totale, nessun crash su quella console. Tutti e dieci gli screenshot qui sotto sono stati catturati automaticamente dal sistema di test con le build di sviluppo p1126 / p1143, non da un emulatore. Il contatore in alto a destra mostra gli FPS in tempo reale e il tempo medio per fotogramma del singolo scenario di test. Normalmente il gioco è limitato a 30 FPS; per queste misurazioni il limite è disattivato.
 
 ## Il collo di bottiglia dei personaggi
@@ -31,6 +37,8 @@ All'aperto e al mercato siamo vicini ai 30 FPS (~26–30 ms per fotogramma). Gli
 Combinare LOD e modifica allo shader, iniziare a disegnare i personaggi direttamente sulla GPU della Vita (stile OpenSK) mantenendo il motore di Oblivion per quest, script, IA e salvataggi, spostare più preparazione sul PC e misurare la distribuzione del lavoro sui core CPU della Vita.
 
 ## Screenshot — vera PS Vita OLED
+
+*I valori mostrati provengono dai singoli scenari di test e possono differire dai risultati comparativi riassunti sopra.*
 
 | | |
 | --- | --- |

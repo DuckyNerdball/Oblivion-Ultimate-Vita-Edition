@@ -6,6 +6,12 @@
 
 [English](2026-12-22-p1126-p1143-development-update.md) · [Deutsch](2026-12-22-p1126-p1143-development-update-de.md) · [Français](2026-12-22-p1126-p1143-development-update-fr.md) · [Italiano](2026-12-22-p1126-p1143-development-update-it.md) · [Español](2026-12-22-p1126-p1143-development-update-es.md)
 
+## ¿Qué significa esto para el jugador?
+
+- **Qué ha mejorado:** Los diálogos pasaron de unos 10 a 24 FPS en una prueba en una Vita real, con una imagen de menor resolución. Algunos combates también se volvieron más fluidos al mostrar los personajes lejanos con menos detalle.
+- **Qué falta por mejorar:** En exteriores y en el mercado, algunas zonas se acercan a 30 FPS. La creación del personaje, interiores llenos, grupos grandes y algunos tirones durante las cargas aún necesitan mucho trabajo.
+- **Disponibilidad y pruebas:** La OLED completó las 23 sesiones de prueba sin fallos. La solución de un fallo distinto al cargar partidas seguía verificándose en la Slim. Son versiones de desarrollo, no una nueva descarga pública.
+
 Hoy hemos realizado dos pruebas de hardware sin supervisión en mi PS Vita OLED real (PCH-1000): 23 sesiones en total, ningún fallo en esa consola. Las diez capturas de abajo fueron tomadas automáticamente por el sistema de pruebas en las compilaciones de desarrollo p1126 / p1143, no en un emulador. El contador de la esquina superior derecha indica los FPS en directo y el tiempo medio por fotograma de cada escenario de prueba. El juego normalmente está limitado a 30 FPS; estas mediciones se realizan sin límite.
 
 ## El cuello de botella de los personajes
@@ -31,6 +37,8 @@ En exteriores y en el mercado estamos cerca de 30 FPS (~26–30 ms por fotograma
 Combinar LOD y cambio de shader, empezar a dibujar los personajes directamente en la GPU de Vita (al estilo OpenSK) conservando el motor de Oblivion para misiones, scripts, IA y partidas guardadas, trasladar más preparación al PC y medir cómo se reparte el trabajo entre los núcleos de CPU de Vita.
 
 ## Capturas — PS Vita OLED real
+
+*Los valores del contador corresponden a escenarios de prueba individuales y pueden diferir de las mediciones comparativas resumidas arriba.*
 
 | | |
 | --- | --- |

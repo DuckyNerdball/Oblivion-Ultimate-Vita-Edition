@@ -8,6 +8,12 @@
 
 [Accueil](../languages/FR.md) · [Technique et performances](../languages/FR-TECHNICAL.md) · [Notes de version](../languages/FR-RELEASE.md)
 
+## Qu'est-ce que cela change pour les joueurs ?
+
+- **Ce qui s'améliore:** La v0.0.2 apportait cinq langues de jeu et un nouvel outil de préparation sur PC. Certaines zones étaient déjà fluides sur une vraie Vita.
+- **Ce qui reste à faire:** Les combats contre les gardes ou les rencontres avec plusieurs personnages pouvaient encore ralentir fortement le jeu. Les tests de combat internes étaient encourageants, mais les anciens plantages et blocages n'étaient pas encore considérés comme résolus.
+- **Disponibilité et tests:** Le travail a commencé pour afficher les personnages plus rapidement sans changer les quêtes, les combats ni le monde d'origine. Ces nouveautés n'étaient pas encore une mise à jour publique.
+
 La v0.0.2 est sortie aujourd’hui avec l’outil V3, cinq langues et les améliorations déjà testées. Merci à la communauté ! Une visite imprévue en prison est devenue un excellent indice pour l’optimisation. 🐇
 
 ## Ce que les tests sur console ont montré
