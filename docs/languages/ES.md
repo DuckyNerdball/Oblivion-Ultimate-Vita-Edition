@@ -17,11 +17,13 @@
 
 </div>
 
-**📢 Última actualización de desarrollo — 21.12.2026**
+**📢 Última actualización de desarrollo — 22.12.2026**
 
-[**Lee el diario p1067 y mira las 9 capturas de una OLED real**](../devlogs/2026-12-21-p1067-development-update-es.md)
+[**Lee el diario p1126 / p1143 y mira las 10 capturas de una OLED real**](../devlogs/2026-12-22-p1126-p1143-development-update-es.md)
 
-*Compilación interna de desarrollo p1067: mejoras de rendimiento medidas, cargas de puertas más rápidas y pruebas de estabilidad. No es una nueva versión pública.*
+*Compilaciones de desarrollo p1126 / p1143 · Resolución de diálogos, LOD de personajes y pruebas en hardware real · No es una nueva versión pública.*
+
+[Diario anterior — p1067](../devlogs/2026-12-21-p1067-development-update-es.md)
 
 
 **Actualización de estabilidad — 20.12.2026**

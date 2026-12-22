@@ -2,7 +2,7 @@
 
 *Internal development build p1067 · Not a public release · No release date announced*
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-20-v0.0.3-stability-release.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-20-v0.0.3-stability-release.md) · [Next devlog](2026-12-22-p1126-p1143-development-update.md)
 
 [English](2026-12-21-p1067-development-update.md) · [Deutsch](2026-12-21-p1067-development-update-de.md) · [Français](2026-12-21-p1067-development-update-fr.md) · [Italiano](2026-12-21-p1067-development-update-it.md) · [Español](2026-12-21-p1067-development-update-es.md)
 

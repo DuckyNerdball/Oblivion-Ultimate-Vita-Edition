@@ -16,11 +16,11 @@
 
 **v0.0.3 — Unstable Pre-Alpha (p983) · December 20, 2026**
 
-**📢 Latest Development Update — December 21, 2026**
+**📢 Latest Development Update — December 22, 2026**
 
-[**Click here to see the p1067 development update and 9 real OLED screenshots**](docs/devlogs/2026-12-21-p1067-development-update.md)
+[**Read the p1126 / p1143 development update and see 10 real OLED screenshots**](docs/devlogs/2026-12-22-p1126-p1143-development-update.md)
 
-*Development build p1067 · Hardware-tested performance work and faster door loads · Not a public release.*
+*Development builds p1126 / p1143 · Dialogue resolution, actor LOD and real-hardware testing · Not a public release.*
 
 [English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
 
@@ -234,6 +234,7 @@ Please include your Vita model, port version, original PC edition and language, 
 
 ## Development log
 
+- **December 22 — p1126 / p1143:** [Character rendering, measured dialogue and fight improvements, stability work and 10 real OLED screenshots](docs/devlogs/2026-12-22-p1126-p1143-development-update.md). Internal development, not a new release.
 - **December 21 — p1067:** [Hands-on OLED gameplay, measured performance improvements, stability testing and 9 real hardware screenshots](docs/devlogs/2026-12-21-p1067-development-update.md). Internal development, not a new release.
 - **December 20 — v0.0.3 / p983:** [Stability release, hardware tests and 15 original OLED/Slim screenshots](docs/devlogs/2026-12-20-v0.0.3-stability-release.md). [Download](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.3).
 - **December 19 — HW-25 (p966) and RC5 (p983):** [Measured frame-time savings on real OLED hardware, comparison screenshots and the road to v0.0.3](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md). Internal development, not a new release.

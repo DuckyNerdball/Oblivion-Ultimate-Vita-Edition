@@ -2,7 +2,7 @@
 
 *Interner Entwicklungsbuild p1067 · Keine öffentliche Version · Kein Veröffentlichungstermin angekündigt*
 
-[Zurück zum Projekt](../languages/DE.md) · [Vorheriges Devlog (Englisch)](2026-12-20-v0.0.3-stability-release.md)
+[Zurück zum Projekt](../languages/DE.md) · [Vorheriges Devlog (Englisch)](2026-12-20-v0.0.3-stability-release.md) · [Nächstes Devlog](2026-12-22-p1126-p1143-development-update-de.md)
 
 [English](2026-12-21-p1067-development-update.md) · [Deutsch](2026-12-21-p1067-development-update-de.md) · [Français](2026-12-21-p1067-development-update-fr.md) · [Italiano](2026-12-21-p1067-development-update-it.md) · [Español](2026-12-21-p1067-development-update-es.md)
 

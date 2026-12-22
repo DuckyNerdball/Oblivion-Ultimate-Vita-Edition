@@ -17,11 +17,13 @@
 
 </div>
 
-**📢 Aktuelles Entwicklungsupdate — 21.12.2026**
+**📢 Aktuelles Entwicklungsupdate — 22.12.2026**
 
-[**Zum p1067-Entwicklungsupdate und zu 9 echten OLED-Screenshots**](../devlogs/2026-12-21-p1067-development-update-de.md)
+[**Zum Entwicklungsupdate p1126 / p1143 und zu 10 echten OLED-Screenshots**](../devlogs/2026-12-22-p1126-p1143-development-update-de.md)
 
-*Interner Entwicklungsbuild p1067: gemessene Leistungsverbesserungen, schnellere Türladezeiten und Stabilitätstests. Keine neue öffentliche Version.*
+*Entwicklungsbuilds p1126 / p1143 · Dialogauflösung, Charakter-LOD und Tests auf echter Hardware · Keine neue öffentliche Version.*
+
+[Vorheriges Devlog — p1067](../devlogs/2026-12-21-p1067-development-update-de.md)
 
 
 **Stabilitätsupdate — 20.12.2026**
