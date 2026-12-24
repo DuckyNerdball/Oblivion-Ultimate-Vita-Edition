@@ -7,6 +7,7 @@ body:
       value: |
         Thanks for trying Oblivion – Ultimate Vita Edition! 🐇
         This is an experimental hobby project. Reports are welcome, but fixes or replies are not guaranteed.
+        You must use your own legally obtained copy of the original 2006 PC game. Do not request or share original game files, pre-converted game data or unauthorized download links. Such issues and comments will be removed.
         Please check existing issues and the [installation guide](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/blob/main/INSTALLATION.md) first.
   - type: dropdown
     id: category

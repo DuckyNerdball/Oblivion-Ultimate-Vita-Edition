@@ -5,6 +5,15 @@
 
 *Bringing Cyrodiil to PlayStation Vita.*
 
+</div>
+
+> [!WARNING]
+> **A legally obtained copy of the original 2006 PC game is required.** Use your own game files (e.g. Steam, GOG or a physical PC copy). The port does not include original game data. See the [installation and compatibility guide](INSTALLATION.md) for tested editions.
+>
+> Do not request or share original game files, pre-converted game data or unauthorized download links. Such issues and comments will be removed. Official port downloads and legitimate game store links are welcome.
+
+<div align="center">
+
 <img src="docs/images/v0.0.1/vita%20menu%20screen%20with%20cover.png" width="780" alt="Oblivion running on the developer's physical PS Vita, p513">
 
 ![Platform](https://img.shields.io/badge/Platform-PS_Vita-244b80?style=flat-square)

@@ -5,6 +5,15 @@
 
 *Cyrodiil sulla tua PlayStation Vita.*
 
+</div>
+
+> [!WARNING]
+> **È necessaria una copia del gioco PC originale del 2006 ottenuta legalmente.** Usa i tuoi file di gioco (ad esempio Steam, GOG o una copia fisica per PC). Il port non include dati del gioco originale. Consulta la [guida all’installazione e alla compatibilità](IT-INSTALLATION.md) per le edizioni testate.
+>
+> Non richiedere né condividere file del gioco originale, dati di gioco già convertiti o link di download non autorizzati. Le segnalazioni e i commenti di questo tipo verranno rimossi. I download ufficiali del port e i link a negozi di giochi legittimi sono benvenuti.
+
+<div align="center">
+
 <img src="../images/v0.0.1/vita%20menu%20screen%20with%20cover.png" width="720" alt="Foto originale della PS Vita fisica con p513">
 
 **v0.0.3 · p983 · Pre-Alpha · 20.12.2026**
