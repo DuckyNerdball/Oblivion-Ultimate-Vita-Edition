@@ -46,9 +46,11 @@ PS Vita OLED física (p530), ARM 444 MHz / GPU 222 MHz, bus 222 MHz, crossbar 16
 
 Las mejoras A/B p530 son combinadas, no solo GXM. Rindir al 50%: 46,1 → 33,0 ms/fotograma (+39,6% FPS). En p530 (IA congelada), la espera GPU en Rindir al pasar del 100% al 50% bajó de 82,9 a 0,4 ms: espera CPU en llamadas GXM, no tiempo directo de GPU. Mercado 50%: IA congelada/activa 28,1 → 39,9 ms. Exterior 50%, IA activa: 32,1 FPS medios pero 1% low 8,7 FPS. Glenroy excluido de comparación entre builds: p513 187 draws/62.832 triángulos, p530 1.059/404.606, cargas distintas. Verificar cámara, actores, escala y equivalencia visual. 107/107 segmentos terminados no validan todo el juego. FPS emulador ≠ consola. 30 FPS = 33,3 ms, 40 FPS = 25 ms, 60 FPS = 16,7 ms.
 
+**Nueva prueba — 25 de diciembre (p1300):** las habitaciones se dibujan directamente en el chip gráfico de la Vita con datos preparados en el PC. Misma vista de una tienda sin personajes visibles: 42,0 → 17,3 ms por fotograma (unos 24 → 58 FPS), a resolución nativa y sin límite de FPS. Los personajes y exteriores siguen usando el sistema anterior. [Diario e imágenes comparativas](../devlogs/2026-12-25-p1300-native-renderer-es.md). No es una nueva versión pública.
+
 ## Dirección del desarrollo
 
-Primero 30 FPS estables, después más donde el hardware lo permita. Prioridades: gráficos correctos, coste de personajes/animaciones, draws redundantes, visibilidad, memoria, streaming, guardado, misiones, DLC y audio. Las pruebas estáticas controladas y dinámicas se complementan. Validación física antes de afirmar mejoras; sin fechas ni garantías.
+Primero 30 FPS estables; a largo plazo, 60 FPS estables a resolución nativa si el hardware lo permite. Prioridades: gráficos correctos, coste de personajes/animaciones, draws redundantes, visibilidad, memoria, streaming, guardado, misiones, DLC y audio. Las pruebas estáticas controladas y dinámicas se complementan. Validación física antes de afirmar mejoras; sin fechas ni garantías.
 
 [Informe original inglés (opcional): BENCHMARK_RESULTS.md](../technical/BENCHMARK_RESULTS.md) · [Informe original inglés (opcional): TECHNICAL-GLOSSARY.md](../technical/TECHNICAL-GLOSSARY.md) · [Notas de versión y descargas](ES-RELEASE.md)
 

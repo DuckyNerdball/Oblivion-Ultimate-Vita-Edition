@@ -46,9 +46,11 @@ PS Vita OLED fisica (p530), ARM 444 MHz / GPU 222 MHz, bus 222 MHz, crossbar 166
 
 I guadagni A/B p530 sono combinati, non solo GXM. Rindir 50%: 46,1 → 33,0 ms/frame (+39,6% FPS). Su p530 (IA bloccata), l’attesa GPU a Rindir passando da 100% a 50% è scesa da 82,9 a 0,4 ms: attesa CPU nelle chiamate GXM, non tempo GPU diretto. Mercato 50%: IA bloccata/attiva 28,1 → 39,9 ms. Esterno 50%, IA attiva: 32,1 FPS medi ma 1% low 8,7 FPS. Glenroy escluso dal confronto fra build: p513 187 draw/62.832 triangoli, p530 1.059/404.606, carichi diversi. Verificare camera, attori, scala ed equivalenza visiva. 107/107 segmenti completati non validano tutto il gioco. FPS emulatore ≠ console. 30 FPS = 33,3 ms, 40 FPS = 25 ms, 60 FPS = 16,7 ms.
 
+**Nuovo test — 25 dicembre (p1300):** gli ambienti interni sono disegnati direttamente dal chip grafico della Vita usando dati preparati sul PC. Stessa vista del negozio senza personaggi visibili: 42,0 → 17,3 ms per frame (circa 24 → 58 FPS) alla risoluzione nativa, senza limite FPS. Personaggi ed esterni usano ancora il sistema precedente. [Diario e immagini di confronto](../devlogs/2026-12-25-p1300-native-renderer-it.md). Nessuna nuova release pubblica.
+
 ## Direzione dello sviluppo
 
-Prima 30 FPS stabili, poi di più dove l’hardware lo permette. Priorità: grafica corretta, costi personaggi/animazioni, draw ridondanti, visibilità, memoria, streaming, salvataggi, missioni, DLC e audio. Test statici controllati e dinamici si completano. Validazione fisica prima di dichiarare guadagni; nessuna data o garanzia.
+Prima 30 FPS stabili; a lungo termine 60 FPS stabili alla risoluzione nativa, se l’hardware lo permette. Priorità: grafica corretta, costi personaggi/animazioni, draw ridondanti, visibilità, memoria, streaming, salvataggi, missioni, DLC e audio. Test statici controllati e dinamici si completano. Validazione fisica prima di dichiarare guadagni; nessuna data o garanzia.
 
 [Rapporto originale inglese (facoltativo): BENCHMARK_RESULTS.md](../technical/BENCHMARK_RESULTS.md) · [Rapporto originale inglese (facoltativo): TECHNICAL-GLOSSARY.md](../technical/TECHNICAL-GLOSSARY.md) · [Note di versione e download](IT-RELEASE.md)
 

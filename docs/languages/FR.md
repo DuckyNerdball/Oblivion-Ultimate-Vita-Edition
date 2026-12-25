@@ -5,6 +5,10 @@
 
 *Cyrodiil sur votre PlayStation Vita.*
 
+[English](../../README.md) · [Deutsch](DE.md) · [Français](FR.md) · [Italiano](IT.md) · [Español](ES.md)
+
+[Accueil](FR.md) · [Installation](FR-INSTALLATION.md) · [FAQ](FR-FAQ.md) · [Problèmes connus](FR-KNOWN-ISSUES.md) · [Mise à jour / retour arrière](FR-UPGRADE.md) · [Notes de version et téléchargements](FR-RELEASE.md) · [Technique et performances](FR-TECHNICAL.md) · [Crédits et historique](FR-CREDITS.md)
+
 </div>
 
 > [!WARNING]
@@ -19,10 +23,6 @@
 **v0.0.3 · p983 · Pre-Alpha · 20.12.2026**
 
 [Télécharger la version v0.0.3](FR-RELEASE.md)
-
-[Accueil](FR.md) · [Installation](FR-INSTALLATION.md) · [FAQ](FR-FAQ.md) · [Problèmes connus](FR-KNOWN-ISSUES.md) · [Mise à jour / retour arrière](FR-UPGRADE.md) · [Notes de version et téléchargements](FR-RELEASE.md) · [Technique et performances](FR-TECHNICAL.md) · [Crédits et historique](FR-CREDITS.md)
-
-[English](../../README.md) · [Deutsch](DE.md) · [Français](FR.md) · [Italiano](IT.md) · [Español](ES.md)
 
 </div>
 
@@ -54,13 +54,13 @@ Documentation v0.0.3 (p983). L’interface GitHub, les vidéos externes et les r
 
 ## À propos
 
-Oblivion fonctionne nativement sur PS Vita (ARMv7), sans streaming, Remote Play ni émulation de l’exécutable Windows. Remastered et le prototype PSP annulé ne sont pas pris en charge. C’est le premier projet de portage de Patrick, développé parallèlement à ses études en soins infirmiers, sans promesse de support ni calendrier. 🐇
+Oblivion fonctionne nativement sur PS Vita (ARMv7), sans streaming, Remote Play ni émulation de l’exécutable Windows. Remastered et le prototype PSP annulé ne sont pas pris en charge. C’est mon premier projet de portage, sur lequel je travaille en parallèle de mes études en soins infirmiers. Je veux qu’Oblivion garde son identité. 🐇
 
 ### Mon objectif à long terme
 
-La pré-alpha actuelle est instable et peut souffrir de faibles fréquences d’images, de plantages et de longs chargements. Une preuve de faisabilité est une étape précieuse pour tout portage homebrew, mais je ne compte pas m’y arrêter. **Mon objectif à long terme est de terminer le portage et d’atteindre au minimum 30 FPS stables en jeu normal sur une véritable PS Vita, y compris dans les scènes exigeantes avec de nombreux PNJ et pendant les combats.**
+**Premier objectif : 30 FPS stables en jeu normal, y compris les combats et les foules. À terme, je vise 60 FPS stables en pleine résolution si la Vita le permet.**
 
-Je poursuis des études en soins infirmiers en parallèle du projet, et le temps que je peux consacrer au développement varie. L’absence de garantie de support ou de mises à jour reflète simplement ma volonté d’être honnête quant à mes engagements, et non un manque d’ambition pour terminer le projet. Je ne peux garantir ni date d’achèvement, ni versions régulières, ni support continu, ni l’atteinte de cet objectif de performance. Je souhaite continuer à y travailler dans la mesure où mon temps et la faisabilité technique le permettent.
+Le [test de Noël avec p1300](../devlogs/2026-12-25-p1300-native-renderer-fr.md) est encourageant, mais il s’agit d’un build de développement. La pré-alpha publique reste instable. J’y travaille quand je peux, sans promettre de date, de calendrier d’assistance ni de performances.
 
 ## Nouveautés
 

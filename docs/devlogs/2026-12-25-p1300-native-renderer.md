@@ -8,8 +8,8 @@
 
 ## What does this mean for the average player?
 
-- **What improved:** The same shop view without visible NPCs went from about 24 to 58 FPS at full resolution on real hardware.
-- **What still needs work:** Characters, black-room bugs and outdoor performance still need work.
+- **What improved:** The same shop view without visible characters went from about 24 to 58 FPS at full resolution on real hardware.
+- **What still needs work:** People nearby still make the game slow down; some first-person views go black, and outdoor areas still need work.
 - **Availability:** Development only, not a download. Steady 60 FPS is the goal.
 
 Merry Christmas! 🎄 The Vita's Christmas present: a new way to draw Oblivion's world.

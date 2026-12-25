@@ -36,6 +36,8 @@
 
 **Is 30 FPS guaranteed?** No. Some scenes reach about 30 FPS, but crowded scenes can be much slower. See [physical benchmark data](../technical/BENCHMARK_RESULTS.md). Emulator frame rates are not physical measurements.
 
+**Does the game run at 60 FPS now?** Not in the public build. In the p1300 development test, the same shop view without visible characters went from about 24 to 58 FPS at full resolution with the cap removed for measurement. Characters and outdoor areas still need work. [See the Christmas development update](../devlogs/2026-12-25-p1300-native-renderer.md). Steady 60 FPS is an aim, not a promise.
+
 **What does 50% render scale mean?** The 3D scene is rendered at reduced resolution and upscaled to the 960×544 display. It can improve performance but reduces detail.
 
 **Where can I report problems?** [GitHub Issues](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/new?template=bug_report.yml). Include your hardware, version, PC edition/language and reproduction steps. Review logs for private data and never upload original game files.

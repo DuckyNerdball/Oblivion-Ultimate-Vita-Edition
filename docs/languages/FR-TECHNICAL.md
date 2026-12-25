@@ -46,9 +46,11 @@ PS Vita OLED physique (p530), ARM 444 MHz / GPU 222 MHz, bus 222 MHz, crossbar 1
 
 Les gains A/B p530 sont combinés, pas uniquement GXM. Rindir à 50% : 46,1 → 33,0 ms/image (+39,6% FPS). Sur p530 (IA figée), l’attente GPU à Rindir est passée de 82,9 à 0,4 ms en passant de 100% à 50% : attente CPU dans GXM, pas temps d’exécution GPU direct. Marché à 50% : IA figée/active 28,1 → 39,9 ms. Extérieur à 50%, IA active : moyenne 32,1 FPS mais 1% low 8,7 FPS. Glenroy exclu du comparatif inter-build : p513 187 draws/62 832 triangles, p530 1 059/404 606, charges différentes. Vérifier caméra, acteurs, échelle et équivalence visuelle. 107/107 segments déclarés terminés ne valident pas tout le jeu. FPS émulateur ≠ console. 30 FPS = 33,3 ms, 40 FPS = 25 ms, 60 FPS = 16,7 ms.
 
+**Nouveau test — 25 décembre (p1300) :** les pièces sont dessinées directement par la puce graphique de la Vita à partir de données préparées sur PC. Même vue d’une boutique sans personnage visible : 42,0 → 17,3 ms/image (environ 24 → 58 FPS) en pleine résolution, sans limite de FPS. Les personnages et les extérieurs utilisent encore l’ancien système. [Journal et images comparatives](../devlogs/2026-12-25-p1300-native-renderer-fr.md). Pas de nouvelle version publique.
+
 ## Orientations du développement
 
-30 FPS stables d’abord, puis davantage si le matériel le permet. Priorités : rendu correct, coût des personnages et animations, commandes redondantes, visibilité, mémoire, streaming, sauvegardes, quêtes, DLC et audio. Les tests statiques contrôlés et dynamiques se complètent. Validation sur console avant toute revendication de gain ; aucun calendrier ni garantie.
+30 FPS stables d’abord ; à terme, 60 FPS stables en pleine résolution si le matériel le permet. Priorités : rendu correct, coût des personnages et animations, commandes redondantes, visibilité, mémoire, streaming, sauvegardes, quêtes, DLC et audio. Les tests statiques contrôlés et dynamiques se complètent. Validation sur console avant toute revendication de gain ; aucun calendrier ni garantie.
 
 [Rapport original anglais (facultatif): BENCHMARK_RESULTS.md](../technical/BENCHMARK_RESULTS.md) · [Rapport original anglais (facultatif): TECHNICAL-GLOSSARY.md](../technical/TECHNICAL-GLOSSARY.md) · [Notes de version et téléchargements](FR-RELEASE.md)
 

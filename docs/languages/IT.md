@@ -5,6 +5,10 @@
 
 *Cyrodiil sulla tua PlayStation Vita.*
 
+[English](../../README.md) · [Deutsch](DE.md) · [Français](FR.md) · [Italiano](IT.md) · [Español](ES.md)
+
+[Home](IT.md) · [Installazione](IT-INSTALLATION.md) · [FAQ](IT-FAQ.md) · [Problemi noti](IT-KNOWN-ISSUES.md) · [Aggiornamento / rollback](IT-UPGRADE.md) · [Note di versione e download](IT-RELEASE.md) · [Tecnica e prestazioni](IT-TECHNICAL.md) · [Crediti e storia](IT-CREDITS.md)
+
 </div>
 
 > [!WARNING]
@@ -19,10 +23,6 @@
 **v0.0.3 · p983 · Pre-Alpha · 20.12.2026**
 
 [Scarica la versione v0.0.3](IT-RELEASE.md)
-
-[Home](IT.md) · [Installazione](IT-INSTALLATION.md) · [FAQ](IT-FAQ.md) · [Problemi noti](IT-KNOWN-ISSUES.md) · [Aggiornamento / rollback](IT-UPGRADE.md) · [Note di versione e download](IT-RELEASE.md) · [Tecnica e prestazioni](IT-TECHNICAL.md) · [Crediti e storia](IT-CREDITS.md)
-
-[English](../../README.md) · [Deutsch](DE.md) · [Français](FR.md) · [Italiano](IT.md) · [Español](ES.md)
 
 </div>
 
@@ -54,13 +54,13 @@ Documentazione v0.0.3 (p983). Interfaccia GitHub, video esterni e resoconti stor
 
 ## Il progetto
 
-Oblivion gira nativamente su PS Vita (ARMv7), senza streaming, Remote Play o emulazione dell’eseguibile Windows. Remastered e il prototipo PSP cancellato non sono supportati. È il primo progetto di porting di Patrick, sviluppato mentre studia infermieristica, senza promesse di assistenza o date di rilascio. 🐇
+Oblivion gira nativamente su PS Vita (ARMv7), senza streaming, Remote Play o emulazione dell’eseguibile Windows. Remastered e il prototipo PSP cancellato non sono supportati. È il mio primo progetto di porting, a cui lavoro mentre studio infermieristica. Voglio che Oblivion rimanga fedele a sé stesso. 🐇
 
 ### Il mio obiettivo a lungo termine
 
-L’attuale pre-alpha è instabile e può presentare frame rate bassi, crash e lunghi caricamenti. Una prova di fattibilità è un traguardo importante per qualsiasi porting homebrew, ma non intendo fermarmi lì. **Il mio obiettivo a lungo termine è completare il porting e raggiungere almeno 30 FPS stabili durante il normale gameplay su una vera PS Vita, anche nelle scene impegnative con molti PNG e durante i combattimenti.**
+**Primo obiettivo: 30 FPS stabili durante il gioco normale, anche con folla e combattimenti. A lungo termine punto a 60 FPS stabili alla risoluzione nativa, se la Vita lo permette.**
 
-Studio infermieristica parallelamente al progetto, quindi il tempo che posso dedicare allo sviluppo varia. L’avvertenza sull’assenza di garanzie di assistenza e aggiornamenti riflette il mio desiderio di essere onesto riguardo agli impegni che posso realisticamente mantenere, non una mancanza di ambizione nel completare il progetto. Non posso garantire una data di completamento, pubblicazioni regolari, assistenza continuativa o il raggiungimento dell’obiettivo prestazionale. Intendo continuare a lavorarci compatibilmente con il tempo a disposizione e la fattibilità tecnica.
+Il [test di Natale con p1300](../devlogs/2026-12-25-p1300-native-renderer-it.md) è incoraggiante, ma riguarda un build di sviluppo. La pre-alpha pubblica resta instabile. Ci lavoro quando posso, senza promettere date, assistenza regolare o prestazioni.
 
 ## Novità
 

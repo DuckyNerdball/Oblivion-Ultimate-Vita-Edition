@@ -46,9 +46,11 @@ Reale PS Vita OLED (p530), ARM 444 MHz / GPU 222 MHz, Bus 222 MHz, Crossbar 166 
 
 Die p530-A/B-Gewinne sind kombiniert, nicht nur GXM. Rindir bei 50%: 46,1 → 33,0 ms/Frame (+39,6% FPS). Bei p530 (AI eingefroren) sank die GPU-Wartezeit in Rindir beim Wechsel von 100% auf 50% von 82,9 auf 0,4 ms; das ist CPU-Wartezeit in GXM, keine direkte GPU-Ausführungszeit. Markt bei 50%: AI aus/an 28,1 → 39,9 ms. Draußen bei 50% mit aktiver AI: 32,1 FPS im Mittel, aber 1%-Low 8,7 FPS. Glenroy ist aus dem Cross-Build-Vergleich ausgeschlossen: p513 187 Draws/62.832 Dreiecke, p530 1.059/404.606, also nicht vergleichbar. Unterschiedliche Kamera-/Akteurzustände, Render-Skalen und Bildqualität beachten. 107/107 gemeldete Benchmarksegmente bedeuten keine ganze Spielvalidierung. Emulator-FPS sind keine Hardware-FPS. 30 FPS = 33,3 ms, 40 FPS = 25 ms, 60 FPS = 16,7 ms.
 
+**Neuer Test — 25. Dezember (p1300):** Räume werden mit auf dem PC vorbereiteten Daten direkt vom Grafikchip der Vita gezeichnet. Dieselbe Ladenansicht ohne sichtbare Figuren: 42,0 → 17,3 ms pro Bild (ca. 24 → 58 FPS) bei voller Auflösung, ohne FPS-Limit. Figuren und Außenbereiche nutzen noch den alten Renderer. [Entwicklungsupdate und Vergleichsbilder](../devlogs/2026-12-25-p1300-native-renderer-de.md). Kein öffentliches Release.
+
 ## Entwicklungsrichtung
 
-Zuerst stabile 30 FPS, danach höhere Bildraten, wo die Hardware es zulässt. Prioritäten: korrekte Grafik, NPC-/Animationskosten, redundante Draws, Sichtbarkeit, Speicher und Streaming, Save/Load, Quests, DLCs und Audio. Kontrollierte stationäre und dynamische Tests ergänzen sich. Neue Experimente brauchen physische Validierung; keine Garantie oder Termine.
+Zuerst stabile 30 FPS, langfristig stabile 60 FPS bei voller Auflösung, wenn die Hardware es zulässt. Prioritäten: korrekte Grafik, NPC-/Animationskosten, redundante Draws, Sichtbarkeit, Speicher und Streaming, Save/Load, Quests, DLCs und Audio. Kontrollierte stationäre und dynamische Tests ergänzen sich. Neue Experimente brauchen physische Validierung; keine Garantie oder Termine.
 
 [Englischer Originalbericht (optional): BENCHMARK_RESULTS.md](../technical/BENCHMARK_RESULTS.md) · [Englischer Originalbericht (optional): TECHNICAL-GLOSSARY.md](../technical/TECHNICAL-GLOSSARY.md) · [Versionshinweise & Downloads](DE-RELEASE.md)
 

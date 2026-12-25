@@ -12,6 +12,7 @@ Documentazione v0.0.3 (p983). Interfaccia GitHub, video esterni e resoconti stor
 | Domanda | Risposta |
 | --- | --- |
 | Funziona a 30 FPS? | Alcune scene raggiungono circa 30 FPS, altre sono più lente, soprattutto con folla, luci e combattimenti. 30 FPS stabili sono un obiettivo. |
+| Ora il gioco gira a 60 FPS? | No. Nel build di sviluppo p1300, la stessa vista del negozio senza personaggi visibili è passata da circa 24 a 58 FPS alla risoluzione nativa. Personaggi ed esterni restano impegnativi. Non è un aggiornamento della v0.0.3. [Dettagli](../devlogs/2026-12-25-p1300-native-renderer-it.md). |
 | Cos’è GXM? | Accesso più diretto al chip grafico della Vita. |
 | Risoluzione adattiva? | La risoluzione 3D può diminuire per migliorare le prestazioni; l’immagine viene ingrandita sul display. |
 | Cache shader? | Riutilizza programmi grafici già preparati. |

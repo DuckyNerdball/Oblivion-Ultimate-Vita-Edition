@@ -12,6 +12,7 @@ Dokumentation für v0.0.3 (p983). GitHub selbst, externe Videos und die historis
 | Frage | Antwort |
 | --- | --- |
 | Läuft es mit 30 FPS? | In manchen Szenen ja, aber nicht durchgehend. Menschenmengen, Beleuchtung und Kämpfe können deutlich langsamer sein. Stabile 30 FPS sind ein Ziel. |
+| Läuft das Spiel jetzt mit 60 FPS? | Nein. Im Entwicklungsbuild p1300 stieg dieselbe Ladenansicht ohne sichtbare Figuren von etwa 24 auf 58 FPS bei voller Auflösung. Figuren und Außenbereiche bleiben problematisch. Das ist kein Update für v0.0.3. [Details](../devlogs/2026-12-25-p1300-native-renderer-de.md). |
 | Was ist GXM? | Direktere Nutzung des Grafikchips der Vita. |
 | Was ist adaptive Auflösung? | Die 3D-Auflösung kann sinken, um die Leistung zu verbessern; das Bild wird auf das Display hochskaliert. |
 | Was ist ein Shader-Cache? | Bereits vorbereitete Grafikprogramme werden wiederverwendet. |

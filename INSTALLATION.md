@@ -6,6 +6,8 @@
 
 This guide describes v0.0.3 (p983). Check [Releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) for actual download availability. This is the original 2006 PC game, not Remastered or the cancelled PSP prototype.
 
+**Already have a compatible PC copy and a homebrew-enabled Vita?** Start with [Method A: Windows preparation](#method-a--automatic-windows-preparation-recommended-physically-tested).
+
 ## Requirements and compatibility
 
 | Edition / platform | Status |
@@ -52,14 +54,14 @@ These identifiers document the tested reference, not a requirement to obtain tha
 
 [Watch the community installation tutorial on YouTube](https://youtu.be/Qo_b254JDtw).
 
-A huge thank you to [**ALEX IS A DEAD MAN** (@ALEX-IS-DEAD-MAN)](https://www.youtube.com/@ALEX-IS-DEAD-MAN) for taking the time to make such a detailed, professional installation guide for our PS Vita community! Full video credit goes to Alex, the creator of this independent community tutorial. Alex also mentions in his video that he originally reported the Windows preparation tool issue ([GitHub issue #1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1)), which helped us identify a missing-drive handling problem. Thank you for the early feedback as well! For current requirements and downloads, please follow this official written guide and the project's GitHub releases.
+Thanks to [**ALEX IS A DEAD MAN** (@ALEX-IS-DEAD-MAN)](https://www.youtube.com/@ALEX-IS-DEAD-MAN) for this independent installation tutorial and for reporting the original preparation-tool issue ([GitHub issue #1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1)). His report helped identify a missing-drive handling problem. Use this written guide for current requirements and downloads.
 
 ### Method A — Automatic Windows preparation (recommended, physically tested)
 
 1. Back up existing saves, achievements and configuration.
 2. Install the original PC game through Steam. Its typical location is `C:\Program Files (x86)\Steam\steamapps\common\Oblivion`, but libraries can be elsewhere.
 3. Download the [VPK](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Ultimate-Vita-Edition-v0.0.3.vpk) and [Windows Preparation Tool 3.1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Windows-Preparation-Tool-3.1.zip) from the [v0.0.3 release](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.3). Keep `Prepare Oblivion for PS Vita.cmd`, `prepare.ps1` and `known-files.txt` together. The file check warns about unknown files but does not block preparation. Movies are not converted by default. Run the CMD file and follow its instructions. It prepares your local files; it does not supply the game.
-4. In VitaShell, connect by USB or FTP and copy the prepared data folder to the root of ux0. Avoid extra nested folders:
+4. In VitaShell, connect by USB or FTP and copy the prepared `oblivion` folder into `ux0:data/`. Check that `ux0:data/oblivion/Data/Oblivion.esm` exists. Avoid extra nested folders:
 
 ```text
 ux0:data/oblivion/

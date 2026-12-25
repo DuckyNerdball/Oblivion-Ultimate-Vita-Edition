@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Historical snapshot — December 15, 2026.** The text and release references below describe the project at that date. For current downloads and installation instructions, return to the [project homepage](../../README.md) or [all releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases).
+
 <div align="center">
 
 # THE ELDER SCROLLS IV: OBLIVION
@@ -11,9 +14,9 @@
 ![Hardware milestone](https://img.shields.io/badge/Hardware_milestone-p589-39734d?style=for-the-badge)
 [![Public release](https://img.shields.io/badge/Public_release-v0.0.2-244b80?style=for-the-badge)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
 
-[![Download latest public release](https://img.shields.io/badge/DOWNLOAD-LATEST_PUBLIC_RELEASE-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
+[![Historical release v0.0.2](https://img.shields.io/badge/HISTORICAL_RELEASE-v0.0.2-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2)
 
-**v0.0.2 — Unstable Pre-Alpha (p589) · Available now!**
+**v0.0.2 — Unstable Pre-Alpha (p589) · December 15, 2026 (historical)**
 
 *Original PC game files required. Read the [installation guide](../../INSTALLATION.md) before downloading.*
 

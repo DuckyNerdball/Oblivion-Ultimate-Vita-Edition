@@ -4,12 +4,16 @@
 
 [Home](../../README.md) · [Physical benchmarks](BENCHMARK_RESULTS.md) · [Development archive](../project/DEVELOPMENT-HISTORY.md)
 
-These explanations describe technologies and engineering directions, not a claim that every optimization is already released.
+These explanations describe technologies and engineering directions, not a claim that every optimization is already released. See the [p1300 development update](../devlogs/2026-12-25-p1300-native-renderer.md) for the latest interior-rendering experiment.
 
 | Term | Plain-language explanation | Technical meaning |
 | --- | --- | --- |
 | Native ARMv7 | Runs directly on the Vita rather than streaming from a PC. | Engine code compiled for the Vita CPU architecture. |
 | GXM | Communicates directly with Vita graphics hardware. | Vita GPU API; the port also uses vitaGL where appropriate. |
+| Native renderer | Draws the rooms directly on the Vita's graphics chip instead of translating PC graphics instructions. | In p1300, interior geometry is prepared on PC in GPU-native format. |
+| Baked lighting | Some lighting work is done before the game starts, so the Vita has less to calculate. | Lighting data is prepared offline for the native interior renderer. |
+| CPU bottleneck | The main processor is now the part that holds up the next frame. | In the p1300 fixed-view test, CPU main-thread work was the limiting factor. |
+| Uncapped benchmark | Removes the FPS limit temporarily to measure available speed. | Test conditions differ from normal play, which is capped at 30 FPS. |
 | Draw call | A request to draw an object or part of it. | CPU submission of graphics commands and associated state. |
 | Lighting-pass merging | Avoids drawing the same surfaces repeatedly where possible. | Combines compatible passes; must preserve visual output and may trade CPU work for GPU work. |
 | GPU skinning | Lets the graphics chip help animate character meshes. | Bone-weighted vertex transforms performed by GPU; an engineering direction, not a confirmed public feature. |

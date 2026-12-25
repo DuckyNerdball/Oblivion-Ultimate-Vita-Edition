@@ -5,6 +5,10 @@
 
 *Bringing Cyrodiil to PlayStation Vita.*
 
+[English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
+
+[Installation](#downloads-and-installation) · [Gameplay](#gameplay-demonstration) · [Features](#development-status) · [Performance](#performance-on-real-hardware) · [FAQ](docs/guides/FAQ.md) · [Roadmap](#roadmap) · [Devlog](#development-log) · [Credits](#credits)
+
 </div>
 
 > [!WARNING]
@@ -27,13 +31,9 @@
 
 **📢 Latest Development Update — December 25, 2026**
 
-[**Read the p1300 native-rendering development update and see real OLED screenshots and a side-by-side comparison**](docs/devlogs/2026-12-25-p1300-native-renderer.md)
+[**Christmas devlog: native rendering, before and after**](docs/devlogs/2026-12-25-p1300-native-renderer.md)
 
 *Development build p1300 · Same-view interior test at native resolution: ~24 → 58 FPS, no visible characters · Not a public release.*
-
-[English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
-
-[Installation](#downloads-and-installation) · [Gameplay](#gameplay-demonstration) · [Features](#development-status) · [Performance](#performance-on-real-hardware) · [FAQ](docs/guides/FAQ.md) · [Roadmap](#roadmap) · [Devlog](#development-log) · [Credits](#credits)
 
 </div>
 
@@ -44,13 +44,13 @@
 
 The original *The Elder Scrolls IV: Oblivion* runs natively on PlayStation Vita through an ARMv7 adaptation of its reconstructed engine. **No streaming, remote play, cloud gaming or Windows executable emulation.** The cancelled PSP prototype and Oblivion Remastered are unrelated and unsupported.
 
-This is my first game porting project, developed alongside nursing school. My goal is to preserve the original game experience while making it work as well as possible on the Vita. There is no promised support or update schedule. Still cooking! 🐇
+This is my first porting project, and I'm fitting it around nursing school. I want to keep Oblivion feeling like Oblivion, not just get it to launch. Still cooking! 🐇
 
 ### My long-term goal
 
-The current pre-alpha is unstable and can suffer from low frame rates, crashes, and long loading times. While a proof of concept is a valuable milestone for any homebrew port, it is not where I intend to stop. **My long-term goal is to complete the port and achieve a stable minimum of 30 FPS during normal gameplay, including demanding NPC-heavy scenes and combat, on real PS Vita hardware.**
+**First milestone: a steady 30 FPS in normal gameplay, including crowds and combat. Further goal: a steady 60 FPS at full resolution, if the Vita can handle it.**
 
-I am studying nursing alongside this project, so development time will vary. The disclaimer about support and updates is there because I want to be honest about what I can realistically commit to, not because I lack the ambition to finish the project. I cannot guarantee a completion date, regular releases, ongoing support, or that the performance target will ultimately be achievable. I intend to keep working towards it as time and technical feasibility allow.
+The Christmas [p1300 test](docs/devlogs/2026-12-25-p1300-native-renderer.md) is promising, but it's a development build. The public pre-alpha is still unstable. I work on this when I can, so there is no promised release date, support schedule or performance guarantee.
 
 ## Latest public release — December 20, 2026
 
@@ -66,7 +66,7 @@ I am studying nursing alongside this project, so development time will vary. The
 
 **Physical hardware:** final p983 completed 56 minutes of demanding OLED free play and the automated Kvatch-to-tower route twice without crashing. The Slim completed approximately 60 minutes from a clean install on RC2; final p983 passed its start-up check. No whole-game stability or performance guarantee.
 
-English Steam GOTY Deluxe was the verified reference; GOG GOTY is community-reported and not independently verified. French and Italian installations were previously physically tested with p589; German and Spanish in Vita3K only
+English Steam GOTY Deluxe was the verified reference; GOG GOTY is community-reported and not independently verified. French and Italian installations were previously physically tested with p589; German and Spanish in Vita3K only.
 
 [Full release notes](docs/project/RELEASE-NOTES.md) · [Real hardware screenshots and devlog](docs/devlogs/2026-12-20-v0.0.3-stability-release.md) · [Known issues](docs/guides/KNOWN-ISSUES.md) · [Upgrade and rollback](docs/guides/UPGRADE-AND-ROLLBACK.md)
 
@@ -99,7 +99,7 @@ The same VPK supports English, French, German, Italian and Spanish. Choose the l
 <p><strong><a href="https://youtu.be/Qo_b254JDtw">Watch the community installation tutorial</a></strong></p>
 </div>
 
-A huge thank you to [**ALEX IS A DEAD MAN**](https://www.youtube.com/@ALEX-IS-DEAD-MAN) for this independent guide and for reporting the original preparation-tool issue ([#1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1)). ❤️ For current requirements, follow the written installation guide and current release.
+Thanks to [**ALEX IS A DEAD MAN**](https://www.youtube.com/@ALEX-IS-DEAD-MAN) for this independent guide and for reporting the original preparation-tool issue ([#1](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/issues/1)). ❤️ For current requirements, follow the written installation guide and current release.
 
 ## Gameplay demonstration
 
@@ -139,13 +139,15 @@ Also watch [24 minutes of real open-world gameplay with commentary](https://www.
 
 ## Performance on real hardware
 
-The goal is smoother gameplay, not just higher benchmark scores. Some scenes reach around 30 FPS, while crowded interiors and NPC-heavy scenes may be much slower. Stable 30 FPS across the game is a development goal, not a feature guarantee.
+If you're playing the public pre-alpha, expect uneven performance. Some scenes reach around 30 FPS; fights and crowded interiors can be much slower.
+
+**December 25 (development build p1300):** The same fixed shop view without visible characters went from about 24 to 58 FPS (42.0 → 17.3 ms per frame) at full Vita resolution, with the FPS cap removed for testing. Normal play is capped at 30 FPS. Nearby characters still bring performance down to around 19–26 FPS in tested scenes, some first-person views go black, and outdoors still uses the old renderer. [Read the Christmas devlog and see the comparison](docs/devlogs/2026-12-25-p1300-native-renderer.md). This is not part of v0.0.3.
 
 Selected p530 physical A/B tests showed up to 39.6% higher FPS with combined optimizations in Rindir's Staffs at 50% internal render scale. The p589 release reports 2.6–6.0 ms frame-time savings from adaptive merged highlights in selected diagnostic scenes at 50% scale. These are scene-specific, not whole-game or native-resolution speedups. Hardware tests use elevated clocks (ARM 444 MHz / GPU 222 MHz).
 
 On December 19, HW-25 testing on a physical OLED measured 7.7–9.0 ms savings from reduced invisible-character updates in the Imperial City Market and 8.3 ms from folded lighting highlights in the four-guard scene. These experimental results are scene-specific. p983 prepares the additional highlight-fold shaders; no equivalent v0.0.2-to-v0.0.3 performance benchmark was conducted. The invisible-character experiment requires normal gameplay validation for v0.0.4. [See the measured results and comparisons](docs/devlogs/2026-12-19-hardware-performance-and-rc5.md).
 
-[Read the complete benchmark report, test settings and limitations](docs/technical/BENCHMARK_RESULTS.md).
+[Read the December 14 benchmark report, test settings and limitations](docs/technical/BENCHMARK_RESULTS.md).
 
 <details>
 <summary><strong>What do FPS, frame times and render scale mean?</strong></summary>
@@ -215,7 +217,7 @@ See [technical glossary](docs/technical/TECHNICAL-GLOSSARY.md), [benchmarks](doc
 | Priority | Goal |
 | --- | --- |
 | Stability | Reliable save/load, combat and cell transitions; reduce long-session memory failures. |
-| Performance | Sustained 30 FPS first, then higher where hardware permits. |
+| Performance | Steady 30 FPS first; aim for steady 60 FPS at full resolution if hardware permits. |
 | Visual correctness | Preserve lighting, character appearance and effects while improving image quality. |
 | Loading and streaming | Reduce pauses during exploration and scene changes. |
 | Gameplay | Validate original quests, DLCs, audio, controls and achievement triggers. |
@@ -255,6 +257,8 @@ Please include your Vita model, port version, original PC edition and language, 
 - **December 15 — v0.0.2 / p589:** [release notes](docs/project/RELEASE-NOTES.md#v002-pre-alpha-experimental-unstable) — five languages, preparation tool V3 and hardware-tested improvements.
 - **December 14 — STEP286:** [engine progress and real gameplay profiling](docs/devlogs/2026-12-14-step286-engine-progress.md).
 - **December 13 — v0.0.1 / p513:** [first public pre-alpha](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1).
+- **December 8 — p205:** [Cyrodiil on PS Vita](docs/devlogs/2026-12-08-p205.md).
+- **December 6 — p141:** [Early hardware testing](docs/devlogs/2026-12-06-p141.md).
 - **Earlier milestones:** [complete development history, screenshots, benchmark notes and roadmap](docs/project/DEVELOPMENT-HISTORY.md).
 
 The archive preserves the earlier README as it appeared on December 15, 2026. Historical statements describe their original point in development; use this page and current release notes for current status.

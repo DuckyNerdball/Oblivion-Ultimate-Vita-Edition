@@ -12,6 +12,7 @@ Documentation v0.0.3 (p983). L’interface GitHub, les vidéos externes et les r
 | Question | Réponse |
 | --- | --- |
 | 30 FPS ? | Certaines scènes y arrivent, pas toutes. Les foules, les éclairages et les combats peuvent être beaucoup plus lents. 30 FPS stables restent un objectif. |
+| Le jeu tourne-t-il désormais à 60 FPS ? | Non. Avec le build de développement p1300, la même vue d’une boutique sans personnage visible est passée d’environ 24 à 58 FPS en pleine résolution. Les personnages et les extérieurs restent difficiles. Ce n’est pas une mise à jour de v0.0.3. [Détails](../devlogs/2026-12-25-p1300-native-renderer-fr.md). |
 | GXM ? | Un accès plus direct à la puce graphique de la Vita. |
 | Résolution adaptative ? | La résolution 3D diminue si nécessaire pour améliorer les performances, puis l’image est agrandie à la taille de l’écran. |
 | Cache de shaders ? | Réutilise les programmes graphiques déjà préparés. |

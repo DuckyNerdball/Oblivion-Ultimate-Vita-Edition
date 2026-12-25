@@ -21,7 +21,7 @@ Oblivion – Ultimate Vita Edition is an independent, experimental PlayStation V
 
 - **HHKK0127 / Oblivion Android (original repository currently unavailable)** — engine development reference.
 - **[elpepi21 / NVForever](https://github.com/elpepi21/NVForever-NewVitas)** and the Fallout: New Vegas Vita development community — platform research and inspiration.
-- **[j-w-i / OpenSK-Vita](https://github.com/j-w-i/OpenSK-Vita)** — inspiration and technical reference for native Vita rendering and Direct GXM experimentation. Listed as a reference, not as a claim that OpenSK-Vita code is included in p513.
+- **[j-w-i / OpenSK-Vita](https://github.com/j-w-i/OpenSK-Vita)** — inspiration and technical reference for native Vita rendering and Direct GXM experimentation. Listed as a reference for p513, not as a claim that OpenSK-Vita code is included in that build. Its 1.1 release demonstrated a natively drawn Bethesda world at 60 FPS on Vita and helped guide later work; light selection and character shading techniques are adapted from it in the [p1300 development effort](../devlogs/2026-12-25-p1300-native-renderer.md).
 
 ## Oblivion – Ultimate Vita Edition
 
