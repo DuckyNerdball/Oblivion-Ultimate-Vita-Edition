@@ -26,13 +26,13 @@
 
 </div>
 
-**📢 Aktuelles Entwicklungsupdate — 22.12.2026**
+**📢 Aktuelles Entwicklungsupdate — 25.12.2026**
 
-[**Zum Entwicklungsupdate p1126 / p1143 und zu 10 echten OLED-Screenshots**](../devlogs/2026-12-22-p1126-p1143-development-update-de.md)
+[**Zum Entwicklungsupdate p1300: nativer Renderer und echte OLED-Screenshots**](../devlogs/2026-12-25-p1300-native-renderer-de.md)
 
-*Entwicklungsbuilds p1126 / p1143 · Dialogauflösung, Charakter-LOD und Tests auf echter Hardware · Keine neue öffentliche Version.*
+*Entwicklungsbuild p1300 · Derselbe Innenraumtest bei nativer Auflösung: ~24 → 58 FPS, keine sichtbaren Charaktere · Keine neue öffentliche Version.*
 
-[Vorheriges Devlog — p1067](../devlogs/2026-12-21-p1067-development-update-de.md)
+[Vorheriges Devlog — p1126 / p1143](../devlogs/2026-12-22-p1126-p1143-development-update-de.md) · [p1067](../devlogs/2026-12-21-p1067-development-update-de.md)
 
 
 **Stabilitätsupdate — 20.12.2026**

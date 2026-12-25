@@ -25,11 +25,11 @@
 
 **v0.0.3 — Unstable Pre-Alpha (p983) · December 20, 2026**
 
-**📢 Latest Development Update — December 22, 2026**
+**📢 Latest Development Update — December 25, 2026**
 
-[**Read the p1126 / p1143 development update and see 10 real OLED screenshots**](docs/devlogs/2026-12-22-p1126-p1143-development-update.md)
+[**Read the p1300 native-rendering development update and see real OLED screenshots and a side-by-side comparison**](docs/devlogs/2026-12-25-p1300-native-renderer.md)
 
-*Development builds p1126 / p1143 · Dialogue resolution, actor LOD and real-hardware testing · Not a public release.*
+*Development build p1300 · Same-view interior test at native resolution: ~24 → 58 FPS, no visible characters · Not a public release.*
 
 [English](README.md) · [Deutsch](docs/languages/DE.md) · [Français](docs/languages/FR.md) · [Italiano](docs/languages/IT.md) · [Español](docs/languages/ES.md)
 
@@ -243,6 +243,7 @@ Please include your Vita model, port version, original PC edition and language, 
 
 ## Development log
 
+- **December 25 — p1300:** [Native interior renderer, same-view full-resolution hardware comparison, current limitations and OLED screenshots](docs/devlogs/2026-12-25-p1300-native-renderer.md). Internal development, not a new release.
 - **December 22 — p1126 / p1143:** [Character rendering, measured dialogue and fight improvements, stability work and 10 real OLED screenshots](docs/devlogs/2026-12-22-p1126-p1143-development-update.md). Internal development, not a new release.
 - **December 21 — p1067:** [Hands-on OLED gameplay, measured performance improvements, stability testing and 9 real hardware screenshots](docs/devlogs/2026-12-21-p1067-development-update.md). Internal development, not a new release.
 - **December 20 — v0.0.3 / p983:** [Stability release, hardware tests and 15 original OLED/Slim screenshots](docs/devlogs/2026-12-20-v0.0.3-stability-release.md). [Download](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.3).
