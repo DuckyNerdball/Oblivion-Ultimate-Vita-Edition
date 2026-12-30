@@ -10,8 +10,8 @@ Beim Update von v0.0.1 oder v0.0.2: Spielstände und Einstellungen sichern, die 
 
 Ein Rollback zwischen v0.0.1 und v0.0.2 wurde auf Slim getestet; keine physische Rückwärtskompatibilität für p983 garantiert. Backups behalten.
 
-[Vorherige Version](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Versionshinweise & Downloads](DE-RELEASE.md)
+[v0.0.2 (p589)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2) · [v0.0.1 (p513)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Versionshinweise & Downloads](DE-RELEASE.md)
 
 [Startseite](DE.md)
 
-[Vollständige aktuelle Versionshinweise (Englisch)](../guides/UPGRADE-AND-ROLLBACK.md)
+[Vollständige Update- und Rollback-Anleitung (Englisch)](../guides/UPGRADE-AND-ROLLBACK.md)

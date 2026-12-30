@@ -34,4 +34,4 @@ Le impostazioni grafiche sono modificabili nel gioco. Di default: risoluzione ad
 
 Folla, combattimenti e modifica del viso possono essere molto lenti. Caricamenti lunghi, puntini bianchi sui bordi dei tappeti e possibili crash rimangono. Filmati disattivati. GOG GOTY segnalato dai giocatori, non verificato indipendentemente. Segnala modello, firmware, plugin e log; salva spesso.
 
-[Note complete e aggiornate (inglese)](../guides/FAQ.md)
+[FAQ completa (inglese)](../guides/FAQ.md)

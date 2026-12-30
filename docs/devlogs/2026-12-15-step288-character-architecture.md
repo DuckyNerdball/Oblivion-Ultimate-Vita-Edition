@@ -6,7 +6,7 @@
 
 [English](2026-12-15-step288-character-architecture.md) · [Deutsch](2026-12-15-step288-character-architecture-de.md) · [Français](2026-12-15-step288-character-architecture-fr.md) · [Italiano](2026-12-15-step288-character-architecture-it.md) · [Español](2026-12-15-step288-character-architecture-es.md)
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-14-step286-engine-progress.md) · [Public release notes](../project/RELEASE-NOTES.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-14-step286-engine-progress.md) · [Public release notes](../project/RELEASE-NOTES.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md) · [Next devlog](2026-12-16-step288-hardware-progress.md)
 
 ## What does this mean for the average player?
 

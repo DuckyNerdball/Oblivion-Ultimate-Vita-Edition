@@ -6,7 +6,7 @@
 
 [English](2026-12-15-step288-character-architecture.md) · [Deutsch](2026-12-15-step288-character-architecture-de.md) · [Français](2026-12-15-step288-character-architecture-fr.md) · [Italiano](2026-12-15-step288-character-architecture-it.md) · [Español](2026-12-15-step288-character-architecture-es.md)
 
-[Accueil](../languages/FR.md) · [Technique et performances](../languages/FR-TECHNICAL.md) · [Notes de version](../languages/FR-RELEASE.md)
+[Accueil](../languages/FR.md) · [Technique et performances](../languages/FR-TECHNICAL.md) · [Notes de version](../languages/FR-RELEASE.md) · [Journal précédent (anglais)](2026-12-14-step286-engine-progress.md) · [Journal suivant (anglais)](2026-12-16-step288-hardware-progress.md)
 
 ## Qu'est-ce que cela change pour les joueurs ?
 

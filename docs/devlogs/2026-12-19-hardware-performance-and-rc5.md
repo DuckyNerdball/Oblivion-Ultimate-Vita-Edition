@@ -2,7 +2,7 @@
 
 *Development update — HW-25 (p966) and internal release candidate 5 (p983). The latest public release remains **v0.0.2 (p589)**. This is not a new release.*
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-18-hardware-testing-and-release-candidate.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-18-hardware-testing-and-release-candidate.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md) · [Next devlog](2026-12-20-v0.0.3-stability-release.md)
 
 ## What does this mean for the average player?
 

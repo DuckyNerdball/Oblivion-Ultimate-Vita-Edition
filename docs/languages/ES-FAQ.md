@@ -34,4 +34,4 @@ Los ajustes gráficos se pueden cambiar en el juego. De forma predeterminada: re
 
 Multitudes, combates y edición de caras pueden ser muy lentos. Persisten cargas largas, puntos blancos en bordes de alfombras y posibles fallos. Los vídeos están desactivados. GOG GOTY funciona según usuarios, sin verificación independiente. Indica modelo, firmware, plugins y logs al informar de problemas; guarda con frecuencia.
 
-[Notas completas y actualizadas (inglés)](../guides/FAQ.md)
+[FAQ completa (inglés)](../guides/FAQ.md)

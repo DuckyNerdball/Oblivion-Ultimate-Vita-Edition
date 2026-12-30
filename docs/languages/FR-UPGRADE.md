@@ -10,8 +10,8 @@ Depuis v0.0.1 ou v0.0.2, sauvegardez vos données et installez le nouveau VPK pa
 
 Le retour entre v0.0.1 et v0.0.2 a été testé sur Slim ; le retour depuis p983 sur console n’est pas garanti. Gardez les sauvegardes.
 
-[Version précédente](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Notes de version et téléchargements](FR-RELEASE.md)
+[v0.0.2 (p589)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2) · [v0.0.1 (p513)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Notes de version et téléchargements](FR-RELEASE.md)
 
 [Accueil](FR.md)
 
-[Notes de version complètes (anglais)](../guides/UPGRADE-AND-ROLLBACK.md)
+[Guide complet de mise à jour et de retour arrière (anglais)](../guides/UPGRADE-AND-ROLLBACK.md)

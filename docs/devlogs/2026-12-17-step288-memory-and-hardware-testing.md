@@ -2,7 +2,7 @@
 
 *Development update — internal builds up to p805, tested on a physical PS Vita OLED. The public release remains v0.0.2 (p589). This is not a new release.*
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-16-step288-hardware-progress.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-16-step288-hardware-progress.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md) · [Next devlog](2026-12-18-hardware-testing-and-release-candidate.md)
 
 ## What does this mean for the average player?
 

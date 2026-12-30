@@ -14,4 +14,4 @@ Folla, combattimenti e modifica del viso possono essere molto lenti. Caricamenti
 
 [Home](IT.md)
 
-[Note complete e aggiornate (inglese)](../guides/KNOWN-ISSUES.md)
+[Elenco completo dei problemi noti (inglese)](../guides/KNOWN-ISSUES.md)

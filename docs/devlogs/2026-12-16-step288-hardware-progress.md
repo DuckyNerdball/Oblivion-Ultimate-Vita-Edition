@@ -2,7 +2,7 @@
 
 *Development update — internal builds up to p754; physical hardware results from p747. The public release remains v0.0.2 (p589). This is not a new release.*
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-15-step288-character-architecture.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-15-step288-character-architecture.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md) · [Next devlog](2026-12-17-step288-memory-and-hardware-testing.md)
 
 ## What does this mean for the average player?
 

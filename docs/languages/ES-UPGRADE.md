@@ -10,8 +10,8 @@ Al actualizar desde v0.0.1 o v0.0.2, haz copias de seguridad e instala el nuevo 
 
 La reversión entre v0.0.1 y v0.0.2 se probó en Slim; la compatibilidad al revertir p983 en hardware no está garantizada. Conserva copias.
 
-[Versión anterior](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Notas de versión y descargas](ES-RELEASE.md)
+[v0.0.2 (p589)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2) · [v0.0.1 (p513)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Notas de versión y descargas](ES-RELEASE.md)
 
 [Inicio](ES.md)
 
-[Notas completas y actualizadas (inglés)](../guides/UPGRADE-AND-ROLLBACK.md)
+[Guía completa de actualización y reversión (inglés)](../guides/UPGRADE-AND-ROLLBACK.md)

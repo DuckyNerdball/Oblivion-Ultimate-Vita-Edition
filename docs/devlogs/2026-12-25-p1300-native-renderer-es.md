@@ -2,7 +2,7 @@
 
 *Compilación de desarrollo interna p1300 · No es una nueva versión pública · Sin fecha anunciada*
 
-[Volver al proyecto](../languages/ES.md) · [Diario anterior](2026-12-22-p1126-p1143-development-update-es.md)
+[Volver al proyecto](../languages/ES.md) · [Diario anterior](2026-12-22-p1126-p1143-development-update-es.md) · [Diario siguiente](2026-12-30-end-of-december-es.md)
 
 [English](2026-12-25-p1300-native-renderer.md) · [Deutsch](2026-12-25-p1300-native-renderer-de.md) · [Français](2026-12-25-p1300-native-renderer-fr.md) · [Italiano](2026-12-25-p1300-native-renderer-it.md) · [Español](2026-12-25-p1300-native-renderer-es.md)
 

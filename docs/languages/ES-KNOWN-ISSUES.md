@@ -14,4 +14,4 @@ Multitudes, combates y edición de caras pueden ser muy lentos. Persisten cargas
 
 [Inicio](ES.md)
 
-[Notas completas y actualizadas (inglés)](../guides/KNOWN-ISSUES.md)
+[Lista completa de problemas conocidos (inglés)](../guides/KNOWN-ISSUES.md)

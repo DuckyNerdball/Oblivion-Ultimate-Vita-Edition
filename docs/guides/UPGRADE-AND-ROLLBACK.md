@@ -14,7 +14,7 @@ Copy these two folders to your PC. Nothing below deletes them, but a copy costs 
 3. If you used Windows tool version 3 with movies: run tool 3.1 on the same destination folder once, or delete `ux0:data/oblivion/Data/Video`
    and the line `VITA_MOVIES=1` in `ux0:data/oblivion/env.txt` (v0.0.3 plays no movies; see the release notes).
 
-The Windows tool does not need to run again for an update, and your `Data` folder stays as it is.
+Normally, you do not need to run the Windows tool again for an update, and your `Data` folder stays as it is. The movie cleanup in step 3 is the exception.
 
 | Kept | Where | Checked |
 |---|---|---|
@@ -31,8 +31,8 @@ install the v0.0.1 VPK over v0.0.2. Saves are in the original format: on a PS Vi
 from v0.0.2 to v0.0.1 and back to v0.0.2. Achievements and shaders stay in their folders. Keep your PC copies anyway.
 
 ## Clean installation
-Follow INSTALLATION.md: Windows tool version 3.1, copy the prepared folder to `ux0:`, install the VPK, optionally prepare shaders
-with Square. This was tested on a PS Vita Slim with v0.0.3's release candidate 2 (and on Slim and OLED with v0.0.2).
+Follow [the installation guide](../../INSTALLATION.md): use Windows tool version 3.1, copy the prepared `oblivion` folder into `ux0:data/`, install the VPK, and optionally prepare shaders
+with Square. Check that `ux0:data/oblivion/Data/Oblivion.esm` exists before launching; avoid an extra nested `oblivion` folder. This was tested on a PS Vita Slim with v0.0.3's release candidate 2 (and on Slim and OLED with v0.0.2).
 
 For a clean installation over an old one, rename `ux0:data/oblivion/` (for example to `oblivion-old`) instead of deleting it, so
 your saves and achievements stay available.

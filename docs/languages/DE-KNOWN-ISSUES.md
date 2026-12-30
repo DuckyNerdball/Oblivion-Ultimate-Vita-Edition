@@ -14,4 +14,4 @@ Menschenmengen, Kämpfe und Gesichtsbearbeitung können sehr langsam sein. Lange
 
 [Startseite](DE.md)
 
-[Vollständige aktuelle Versionshinweise (Englisch)](../guides/KNOWN-ISSUES.md)
+[Vollständige Liste bekannter Probleme (Englisch)](../guides/KNOWN-ISSUES.md)

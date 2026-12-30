@@ -14,4 +14,4 @@ Les foules, les combats et l’édition du visage peuvent être très lents. Cha
 
 [Accueil](FR.md)
 
-[Notes de version complètes (anglais)](../guides/KNOWN-ISSUES.md)
+[Liste complète des problèmes connus (anglais)](../guides/KNOWN-ISSUES.md)

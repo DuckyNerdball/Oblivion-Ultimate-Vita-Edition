@@ -18,7 +18,7 @@ Referencia probada: Steam GOTY Deluxe, versión original 1.2.0.416 (AppID 22330,
 1. Haz una copia de seguridad de partidas, ajustes y logros, y de la caché de shaders si cambias de idioma.
 2. Instala el juego original en el PC. Selecciona el idioma en las propiedades de Steam y espera a que termine la descarga.
 3. Extrae la herramienta. Mantén juntos `Prepare Oblivion for PS Vita.cmd` y `prepare.ps1`, `known-files.txt`, ejecuta el CMD y sigue las instrucciones. Confirma el idioma detectado.
-4. Transfiere la carpeta preparada con VitaShell (USB o FTP) a `ux0:data/oblivion/`. Evita carpetas adicionales anidadas: `Data/Oblivion.esm` debe estar directamente bajo esa ruta, con `env.txt`, `Oblivion_default.ini` y `pc-setup-manifest.json` junto a Data.
+4. Copia la carpeta preparada `oblivion` en `ux0:data/` con VitaShell (USB o FTP). Comprueba que exista `ux0:data/oblivion/Data/Oblivion.esm` y evita carpetas anidadas adicionales. `env.txt`, `Oblivion_default.ini` y `pc-setup-manifest.json` están junto a `Data`.
 5. Comprueba el compilador de shaders en la ruta indicada. Instala el VPK con VitaShell y abre el juego. El menú debe indicar p983 (LiveArea 09.83).
 6. En el menú principal pulsa Cuadrado para preparar los 132 shaders, espera a que termine, cierra completamente la aplicación y vuelve a abrirla. Selecciona Nueva partida o Continuar. El reinicio es recomendado, no se ha establecido como obligatorio. La preparación es opcional.
 

@@ -34,4 +34,4 @@ Grafikeinstellungen können im Spiel geändert werden. Standardmäßig sind adap
 
 Menschenmengen, Kämpfe und Gesichtsbearbeitung können sehr langsam sein. Lange Ladezeiten, weiße Punkte an Teppichrändern und mögliche Abstürze bleiben. Filme sind deaktiviert. GOG GOTY ist von Spielern gemeldet, nicht unabhängig geprüft. Bei Problemen Modell, Firmware, Plugins und Logs melden. Häufig in mehreren Slots speichern.
 
-[Vollständige aktuelle Versionshinweise (Englisch)](../guides/FAQ.md)
+[Vollständige FAQ (Englisch)](../guides/FAQ.md)

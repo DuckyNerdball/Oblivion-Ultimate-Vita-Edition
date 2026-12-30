@@ -2,7 +2,7 @@
 
 *Builds de développement internes p1126 / p1143 · Pas de version publique · Aucune date de sortie annoncée*
 
-[Retour au projet](../languages/FR.md) · [Journal précédent](2026-12-21-p1067-development-update-fr.md)
+[Retour au projet](../languages/FR.md) · [Journal précédent](2026-12-21-p1067-development-update-fr.md) · [Journal suivant](2026-12-25-p1300-native-renderer-fr.md)
 
 [English](2026-12-22-p1126-p1143-development-update.md) · [Deutsch](2026-12-22-p1126-p1143-development-update-de.md) · [Français](2026-12-22-p1126-p1143-development-update-fr.md) · [Italiano](2026-12-22-p1126-p1143-development-update-it.md) · [Español](2026-12-22-p1126-p1143-development-update-es.md)
 

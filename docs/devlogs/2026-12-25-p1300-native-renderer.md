@@ -2,7 +2,7 @@
 
 *Internal development build p1300 · Not a public release · No release date announced*
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-22-p1126-p1143-development-update.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-22-p1126-p1143-development-update.md) · [Next devlog](2026-12-30-end-of-december.md)
 
 [English](2026-12-25-p1300-native-renderer.md) · [Deutsch](2026-12-25-p1300-native-renderer-de.md) · [Français](2026-12-25-p1300-native-renderer-fr.md) · [Italiano](2026-12-25-p1300-native-renderer-it.md) · [Español](2026-12-25-p1300-native-renderer-es.md)
 

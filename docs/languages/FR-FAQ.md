@@ -34,4 +34,4 @@ Les réglages graphiques sont modifiables dans le jeu. Par défaut : résolution
 
 Les foules, les combats et l’édition du visage peuvent être très lents. Chargements longs, points blancs sur les bords de tapis et plantages restent possibles. Vidéos désactivées. GOG GOTY signalé fonctionnel par des joueurs, sans validation indépendante. Signalez modèle, firmware, plugins et journaux ; sauvegardez souvent.
 
-[Notes de version complètes (anglais)](../guides/FAQ.md)
+[FAQ complète (anglais)](../guides/FAQ.md)

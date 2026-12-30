@@ -10,8 +10,8 @@ Aggiornando da v0.0.1 o v0.0.2, esegui il backup e installa il nuovo VPK sopra q
 
 Il rollback tra v0.0.1 e v0.0.2 è stato testato su Slim; il rollback da p983 su console non è garantito. Conserva i backup.
 
-[Versione precedente](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Note di versione e download](IT-RELEASE.md)
+[v0.0.2 (p589)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.2) · [v0.0.1 (p513)](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/tag/v0.0.1) · [Note di versione e download](IT-RELEASE.md)
 
 [Home](IT.md)
 
-[Note complete e aggiornate (inglese)](../guides/UPGRADE-AND-ROLLBACK.md)
+[Guida completa ad aggiornamento e rollback (inglese)](../guides/UPGRADE-AND-ROLLBACK.md)

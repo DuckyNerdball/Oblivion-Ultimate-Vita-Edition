@@ -2,7 +2,7 @@
 
 *Development update — internal release candidate 3 (RC3) testing on physical PS Vita. The public release remains **v0.0.2 (p589)**. This is not a new release.*
 
-[Back to project](../../README.md) · [Previous devlog](2026-12-17-step288-memory-and-hardware-testing.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md)
+[Back to project](../../README.md) · [Previous devlog](2026-12-17-step288-memory-and-hardware-testing.md) · [Technical glossary](../technical/TECHNICAL-GLOSSARY.md) · [Next devlog](2026-12-19-hardware-performance-and-rc5.md)
 
 ## What does this mean for the average player?
 

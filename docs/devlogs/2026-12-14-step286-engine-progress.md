@@ -4,7 +4,7 @@
 
 *Development snapshot: December 14, 2026, evening. Public release: v0.0.1 (p513). Latest physical test: p546, PS Vita OLED. Latest internal development build reported: p569. The newer changes described below are not a public release.*
 
-[Back to README](../../README.md) · [Earlier physical hardware benchmarks (p530)](../technical/BENCHMARK_RESULTS.md) · [Public releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases)
+[Back to README](../../README.md) · [Earlier physical hardware benchmarks (p530)](../technical/BENCHMARK_RESULTS.md) · [Public releases](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases) · [Previous devlog](2026-12-08-p205.md) · [Next devlog](2026-12-15-step288-character-architecture.md)
 
 ## What does this mean for the average player?
 
