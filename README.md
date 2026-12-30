@@ -29,11 +29,11 @@
 
 **v0.0.3 — Unstable Pre-Alpha (p983) · December 20, 2026**
 
-**📢 Latest Development Update — December 25, 2026**
+**📢 Latest Development Update — December 30, 2026**
 
-[**Christmas devlog: native rendering, before and after**](docs/devlogs/2026-12-25-p1300-native-renderer.md)
+[**End of December devlog: city terrain, forests and the CPU bottleneck**](docs/devlogs/2026-12-30-end-of-december.md)
 
-*Development build p1300 · Same-view interior test at native resolution: ~24 → 58 FPS, no visible characters · Not a public release.*
+*Development only · ~25–38 FPS in tested interiors, dialogue and countryside · Crowds and big fights still ~11–20 FPS · Seven real OLED screenshots · Not a public release.*
 
 </div>
 
@@ -50,7 +50,7 @@ This is my first porting project, and I'm fitting it around nursing school. I wa
 
 **First milestone: a steady 30 FPS in normal gameplay, including crowds and combat. Further goal: a steady 60 FPS at full resolution, if the Vita can handle it.**
 
-The Christmas [p1300 test](docs/devlogs/2026-12-25-p1300-native-renderer.md) is promising, but it's a development build. The public pre-alpha is still unstable. I work on this when I can, so there is no promised release date, support schedule or performance guarantee.
+The [end of December update](docs/devlogs/2026-12-30-end-of-december.md) has better city terrain, faster forests and a clearer picture of what's holding up crowds and combat, but these are development results. The public pre-alpha is still unstable. I work on this when I can, so there is no promised release date, support schedule or performance guarantee.
 
 ## Latest public release — December 20, 2026
 
@@ -140,6 +140,8 @@ Also watch [24 minutes of real open-world gameplay with commentary](https://www.
 ## Performance on real hardware
 
 If you're playing the public pre-alpha, expect uneven performance. Some scenes reach around 30 FPS; fights and crowded interiors can be much slower.
+
+**December 30 (internal development):** physical OLED tests (CPU 444 MHz) measured roughly 25–38 FPS in interiors, dialogue and countryside. Forest views are around 30 FPS; city ground textures are fixed. Big fights and the Market District crowd still run around 11–20 FPS, with CPU work now the main bottleneck there. [Read the full devlog and seven real hardware screenshots](docs/devlogs/2026-12-30-end-of-december.md). These improvements are not in v0.0.3.
 
 **December 25 (development build p1300):** The same fixed shop view without visible characters went from about 24 to 58 FPS (42.0 → 17.3 ms per frame) at full Vita resolution, with the FPS cap removed for testing. Normal play is capped at 30 FPS. Nearby characters still bring performance down to around 19–26 FPS in tested scenes, some first-person views go black, and outdoors still uses the old renderer. [Read the Christmas devlog and see the comparison](docs/devlogs/2026-12-25-p1300-native-renderer.md). This is not part of v0.0.3.
 
@@ -245,6 +247,7 @@ Please include your Vita model, port version, original PC edition and language, 
 
 ## Development log
 
+- **December 30 — end of December:** [City ground fix, faster forests and character rendering, long-session testing and seven OLED screenshots](docs/devlogs/2026-12-30-end-of-december.md). Internal development, not a new release.
 - **December 25 — p1300:** [Native interior renderer, same-view full-resolution hardware comparison, current limitations and OLED screenshots](docs/devlogs/2026-12-25-p1300-native-renderer.md). Internal development, not a new release.
 - **December 22 — p1126 / p1143:** [Character rendering, measured dialogue and fight improvements, stability work and 10 real OLED screenshots](docs/devlogs/2026-12-22-p1126-p1143-development-update.md). Internal development, not a new release.
 - **December 21 — p1067:** [Hands-on OLED gameplay, measured performance improvements, stability testing and 9 real hardware screenshots](docs/devlogs/2026-12-21-p1067-development-update.md). Internal development, not a new release.

@@ -48,6 +48,8 @@ Die p530-A/B-Gewinne sind kombiniert, nicht nur GXM. Rindir bei 50%: 46,1 → 33
 
 **Neuer Test — 25. Dezember (p1300):** Räume werden mit auf dem PC vorbereiteten Daten direkt vom Grafikchip der Vita gezeichnet. Dieselbe Ladenansicht ohne sichtbare Figuren: 42,0 → 17,3 ms pro Bild (ca. 24 → 58 FPS) bei voller Auflösung, ohne FPS-Limit. Figuren und Außenbereiche nutzen noch den alten Renderer. [Entwicklungsupdate und Vergleichsbilder](../devlogs/2026-12-25-p1300-native-renderer-de.md). Kein öffentliches Release.
 
+**Entwicklungsupdate — 30. Dezember:** Auf der echten OLED (CPU 444 MHz) etwa 25–38 FPS in getesteten Innenräumen, Dialogen und Landschaften, etwa 11–20 FPS bei Menschenmengen und großen Kämpfen. Stadtboden und Wald verbessert; CPU-Limit in Menschenmengen. [Devlog und sieben Screenshots](../devlogs/2026-12-30-end-of-december-de.md). Keine neue öffentliche Version.
+
 ## Entwicklungsrichtung
 
 Zuerst stabile 30 FPS, langfristig stabile 60 FPS bei voller Auflösung, wenn die Hardware es zulässt. Prioritäten: korrekte Grafik, NPC-/Animationskosten, redundante Draws, Sichtbarkeit, Speicher und Streaming, Save/Load, Quests, DLCs und Audio. Kontrollierte stationäre und dynamische Tests ergänzen sich. Neue Experimente brauchen physische Validierung; keine Garantie oder Termine.

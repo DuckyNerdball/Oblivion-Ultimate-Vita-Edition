@@ -48,6 +48,8 @@ Les gains A/B p530 sont combinés, pas uniquement GXM. Rindir à 50% : 46,1 → 
 
 **Nouveau test — 25 décembre (p1300) :** les pièces sont dessinées directement par la puce graphique de la Vita à partir de données préparées sur PC. Même vue d’une boutique sans personnage visible : 42,0 → 17,3 ms/image (environ 24 → 58 FPS) en pleine résolution, sans limite de FPS. Les personnages et les extérieurs utilisent encore l’ancien système. [Journal et images comparatives](../devlogs/2026-12-25-p1300-native-renderer-fr.md). Pas de nouvelle version publique.
 
+**Développement — 30 décembre :** sur OLED réelle (CPU 444 MHz), environ 25–38 FPS dans les intérieurs, dialogues et paysages testés, et environ 11–20 FPS dans les foules et gros combats. Sol des villes corrigé, forêts plus rapides ; limite CPU dans les foules. [Journal et sept captures](../devlogs/2026-12-30-end-of-december-fr.md). Pas de nouvelle version publique.
+
 ## Orientations du développement
 
 30 FPS stables d’abord ; à terme, 60 FPS stables en pleine résolution si le matériel le permet. Priorités : rendu correct, coût des personnages et animations, commandes redondantes, visibilité, mémoire, streaming, sauvegardes, quêtes, DLC et audio. Les tests statiques contrôlés et dynamiques se complètent. Validation sur console avant toute revendication de gain ; aucun calendrier ni garantie.

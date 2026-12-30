@@ -48,6 +48,8 @@ I guadagni A/B p530 sono combinati, non solo GXM. Rindir 50%: 46,1 → 33,0 ms/f
 
 **Nuovo test — 25 dicembre (p1300):** gli ambienti interni sono disegnati direttamente dal chip grafico della Vita usando dati preparati sul PC. Stessa vista del negozio senza personaggi visibili: 42,0 → 17,3 ms per frame (circa 24 → 58 FPS) alla risoluzione nativa, senza limite FPS. Personaggi ed esterni usano ancora il sistema precedente. [Diario e immagini di confronto](../devlogs/2026-12-25-p1300-native-renderer-it.md). Nessuna nuova release pubblica.
 
+**Sviluppo — 30 dicembre:** su OLED reale (CPU 444 MHz), circa 25–38 FPS negli interni, dialoghi e campagne testati, circa 11–20 FPS con folla e grandi combattimenti. Terreno urbano corretto e foreste più veloci; limite CPU nella folla. [Diario e sette screenshot](../devlogs/2026-12-30-end-of-december-it.md). Nessuna nuova release pubblica.
+
 ## Direzione dello sviluppo
 
 Prima 30 FPS stabili; a lungo termine 60 FPS stabili alla risoluzione nativa, se l’hardware lo permette. Priorità: grafica corretta, costi personaggi/animazioni, draw ridondanti, visibilità, memoria, streaming, salvataggi, missioni, DLC e audio. Test statici controllati e dinamici si completano. Validazione fisica prima di dichiarare guadagni; nessuna data o garanzia.

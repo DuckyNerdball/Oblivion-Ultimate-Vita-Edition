@@ -4,7 +4,7 @@
 
 [Home](../../README.md) · [Physical benchmarks](BENCHMARK_RESULTS.md) · [Development archive](../project/DEVELOPMENT-HISTORY.md)
 
-These explanations describe technologies and engineering directions, not a claim that every optimization is already released. See the [p1300 development update](../devlogs/2026-12-25-p1300-native-renderer.md) for the latest interior-rendering experiment.
+These explanations describe technologies and engineering directions, not a claim that every optimization is already released. See the [p1300 development update](../devlogs/2026-12-25-p1300-native-renderer.md) for the December 25 interior-rendering experiment, and the [end of December devlog](../devlogs/2026-12-30-end-of-december.md) for the latest CPU and terrain work.
 
 | Term | Plain-language explanation | Technical meaning |
 | --- | --- | --- |

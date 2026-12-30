@@ -26,13 +26,13 @@
 
 </div>
 
-**📢 Dernière mise à jour de développement — 25.12.2026**
+**📢 Dernière mise à jour de développement — 30.12.2026**
 
-[**Voir le journal p1300 : rendu natif et captures sur véritable OLED**](../devlogs/2026-12-25-p1300-native-renderer-fr.md)
+[**Journal de fin décembre : sol des villes, forêts et limite CPU**](../devlogs/2026-12-30-end-of-december-fr.md)
 
-*Build de développement p1300 · Même vue intérieure en résolution native : ~24 → 58 FPS, sans personnage visible · Pas de nouvelle version publique.*
+*Développement interne · Environ 25–38 FPS dans les intérieurs, dialogues et paysages testés · Foules et gros combats encore à environ 11–20 FPS · Sept captures sur une véritable OLED · Pas de nouvelle version publique.*
 
-[Journal précédent — p1126 / p1143](../devlogs/2026-12-22-p1126-p1143-development-update-fr.md) · [p1067](../devlogs/2026-12-21-p1067-development-update-fr.md)
+[Journal précédent — p1300](../devlogs/2026-12-25-p1300-native-renderer-fr.md) · [Journal précédent — p1126 / p1143](../devlogs/2026-12-22-p1126-p1143-development-update-fr.md) · [p1067](../devlogs/2026-12-21-p1067-development-update-fr.md)
 
 
 **Mise à jour de stabilité — 20.12.2026**
@@ -59,6 +59,8 @@ Oblivion fonctionne nativement sur PS Vita (ARMv7), sans streaming, Remote Play 
 ### Mon objectif à long terme
 
 **Premier objectif : 30 FPS stables en jeu normal, y compris les combats et les foules. À terme, je vise 60 FPS stables en pleine résolution si la Vita le permet.**
+
+Le [journal du 30 décembre](../devlogs/2026-12-30-end-of-december-fr.md) montre le sol des villes corrigé, des forêts plus rapides et la limite CPU dans les foules. Il s’agit de développement interne.
 
 Le [test de Noël avec p1300](../devlogs/2026-12-25-p1300-native-renderer-fr.md) est encourageant, mais il s’agit d’un build de développement. La pré-alpha publique reste instable. J’y travaille quand je peux, sans promettre de date, de calendrier d’assistance ni de performances.
 

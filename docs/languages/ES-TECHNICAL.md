@@ -48,6 +48,8 @@ Las mejoras A/B p530 son combinadas, no solo GXM. Rindir al 50%: 46,1 → 33,0 m
 
 **Nueva prueba — 25 de diciembre (p1300):** las habitaciones se dibujan directamente en el chip gráfico de la Vita con datos preparados en el PC. Misma vista de una tienda sin personajes visibles: 42,0 → 17,3 ms por fotograma (unos 24 → 58 FPS), a resolución nativa y sin límite de FPS. Los personajes y exteriores siguen usando el sistema anterior. [Diario e imágenes comparativas](../devlogs/2026-12-25-p1300-native-renderer-es.md). No es una nueva versión pública.
 
+**Desarrollo — 30 de diciembre:** en OLED real (CPU a 444 MHz), unos 25–38 FPS en interiores, diálogos y campo en escenas probadas, unos 11–20 FPS en multitudes y grandes combates. Suelo urbano corregido y bosques más rápidos; límite de CPU en multitudes. [Diario y siete capturas](../devlogs/2026-12-30-end-of-december-es.md). No es una nueva versión pública.
+
 ## Dirección del desarrollo
 
 Primero 30 FPS estables; a largo plazo, 60 FPS estables a resolución nativa si el hardware lo permite. Prioridades: gráficos correctos, coste de personajes/animaciones, draws redundantes, visibilidad, memoria, streaming, guardado, misiones, DLC y audio. Las pruebas estáticas controladas y dinámicas se complementan. Validación física antes de afirmar mejoras; sin fechas ni garantías.

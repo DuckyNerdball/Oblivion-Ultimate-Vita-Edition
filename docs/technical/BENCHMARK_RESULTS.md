@@ -3,7 +3,7 @@
 **Language / Sprache / Langue / Lingua / Idioma:** [English](BENCHMARK_RESULTS.md) · [Deutsch](../languages/DE-TECHNICAL.md) · [Français](../languages/FR-TECHNICAL.md) · [Italiano](../languages/IT-TECHNICAL.md) · [Español](../languages/ES-TECHNICAL.md)
 
 > [!NOTE]
-> This report preserves the December 14 benchmark results. For later experimental results, see the [December 25 p1300 native-renderer update](../devlogs/2026-12-25-p1300-native-renderer.md). For current downloads, see the [project homepage](../../README.md).
+> This report preserves the December 14 benchmark results. For later experimental results, see the [December 25 p1300 native-renderer update](../devlogs/2026-12-25-p1300-native-renderer.md) and the [December 30 end-of-month update](../devlogs/2026-12-30-end-of-december.md). For current downloads, see the [project homepage](../../README.md).
 
 ## December 14, 2026 — STEP286: native GXM hardware milestone
 
